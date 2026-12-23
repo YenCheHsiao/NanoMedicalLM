@@ -1,0 +1,11 @@
+The 3Level folder contains 3 different folder "1_traindata", "2_rephrase", "3_valdata" corresponding to the 3 different level of LM's capability on QA. 
+Each of them contain:
+1. the data generated from the tested model on the corresponding data.
+2. the evaluation results from ChatGPT-5.
+
+The GoldStandard folder contains:
+1. the Gold Standard Dataset named MedGoldQAregex_10.jsonl.
+2. the model response to the Gold Standard Dataset from (1) "Custom_keyword_eval_outputs_step_28516.csv": the designed model trained on the training set alone (2) "Alldata_custom_keyword_eval_outputs_step_149040.csv": the designed model trained on the training + validation set (3) "Biogpt_outputs_10_Goldstandard.json": the BioGPT.
+2. the evaluation results from ChatGPT-5 to the model response to the Gold Standard Dataset from (1) "evaluated_Custom_keyword_eval_outputs_step_28516.json": the designed model trained on the training set alone (2) "evaluated_Alldata_custom_keyword_eval_outputs_step_149040.json": the designed model trained on the training + validation set (3) "evaluated_Biogpt_outputs_10_Goldstandard.json": the BioGPT.
+
+

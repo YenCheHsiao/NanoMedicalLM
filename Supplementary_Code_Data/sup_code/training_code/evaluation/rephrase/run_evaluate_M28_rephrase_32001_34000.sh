@@ -1,0 +1,24 @@
+#!/bin/bash
+
+#SBATCH --partition=general-gpu
+#SBATCH --gres=gpu:1
+#SBATCH --constraint=epyc64
+#SBATCH --constraint=a100
+#SBATCH --mem=256G
+#SBATCH --output=R-%x_%j.out
+
+module purge
+
+source /gpfs/homefs1/ych22001/miniconda3/etc/profile.d/conda.sh
+
+conda activate HF_LLM
+
+python script_dataqa_format_keep_special_tokens_custom_module.py \
+  --model_type custom \
+  --model_path /home/ych22001/LLM/AI_Physician/Instruction_tuning/dynbatch_ITqamix_conversation/M28_2_lr1e4_GELU_sd1_notrainacc_save/train/checkpoint-28516 \
+  --custom_model_module save_Model_2Kvocab_GK_5w1h2ex_conv_noGoldinVal_all_lowercase \
+  --data_path /home/ych22001/LLM/AI_Physician/Instruction_tuning_data/qa_rephrase/combined_grouped_match_train_qa_only_rephrased_start32001_end34000.jsonl \
+  --output_name outputs_rephraseQA_32001_34000.json \
+  --format json \
+  --shuffle \
+  --seed 0

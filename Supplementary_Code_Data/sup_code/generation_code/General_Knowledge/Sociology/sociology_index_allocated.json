@@ -1,0 +1,4322 @@
+[
+  {
+    "item": "macro-level",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "micro-level",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "society",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "Sociology",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "Cultural patterns",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "culture",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "social facts",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "sociological imagination",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "What Is Sociology?",
+    "section_page_start": 8
+  },
+  {
+    "item": "figuration",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "The History of Sociology",
+    "section_page_start": 10
+  },
+  {
+    "item": "social institution",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "The History of Sociology",
+    "section_page_start": 10
+  },
+  {
+    "item": "positivism",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "The History of Sociology",
+    "section_page_start": 10
+  },
+  {
+    "item": "generalized others",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "The History of Sociology",
+    "section_page_start": 10
+  },
+  {
+    "item": "significant others",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "The History of Sociology",
+    "section_page_start": 10
+  },
+  {
+    "item": "Grand theories",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "hypothesis",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "paradigms",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "social solidarity",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "dynamic equilibrium",
+    "page": 18,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "function",
+    "page": 18,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "Functionalism",
+    "page": 18,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "Manifest functions",
+    "page": 18,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "social institutions",
+    "page": 18,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "dysfunctions",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "latent functions",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "Conflict theory",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "critical theory",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "Constructivism",
+    "page": 22,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "dramaturgical analysis",
+    "page": 22,
+    "chapter": 1,
+    "chapter_title": "An Introduction to Sociology",
+    "section": "Theoretical Perspectives in Sociology",
+    "section_page_start": 17
+  },
+  {
+    "item": "empirical evidence",
+    "page": 35,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Introduction",
+    "section_page_start": 35
+  },
+  {
+    "item": "scientific method",
+    "page": 35,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Introduction",
+    "section_page_start": 35
+  },
+  {
+    "item": "dependent variable (DV)",
+    "page": 38,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "hypothesis",
+    "page": 38,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "independent variables (IV)",
+    "page": 38,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "literature review",
+    "page": 38,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "accuracy",
+    "page": 39,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "operational definition",
+    "page": 39,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "reliability",
+    "page": 39,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "validity",
+    "page": 39,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Approaches to Sociological Research",
+    "section_page_start": 36
+  },
+  {
+    "item": "interpretive framework",
+    "page": 40,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "secondary data analysis",
+    "page": 41,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "survey",
+    "page": 41,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "population",
+    "page": 42,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "qualitative data",
+    "page": 42,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "quantitative data",
+    "page": 42,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "random sample",
+    "page": 42,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "sample",
+    "page": 42,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "Field research",
+    "page": 43,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "interview",
+    "page": 43,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "primary data",
+    "page": 43,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "correlation",
+    "page": 44,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "participant observation",
+    "page": 45,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "Ethnography",
+    "page": 48,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "case study",
+    "page": 50,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "experiment",
+    "page": 51,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "Hawthorne effect",
+    "page": 51,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "content analysis",
+    "page": 52,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "nonreactive research",
+    "page": 52,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "secondary data analysis",
+    "page": 52,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Research Methods",
+    "section_page_start": 40
+  },
+  {
+    "item": "code of ethics",
+    "page": 53,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Ethical Concerns",
+    "section_page_start": 53
+  },
+  {
+    "item": "value neutrality",
+    "page": 53,
+    "chapter": 2,
+    "chapter_title": "Sociological Research",
+    "section": "Ethical Concerns",
+    "section_page_start": 53
+  },
+  {
+    "item": "culture",
+    "page": 66,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "Nonmaterial culture",
+    "page": 67,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "Cultural universals",
+    "page": 68,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "Cultural imperialism",
+    "page": 69,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "ethnocentrism",
+    "page": 69,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "cultural relativism",
+    "page": 70,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "culture shock",
+    "page": 70,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "Xenocentrism",
+    "page": 71,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "What Is Culture?",
+    "section_page_start": 66
+  },
+  {
+    "item": "beliefs",
+    "page": 73,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "ideal culture",
+    "page": 73,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "real culture",
+    "page": 73,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "sanctions",
+    "page": 73,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "social control",
+    "page": 73,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "values",
+    "page": 73,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "norms",
+    "page": 74,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "social institutions",
+    "page": 74,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "folkways",
+    "page": 75,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "Mores",
+    "page": 75,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "Language",
+    "page": 77,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "Sapir-Whorf hypothesis",
+    "page": 77,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "symbols",
+    "page": 77,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Elements of Culture",
+    "section_page_start": 73
+  },
+  {
+    "item": "high culture",
+    "page": 80,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "high, low, and pop",
+    "page": 80,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "low culture",
+    "page": 80,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "popular culture",
+    "page": 80,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "countercultures",
+    "page": 81,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "subculture",
+    "page": 81,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "diffusion",
+    "page": 82,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "innovation",
+    "page": 82,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "culture lag",
+    "page": 83,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "diffusion",
+    "page": 83,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "globalization",
+    "page": 83,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+    "section_page_start": 80
+  },
+  {
+    "item": "culture",
+    "page": 88,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Theoretical Perspectives on Culture",
+    "section_page_start": 84
+  },
+  {
+    "item": "society",
+    "page": 88,
+    "chapter": 3,
+    "chapter_title": "Culture",
+    "section": "Theoretical Perspectives on Culture",
+    "section_page_start": 84
+  },
+  {
+    "item": "society",
+    "page": 98,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "Hunter-gatherer societies",
+    "page": 99,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "Pastoral societies",
+    "page": 99,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "Horticultural societies",
+    "page": 100,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "agricultural societies",
+    "page": 101,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "feudal societies",
+    "page": 101,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "industrial societies",
+    "page": 102,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "Information societies",
+    "page": 102,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Types of Societies",
+    "section_page_start": 98
+  },
+  {
+    "item": "collective conscience",
+    "page": 103,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "anomie",
+    "page": 104,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "mechanical solidarity",
+    "page": 104,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "organic solidarity",
+    "page": 104,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "social integration",
+    "page": 104,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "bourgeoisie",
+    "page": 105,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "capitalism",
+    "page": 105,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "proletariat",
+    "page": 105,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "Alienation",
+    "page": 106,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "class consciousness",
+    "page": 107,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "false consciousness",
+    "page": 107,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "iron cage",
+    "page": 108,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "rationalization",
+    "page": 108,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Theoretical Perspectives on Society",
+    "section_page_start": 103
+  },
+  {
+    "item": "habitualization",
+    "page": 110,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "institutionalization",
+    "page": 110,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "self-fulfilling prophecy",
+    "page": 110,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "Thomas theorem",
+    "page": 110,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "achieved statuses",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "ascribed",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "role conflict",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "role strain",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "role-set",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "Roles",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "status",
+    "page": 111,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "Role performance",
+    "page": 112,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "looking-glass self",
+    "page": 113,
+    "chapter": 4,
+    "chapter_title": "Society and Social Interaction",
+    "section": "Social Constructions of Reality",
+    "section_page_start": 109
+  },
+  {
+    "item": "Socialization",
+    "page": 121,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Theories of Self-Development",
+    "section_page_start": 121
+  },
+  {
+    "item": "self",
+    "page": 122,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Theories of Self-Development",
+    "section_page_start": 121
+  },
+  {
+    "item": "generalized other",
+    "page": 123,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Theories of Self-Development",
+    "section_page_start": 121
+  },
+  {
+    "item": "Moral development",
+    "page": 123,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Theories of Self-Development",
+    "section_page_start": 121
+  },
+  {
+    "item": "nature",
+    "page": 125,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Why Socialization Matters",
+    "section_page_start": 124
+  },
+  {
+    "item": "nurture",
+    "page": 125,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Why Socialization Matters",
+    "section_page_start": 124
+  },
+  {
+    "item": "peer group",
+    "page": 129,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Agents of Socialization",
+    "section_page_start": 127
+  },
+  {
+    "item": "hidden curriculum",
+    "page": 130,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Agents of Socialization",
+    "section_page_start": 127
+  },
+  {
+    "item": "Mass media",
+    "page": 132,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Agents of Socialization",
+    "section_page_start": 127
+  },
+  {
+    "item": "anticipatory socialization",
+    "page": 135,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Socialization Across the Life Course",
+    "section_page_start": 133
+  },
+  {
+    "item": "resocialization",
+    "page": 135,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Socialization Across the Life Course",
+    "section_page_start": 133
+  },
+  {
+    "item": "degradation ceremony",
+    "page": 136,
+    "chapter": 5,
+    "chapter_title": "Socialization",
+    "section": "Socialization Across the Life Course",
+    "section_page_start": 133
+  },
+  {
+    "item": "aggregate",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "category",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "expressive functions",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "group",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "instrumental function",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "primary groups",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "secondary groups",
+    "page": 149,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "in-group",
+    "page": 151,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "out-group",
+    "page": 151,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "reference group",
+    "page": 152,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Types of Groups",
+    "section_page_start": 148
+  },
+  {
+    "item": "dyad",
+    "page": 154,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "triad",
+    "page": 154,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "authoritarian leaders",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "Democratic leaders",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "expressive leaders",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "instrumental leader",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "laissez-faire",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "Leadership function",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "leadership styles",
+    "page": 155,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "Conformity",
+    "page": 157,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Group Size and Structure",
+    "section_page_start": 153
+  },
+  {
+    "item": "bureaucracies",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "bystander effect",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "Coercive organizations",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "formal organizations",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "Normative organizations",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "total institutions",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "voluntary organizations",
+    "page": 159,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "clear division of labor",
+    "page": 160,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "explicit rules",
+    "page": 160,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "Hierarchy of authority",
+    "page": 160,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "impersonality",
+    "page": 160,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "meritocracies",
+    "page": 160,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "utilitarian organizations",
+    "page": 160,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "Iron Rule of Oligarchy",
+    "page": 161,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "McDonaldization of Society",
+    "page": 162,
+    "chapter": 6,
+    "chapter_title": "Groups and Organization",
+    "section": "Formal Organizations",
+    "section_page_start": 159
+  },
+  {
+    "item": "deviance",
+    "page": 174,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "Formal sanctions",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "informal sanctions",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "Negative sanctions",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "Positive sanctions",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "sanctions",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "social control",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "social order",
+    "page": 177,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Deviance and Control",
+    "section_page_start": 174
+  },
+  {
+    "item": "social disorganization theory",
+    "page": 179,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "strain theory",
+    "page": 179,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "Conflict theory",
+    "page": 180,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "power elite",
+    "page": 180,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "Labeling theory",
+    "page": 182,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "master status",
+    "page": 182,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "Primary deviance",
+    "page": 182,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "Secondary deviance",
+    "page": 182,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "differential association theory",
+    "page": 184,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Theoretical Perspectives on Deviance and Crime",
+    "section_page_start": 178
+  },
+  {
+    "item": "Crime",
+    "page": 186,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "corporate crime",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "hate crimes",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "legal codes",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "Nonviolent crimes",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "street crime",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "victimless crime",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "Violent crimes",
+    "page": 187,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "self-report study",
+    "page": 188,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "criminal justice system",
+    "page": 189,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "Police",
+    "page": 189,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "court",
+    "page": 190,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "corrections system",
+    "page": 191,
+    "chapter": 7,
+    "chapter_title": "Deviance, Crime, and Social Control",
+    "section": "Crime and the Law",
+    "section_page_start": 186
+  },
+  {
+    "item": "technology",
+    "page": 202,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Technology Today",
+    "section_page_start": 202
+  },
+  {
+    "item": "digital divide",
+    "page": 203,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Technology Today",
+    "section_page_start": 202
+  },
+  {
+    "item": "e-readiness",
+    "page": 203,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Technology Today",
+    "section_page_start": 202
+  },
+  {
+    "item": "knowledge gap",
+    "page": 203,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Technology Today",
+    "section_page_start": 202
+  },
+  {
+    "item": "net neutrality",
+    "page": 206,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Technology Today",
+    "section_page_start": 202
+  },
+  {
+    "item": "Media",
+    "page": 207,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "design patent",
+    "page": 208,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "evolutionary model of technological change",
+    "page": 208,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "Plant patents",
+    "page": 208,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "Utility patents",
+    "page": 208,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "New media",
+    "page": 212,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "planned obsolescence",
+    "page": 212,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Media and Technology in Society",
+    "section_page_start": 207
+  },
+  {
+    "item": "media globalization",
+    "page": 215,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Global Implications of Media and Technology",
+    "section_page_start": 214
+  },
+  {
+    "item": "technological globalization",
+    "page": 215,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Global Implications of Media and Technology",
+    "section_page_start": 214
+  },
+  {
+    "item": "Media consolidation",
+    "page": 216,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Global Implications of Media and Technology",
+    "section_page_start": 214
+  },
+  {
+    "item": "oligopoly",
+    "page": 216,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Global Implications of Media and Technology",
+    "section_page_start": 214
+  },
+  {
+    "item": "technological diffusion",
+    "page": 218,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Global Implications of Media and Technology",
+    "section_page_start": 214
+  },
+  {
+    "item": "gatekeeping",
+    "page": 221,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Theoretical Perspectives on Media and Technology",
+    "section_page_start": 219
+  },
+  {
+    "item": "narcotizing dysfunction",
+    "page": 221,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Theoretical Perspectives on Media and Technology",
+    "section_page_start": 219
+  },
+  {
+    "item": "panoptic surveillance",
+    "page": 221,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Theoretical Perspectives on Media and Technology",
+    "section_page_start": 219
+  },
+  {
+    "item": "cyberfeminism",
+    "page": 223,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Theoretical Perspectives on Media and Technology",
+    "section_page_start": 219
+  },
+  {
+    "item": "Neo-Luddites",
+    "page": 223,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Theoretical Perspectives on Media and Technology",
+    "section_page_start": 219
+  },
+  {
+    "item": "technophiles",
+    "page": 223,
+    "chapter": 8,
+    "chapter_title": "Media and Technology",
+    "section": "Theoretical Perspectives on Media and Technology",
+    "section_page_start": 219
+  },
+  {
+    "item": "Social stratification",
+    "page": 237,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "socioeconomic status (SES)",
+    "page": 237,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "Closed systems",
+    "page": 239,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "income",
+    "page": 239,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "Open systems",
+    "page": 239,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "wealth",
+    "page": 239,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "Caste systems",
+    "page": 240,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "class",
+    "page": 240,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "class system",
+    "page": 240,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "endogamous marriage",
+    "page": 240,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "exogamous marriage",
+    "page": 240,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "ideology",
+    "page": 240,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "Meritocracy",
+    "page": 241,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "status consistency",
+    "page": 241,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "What Is Social Stratification?",
+    "section_page_start": 236
+  },
+  {
+    "item": "primogeniture",
+    "page": 242,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "Class traits",
+    "page": 247,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "downward mobility",
+    "page": 247,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "intergenerational mobility",
+    "page": 247,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "intragenerational mobility",
+    "page": 247,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "Social mobility",
+    "page": 247,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "Upward mobility",
+    "page": 247,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "Absolute poverty",
+    "page": 248,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "feminization of poverty",
+    "page": 248,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "standard of living",
+    "page": 248,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "Structural mobility",
+    "page": 248,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Social Stratification and Mobility in the United States",
+    "section_page_start": 242
+  },
+  {
+    "item": "Global stratification",
+    "page": 249,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Global Stratification and Inequality",
+    "section_page_start": 249
+  },
+  {
+    "item": "Relative poverty",
+    "page": 249,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Global Stratification and Inequality",
+    "section_page_start": 249
+  },
+  {
+    "item": "Davis-Moore thesis",
+    "page": 251,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Theoretical Perspectives on Social Stratification",
+    "section_page_start": 251
+  },
+  {
+    "item": "conspicuous consumption",
+    "page": 253,
+    "chapter": 9,
+    "chapter_title": "Social Stratification in the United States",
+    "section": "Theoretical Perspectives on Social Stratification",
+    "section_page_start": 251
+  },
+  {
+    "item": "global inequality",
+    "page": 264,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Gini Coefficient",
+    "page": 265,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Global stratification",
+    "page": 265,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Core nations",
+    "page": 267,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "first world",
+    "page": 267,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "fourth world",
+    "page": 267,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Peripheral nations",
+    "page": 267,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "second world",
+    "page": 267,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "third world",
+    "page": 267,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Capital flight",
+    "page": 268,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Deindustrialization",
+    "page": 268,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "Semi-peripheral nations",
+    "page": 268,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "debt accumulation",
+    "page": 270,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Stratification and Classification",
+    "section_page_start": 264
+  },
+  {
+    "item": "extreme poverty",
+    "page": 272,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Wealth and Poverty",
+    "section_page_start": 271
+  },
+  {
+    "item": "Relative poverty",
+    "page": 272,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Wealth and Poverty",
+    "section_page_start": 271
+  },
+  {
+    "item": "Subjective poverty",
+    "page": 272,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Wealth and Poverty",
+    "section_page_start": 271
+  },
+  {
+    "item": "underground economy",
+    "page": 273,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Global Wealth and Poverty",
+    "section_page_start": 271
+  },
+  {
+    "item": "Chattel slavery",
+    "page": 278,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Theoretical Perspectives on Global Stratification",
+    "section_page_start": 278
+  },
+  {
+    "item": "debt bondage",
+    "page": 278,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Theoretical Perspectives on Global Stratification",
+    "section_page_start": 278
+  },
+  {
+    "item": "modernization theory",
+    "page": 278,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Theoretical Perspectives on Global Stratification",
+    "section_page_start": 278
+  },
+  {
+    "item": "Dependency theory",
+    "page": 279,
+    "chapter": 10,
+    "chapter_title": "Global Inequality",
+    "section": "Theoretical Perspectives on Global Stratification",
+    "section_page_start": 278
+  },
+  {
+    "item": "racial profiling",
+    "page": 290,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "social construction of race",
+    "page": 290,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "Ethnicity",
+    "page": 291,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "dominant group",
+    "page": 292,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "minority group",
+    "page": 292,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "Scapegoat theory",
+    "page": 292,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "subordinate group",
+    "page": 292,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Racial, Ethnic, and Minority Groups",
+    "section_page_start": 290
+  },
+  {
+    "item": "intersection theory",
+    "page": 295,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Theoretical Perspectives on Race and Ethnicity",
+    "section_page_start": 294
+  },
+  {
+    "item": "Culture of prejudice",
+    "page": 296,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Prejudice",
+    "page": 296,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Stereotypes",
+    "page": 296,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "discrimination",
+    "page": 297,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "White privilege",
+    "page": 297,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Colorism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Cultural Racism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Historical Racism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Individual or Interpersonal Racism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "racial profiling",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Racism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "structural racism or institutional racism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Systemic Racism",
+    "page": 298,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Color-Avoidance Racism",
+    "page": 299,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "racial steering",
+    "page": 299,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "de facto segregation",
+    "page": 300,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Redlining",
+    "page": 300,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "sedimentation of racial inequality",
+    "page": 300,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Prejudice, Discrimination, and Racism",
+    "section_page_start": 296
+  },
+  {
+    "item": "Assimilation",
+    "page": 301,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Intergroup Relationships",
+    "section_page_start": 301
+  },
+  {
+    "item": "Pluralism",
+    "page": 301,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Intergroup Relationships",
+    "section_page_start": 301
+  },
+  {
+    "item": "Amalgamation",
+    "page": 303,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Intergroup Relationships",
+    "section_page_start": 301
+  },
+  {
+    "item": "Expulsion",
+    "page": 303,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Intergroup Relationships",
+    "section_page_start": 301
+  },
+  {
+    "item": "Genocide",
+    "page": 303,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Intergroup Relationships",
+    "section_page_start": 301
+  },
+  {
+    "item": "Segregation",
+    "page": 304,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Intergroup Relationships",
+    "section_page_start": 301
+  },
+  {
+    "item": "model minority",
+    "page": 312,
+    "chapter": 11,
+    "chapter_title": "Race and Ethnicity",
+    "section": "Race and Ethnicity in the United States",
+    "section_page_start": 305
+  },
+  {
+    "item": "Gender",
+    "page": 331,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "Sex",
+    "page": 331,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "sexual orientation",
+    "page": 332,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "sexuality",
+    "page": 332,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "heterosexual",
+    "page": 333,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "gender role",
+    "page": 334,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "Gender identity",
+    "page": 336,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "Transgender",
+    "page": 336,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "Intersex",
+    "page": 337,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "Gender dysphoria",
+    "page": 338,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "heterosexism",
+    "page": 339,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sex, Gender, Identity, and Expression",
+    "section_page_start": 330
+  },
+  {
+    "item": "Sexism",
+    "page": 343,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Gender and Gender Inequality",
+    "section_page_start": 341
+  },
+  {
+    "item": "misogyny",
+    "page": 347,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Gender and Gender Inequality",
+    "section_page_start": 341
+  },
+  {
+    "item": "biological determinism",
+    "page": 350,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Gender and Gender Inequality",
+    "section_page_start": 341
+  },
+  {
+    "item": "doing gender",
+    "page": 350,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Gender and Gender Inequality",
+    "section_page_start": 341
+  },
+  {
+    "item": "social construction of sexuality",
+    "page": 350,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Gender and Gender Inequality",
+    "section_page_start": 341
+  },
+  {
+    "item": "sexuality",
+    "page": 351,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sexuality",
+    "section_page_start": 351
+  },
+  {
+    "item": "Queer Theory",
+    "page": 355,
+    "chapter": 12,
+    "chapter_title": "Gender, Sex, and Sexuality",
+    "section": "Sexuality",
+    "section_page_start": 351
+  },
+  {
+    "item": "Gerontology",
+    "page": 369,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Who Are the Elderly? Aging in Society",
+    "section_page_start": 368
+  },
+  {
+    "item": "Social gerontology",
+    "page": 369,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Who Are the Elderly? Aging in Society",
+    "section_page_start": 368
+  },
+  {
+    "item": "cohort",
+    "page": 371,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Who Are the Elderly? Aging in Society",
+    "section_page_start": 368
+  },
+  {
+    "item": "life expectancy",
+    "page": 373,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Who Are the Elderly? Aging in Society",
+    "section_page_start": 368
+  },
+  {
+    "item": "Baby Boomers",
+    "page": 374,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Who Are the Elderly? Aging in Society",
+    "section_page_start": 368
+  },
+  {
+    "item": "dependency ratio",
+    "page": 376,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Who Are the Elderly? Aging in Society",
+    "section_page_start": 368
+  },
+  {
+    "item": "filial piety",
+    "page": 377,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "geriatrics",
+    "page": 378,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "life course",
+    "page": 378,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "primary aging",
+    "page": 379,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "secondary aging",
+    "page": 379,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "grief",
+    "page": 383,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "hospice",
+    "page": 384,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "physician-assisted suicide",
+    "page": 384,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "thanatology",
+    "page": 384,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "The Process of Aging",
+    "section_page_start": 377
+  },
+  {
+    "item": "senescence",
+    "page": 385,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Challenges Facing the Elderly",
+    "section_page_start": 385
+  },
+  {
+    "item": "Ageism",
+    "page": 387,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Challenges Facing the Elderly",
+    "section_page_start": 385
+  },
+  {
+    "item": "Elder abuse",
+    "page": 387,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Challenges Facing the Elderly",
+    "section_page_start": 385
+  },
+  {
+    "item": "gerontocracy",
+    "page": 387,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Challenges Facing the Elderly",
+    "section_page_start": 385
+  },
+  {
+    "item": "disengagement theory",
+    "page": 390,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "activity theory",
+    "page": 391,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "continuity theory",
+    "page": 391,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "modernization theory",
+    "page": 393,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "age stratification theory",
+    "page": 394,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "exchange theory",
+    "page": 394,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "selective optimization with compensation theory",
+    "page": 395,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "subculture of aging theory",
+    "page": 395,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "gerotranscendence",
+    "page": 396,
+    "chapter": 13,
+    "chapter_title": "Aging and the Elderly",
+    "section": "Theoretical Perspectives on Aging",
+    "section_page_start": 390
+  },
+  {
+    "item": "family",
+    "page": 411,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "family of orientation",
+    "page": 411,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "family of procreation",
+    "page": 411,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "marriage",
+    "page": 411,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "cohabitation",
+    "page": 412,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "monogamy",
+    "page": 412,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "Polygamy",
+    "page": 412,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "ambilineal",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "bigamy",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "bilateral descent",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "kinship",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "matrilineal",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "matrilocal residence",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "patrilineal",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "patrilocal residence",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "Unilateral descent",
+    "page": 413,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "family life cycle",
+    "page": 414,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "family life course",
+    "page": 415,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "What Is Marriage? What Is a Family?",
+    "section_page_start": 410
+  },
+  {
+    "item": "nuclear family",
+    "page": 416,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "Variations in Family Life",
+    "section_page_start": 416
+  },
+  {
+    "item": "intimate partner violence (IPV)",
+    "page": 425,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "Challenges Families Face",
+    "section_page_start": 422
+  },
+  {
+    "item": "shaken-baby syndrome",
+    "page": 428,
+    "chapter": 14,
+    "chapter_title": "Relationships, Marriage, and Family",
+    "section": "Challenges Families Face",
+    "section_page_start": 422
+  },
+  {
+    "item": "religion",
+    "page": 441,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "Introduction",
+    "section_page_start": 441
+  },
+  {
+    "item": "Religious beliefs",
+    "page": 443,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "The Sociological Approach to Religion",
+    "section_page_start": 442
+  },
+  {
+    "item": "Religious experience",
+    "page": 443,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "The Sociological Approach to Religion",
+    "section_page_start": 442
+  },
+  {
+    "item": "Religious rituals",
+    "page": 443,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "The Sociological Approach to Religion",
+    "section_page_start": 442
+  },
+  {
+    "item": "Cults",
+    "page": 448,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "sect",
+    "page": 448,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "denomination",
+    "page": 449,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "ecclesia",
+    "page": 449,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "established sects",
+    "page": 449,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Animism",
+    "page": 450,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Atheism",
+    "page": 450,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Monotheism",
+    "page": 450,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Polytheism",
+    "page": 450,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Animism",
+    "page": 451,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "atheists",
+    "page": 451,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Monotheism",
+    "page": 451,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "polytheistic",
+    "page": 451,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Totemism",
+    "page": 451,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "World Religions",
+    "section_page_start": 448
+  },
+  {
+    "item": "Liberation theology",
+    "page": 456,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "Religion in the United States",
+    "section_page_start": 455
+  },
+  {
+    "item": "megachurch",
+    "page": 456,
+    "chapter": 15,
+    "chapter_title": "Religion",
+    "section": "Religion in the United States",
+    "section_page_start": 455
+  },
+  {
+    "item": "Education",
+    "page": 469,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Education around the World",
+    "section_page_start": 469
+  },
+  {
+    "item": "Cultural transmission",
+    "page": 471,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Education around the World",
+    "section_page_start": 469
+  },
+  {
+    "item": "Formal education",
+    "page": 471,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Education around the World",
+    "section_page_start": 469
+  },
+  {
+    "item": "informal education",
+    "page": 471,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Education around the World",
+    "section_page_start": 469
+  },
+  {
+    "item": "universal access",
+    "page": 471,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Education around the World",
+    "section_page_start": 469
+  },
+  {
+    "item": "social placement",
+    "page": 476,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "sorting",
+    "page": 478,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "cultural capital",
+    "page": 479,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "hidden curriculum",
+    "page": 479,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "tracking",
+    "page": 479,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "Grade inflation",
+    "page": 480,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "Credentialism",
+    "page": 481,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Theoretical Perspectives on Education",
+    "section_page_start": 475
+  },
+  {
+    "item": "Head Start program",
+    "page": 483,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Issues in Education",
+    "section_page_start": 482
+  },
+  {
+    "item": "No Child Left Behind Act",
+    "page": 484,
+    "chapter": 16,
+    "chapter_title": "Education",
+    "section": "Issues in Education",
+    "section_page_start": 482
+  },
+  {
+    "item": "power",
+    "page": 498,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Power and Authority",
+    "section_page_start": 496
+  },
+  {
+    "item": "Authority",
+    "page": 500,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Power and Authority",
+    "section_page_start": 496
+  },
+  {
+    "item": "charismatic authority",
+    "page": 501,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "patrimonialism",
+    "page": 501,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "rational-legal authority",
+    "page": 501,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "traditional authority",
+    "page": 501,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "absolute monarchies",
+    "page": 502,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "anarchy",
+    "page": 502,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "monarchy",
+    "page": 502,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "constitutional monarchies",
+    "page": 503,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "oligarchy",
+    "page": 503,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "dictatorship",
+    "page": 505,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "totalitarian dictatorship",
+    "page": 505,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "democracy",
+    "page": 506,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "representative democracy",
+    "page": 506,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Forms of Government",
+    "section_page_start": 501
+  },
+  {
+    "item": "politics",
+    "page": 507,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Politics in the United States",
+    "section_page_start": 507
+  },
+  {
+    "item": "one person, one vote",
+    "page": 508,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Politics in the United States",
+    "section_page_start": 507
+  },
+  {
+    "item": "power elite",
+    "page": 510,
+    "chapter": 17,
+    "chapter_title": "Government and Politics",
+    "section": "Theoretical Perspectives on Government and Power",
+    "section_page_start": 509
+  },
+  {
+    "item": "economy",
+    "page": 521,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Introduction to Work and the Economy",
+    "section_page_start": 521
+  },
+  {
+    "item": "mechanical solidarity",
+    "page": 521,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Introduction to Work and the Economy",
+    "section_page_start": 521
+  },
+  {
+    "item": "organic solidarity",
+    "page": 521,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Introduction to Work and the Economy",
+    "section_page_start": 521
+  },
+  {
+    "item": "bartering",
+    "page": 526,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "Money",
+    "page": 526,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "Mercantilism",
+    "page": 527,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "subsistence farming",
+    "page": 528,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "capitalism",
+    "page": 529,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "Socialism",
+    "page": 531,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "Market socialism",
+    "page": 532,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "mutualism",
+    "page": 533,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "Convergence theory",
+    "page": 534,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "depression",
+    "page": 536,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "recession",
+    "page": 536,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Economic Systems",
+    "section_page_start": 523
+  },
+  {
+    "item": "career inheritance",
+    "page": 537,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Globalization and the Economy",
+    "section_page_start": 537
+  },
+  {
+    "item": "globalization",
+    "page": 537,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Globalization and the Economy",
+    "section_page_start": 537
+  },
+  {
+    "item": "global assembly lines",
+    "page": 538,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Globalization and the Economy",
+    "section_page_start": 537
+  },
+  {
+    "item": "global commodity chains",
+    "page": 538,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Globalization and the Economy",
+    "section_page_start": 537
+  },
+  {
+    "item": "xenophobia",
+    "page": 538,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Globalization and the Economy",
+    "section_page_start": 537
+  },
+  {
+    "item": "automation",
+    "page": 543,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Work in the United States",
+    "section_page_start": 540
+  },
+  {
+    "item": "outsourcing",
+    "page": 543,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Work in the United States",
+    "section_page_start": 540
+  },
+  {
+    "item": "Polarization",
+    "page": 543,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Work in the United States",
+    "section_page_start": 540
+  },
+  {
+    "item": "structural unemployment",
+    "page": 546,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Work in the United States",
+    "section_page_start": 540
+  },
+  {
+    "item": "underemployment",
+    "page": 546,
+    "chapter": 18,
+    "chapter_title": "Work and the Economy",
+    "section": "Work in the United States",
+    "section_page_start": 540
+  },
+  {
+    "item": "Medical sociology",
+    "page": 560,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "The Social Construction of Health",
+    "section_page_start": 560
+  },
+  {
+    "item": "Contested illnesses",
+    "page": 561,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "The Social Construction of Health",
+    "section_page_start": 560
+  },
+  {
+    "item": "stigmatization of illness",
+    "page": 561,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "The Social Construction of Health",
+    "section_page_start": 560
+  },
+  {
+    "item": "Social epidemiology",
+    "page": 563,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Global Health",
+    "section_page_start": 563
+  },
+  {
+    "item": "Medicalization",
+    "page": 566,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "Morbidity",
+    "page": 566,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "anxiety disorders",
+    "page": 568,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "mood disorders",
+    "page": 568,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "personality disorders",
+    "page": 568,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "Disability",
+    "page": 570,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "impairment",
+    "page": 570,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "Stigmatization",
+    "page": 570,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Health in the United States",
+    "section_page_start": 565
+  },
+  {
+    "item": "stereotype interchangeability",
+    "page": 571,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Comparative Health and Medicine",
+    "section_page_start": 571
+  },
+  {
+    "item": "individual mandate",
+    "page": 572,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Comparative Health and Medicine",
+    "section_page_start": 571
+  },
+  {
+    "item": "private healthcare",
+    "page": 572,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Comparative Health and Medicine",
+    "section_page_start": 571
+  },
+  {
+    "item": "public healthcare",
+    "page": 572,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Comparative Health and Medicine",
+    "section_page_start": 571
+  },
+  {
+    "item": "socialized medicine",
+    "page": 573,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Comparative Health and Medicine",
+    "section_page_start": 571
+  },
+  {
+    "item": "universal healthcare",
+    "page": 574,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Comparative Health and Medicine",
+    "section_page_start": 571
+  },
+  {
+    "item": "commodification",
+    "page": 575,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Theoretical Perspectives on Health and Medicine",
+    "section_page_start": 575
+  },
+  {
+    "item": "epidemiology",
+    "page": 575,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Theoretical Perspectives on Health and Medicine",
+    "section_page_start": 575
+  },
+  {
+    "item": "legitimation",
+    "page": 575,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Theoretical Perspectives on Health and Medicine",
+    "section_page_start": 575
+  },
+  {
+    "item": "sick role",
+    "page": 575,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Theoretical Perspectives on Health and Medicine",
+    "section_page_start": 575
+  },
+  {
+    "item": "demedicalization",
+    "page": 576,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Theoretical Perspectives on Health and Medicine",
+    "section_page_start": 575
+  },
+  {
+    "item": "medicalization of deviance",
+    "page": 576,
+    "chapter": 19,
+    "chapter_title": "Health and Medicine",
+    "section": "Theoretical Perspectives on Health and Medicine",
+    "section_page_start": 575
+  },
+  {
+    "item": "Fracking",
+    "page": 589,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Introduction",
+    "section_page_start": 589
+  },
+  {
+    "item": "demography",
+    "page": 592,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "fertility rate",
+    "page": 592,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "mortality rate",
+    "page": 592,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "population composition",
+    "page": 594,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "population pyramid",
+    "page": 594,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "sex ratio",
+    "page": 594,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "carrying capacity",
+    "page": 596,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "Cornucopian theory",
+    "page": 596,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "Malthusian theory",
+    "page": 596,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "zero population growth",
+    "page": 596,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "Demographic transition theory",
+    "page": 597,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Demography and Population",
+    "section_page_start": 591
+  },
+  {
+    "item": "urban sociology",
+    "page": 599,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "Urbanization",
+    "page": 599,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "asylum-seekers",
+    "page": 600,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "internally displaced person",
+    "page": 600,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "refugee",
+    "page": 600,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "exurbs",
+    "page": 601,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "megalopolis",
+    "page": 601,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "metropolis",
+    "page": 601,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "Suburbs",
+    "page": 601,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "Gentrification",
+    "page": 602,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "Human ecology",
+    "page": 602,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "sustainable development",
+    "page": 602,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "White flight",
+    "page": 602,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "concentric zone model",
+    "page": 603,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "Urbanization",
+    "section_page_start": 599
+  },
+  {
+    "item": "environmental sociology",
+    "page": 604,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "The Environment and Society",
+    "section_page_start": 604
+  },
+  {
+    "item": "climate change",
+    "page": 605,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "The Environment and Society",
+    "section_page_start": 604
+  },
+  {
+    "item": "Pollution",
+    "page": 606,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "The Environment and Society",
+    "section_page_start": 604
+  },
+  {
+    "item": "E-waste",
+    "page": 608,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "The Environment and Society",
+    "section_page_start": 604
+  },
+  {
+    "item": "cancer cluster",
+    "page": 610,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "The Environment and Society",
+    "section_page_start": 604
+  },
+  {
+    "item": "Environmental racism",
+    "page": 611,
+    "chapter": 20,
+    "chapter_title": "Population, Urbanization, and the Environment",
+    "section": "The Environment and Society",
+    "section_page_start": 604
+  },
+  {
+    "item": "collective behavior",
+    "page": 627,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "flash mobs",
+    "page": 627,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "acting crowds",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "Casual crowds",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "Conventional crowds",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "crowd",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "Emergent norm theory",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "Expressive crowds",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "mass",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "public",
+    "page": 628,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "value-added theory",
+    "page": 629,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "assembling perspective",
+    "page": 630,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Collective Behavior",
+    "section_page_start": 627
+  },
+  {
+    "item": "Social movements",
+    "page": 631,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "movements",
+    "page": 633,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "Nongovernmental organizations (NGOs)",
+    "page": 633,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "Reform movements",
+    "page": 633,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "Revolutionary movements",
+    "page": 633,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "Alternative movements",
+    "page": 634,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "Resistance movements",
+    "page": 634,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "existing social movement sector",
+    "page": 636,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "resource mobilization theory",
+    "page": 636,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "social movement industry",
+    "page": 636,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "diagnostic framing",
+    "page": 637,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "frame alignment process",
+    "page": 637,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "motivational framing",
+    "page": 637,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "Prognostic framing",
+    "page": 637,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Movements",
+    "section_page_start": 631
+  },
+  {
+    "item": "New social movement theory",
+    "page": 638,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Change",
+    "section_page_start": 638
+  },
+  {
+    "item": "social change",
+    "page": 638,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Change",
+    "section_page_start": 638
+  },
+  {
+    "item": "crowdsourcing",
+    "page": 639,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Change",
+    "section_page_start": 638
+  },
+  {
+    "item": "Modernization",
+    "page": 641,
+    "chapter": 21,
+    "chapter_title": "Social Movements and Social Change",
+    "section": "Social Change",
+    "section_page_start": 638
+  }
+]

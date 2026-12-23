@@ -1,0 +1,2058 @@
+[
+  {
+    "item": "Archimedes",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "dummy variable",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "index",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "method of exhaustion",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "sigma notation",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "summation notation",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "sums and powers of integers",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "left-endpoint approximation",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "partition",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "regular partition",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "right-endpoint approximation",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "area under the curve",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "Riemann sum",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "lower sum",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "upper sum",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 6
+  },
+  {
+    "item": "definite integral",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "dummy variable",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "integrable function",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "integrand",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "Leibniz",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "limits of integration",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "variable of integration",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "net signed area",
+    "page": 28,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "displacement",
+    "page": 29,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "total area",
+    "page": 30,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "average value of the function",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "f_ave",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 24
+  },
+  {
+    "item": "Fundamental Theorem of Calculus",
+    "page": 41,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "Mean Value Theorem for Integrals",
+    "page": 41,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "Newton",
+    "page": 41,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "Fundamental Theorem of Calculus, Part 1",
+    "page": 43,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "evaluation theorem",
+    "page": 46,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "Fundamental Theorem of Calculus, Part 2",
+    "page": 46,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "skydiver",
+    "page": 50,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "wingsuits",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "aphelion",
+    "page": 55,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "perihelion",
+    "page": 55,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 40
+  },
+  {
+    "item": "displacement",
+    "page": 57,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "net change theorem",
+    "page": 57,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "rate of change",
+    "page": 57,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "velocity",
+    "page": 57,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "iceboat",
+    "page": 60,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "even function",
+    "page": 61,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "odd function",
+    "page": 61,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "Tour de France",
+    "page": 67,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "deceleration",
+    "page": 69,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "bald eagle",
+    "page": 70,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "federal income tax",
+    "page": 70,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 56
+  },
+  {
+    "item": "integration by substitution",
+    "page": 74,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Substitution",
+    "section_page_start": 74
+  },
+  {
+    "item": "change of variables",
+    "page": 75,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Substitution",
+    "section_page_start": 74
+  },
+  {
+    "item": "price–demand function",
+    "page": 85,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integrals Involving Exponential and Logarithmic Functions",
+    "section_page_start": 83
+  },
+  {
+    "item": "growth of bacteria",
+    "page": 87,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integrals Involving Exponential and Logarithmic Functions",
+    "section_page_start": 83
+  },
+  {
+    "item": "fruit flies",
+    "page": 88,
+    "chapter": 1,
+    "chapter_title": "Integration",
+    "section": "Integrals Involving Exponential and Logarithmic Functions",
+    "section_page_start": 83
+  },
+  {
+    "item": "cross-section",
+    "page": 119,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 119
+  },
+  {
+    "item": "slicing method",
+    "page": 121,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 119
+  },
+  {
+    "item": "solid of revolution",
+    "page": 122,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 119
+  },
+  {
+    "item": "disk method",
+    "page": 125,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 119
+  },
+  {
+    "item": "washer method",
+    "page": 130,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 119
+  },
+  {
+    "item": "method of cylindrical shells",
+    "page": 140,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Volumes of Revolution: Cylindrical Shells",
+    "section_page_start": 137
+  },
+  {
+    "item": "arc length",
+    "page": 150,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 150
+  },
+  {
+    "item": "smooth",
+    "page": 150,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 150
+  },
+  {
+    "item": "Surface area",
+    "page": 153,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 150
+  },
+  {
+    "item": "frustum",
+    "page": 154,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 150
+  },
+  {
+    "item": "density function",
+    "page": 162,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "area density",
+    "page": 163,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "radial density",
+    "page": 163,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "joule",
+    "page": 165,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "work",
+    "page": 165,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "Hooke’s law",
+    "page": 166,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "spring constant",
+    "page": 166,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "hydrostatic pressure",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "pascals",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "Pascal’s principle",
+    "page": 171,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "Hoover Dam",
+    "page": 173,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 162
+  },
+  {
+    "item": "center of mass",
+    "page": 178,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 177
+  },
+  {
+    "item": "moment",
+    "page": 178,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 177
+  },
+  {
+    "item": "centroid",
+    "page": 181,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 177
+  },
+  {
+    "item": "lamina",
+    "page": 181,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 177
+  },
+  {
+    "item": "symmetry principle",
+    "page": 181,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 177
+  },
+  {
+    "item": "theorem of Pappus for volume",
+    "page": 189,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 177
+  },
+  {
+    "item": "exponential growth",
+    "page": 204,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "Population growth",
+    "page": 204,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "compound interest",
+    "page": 205,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "simple interest",
+    "page": 205,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "doubling time",
+    "page": 207,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "exponential decay",
+    "page": 207,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "Newton’s law of cooling",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "carbon dating",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "half-life",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 203
+  },
+  {
+    "item": "catenary",
+    "page": 219,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 213
+  },
+  {
+    "item": "hanging cables",
+    "page": 219,
+    "chapter": 2,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 213
+  },
+  {
+    "item": "integration by parts",
+    "page": 232,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Introduction and Integration by Parts",
+    "section_page_start": 231
+  },
+  {
+    "item": "algebraic function",
+    "page": 233,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Introduction and Integration by Parts",
+    "section_page_start": 231
+  },
+  {
+    "item": "logarithmic function",
+    "page": 233,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Introduction and Integration by Parts",
+    "section_page_start": 231
+  },
+  {
+    "item": "indefinite integrals",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Introduction and Integration by Parts",
+    "section_page_start": 231
+  },
+  {
+    "item": "trigonometric integrals",
+    "page": 241,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Trigonometric Integrals",
+    "section_page_start": 241
+  },
+  {
+    "item": "power-reducing identities",
+    "page": 242,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Trigonometric Integrals",
+    "section_page_start": 241
+  },
+  {
+    "item": "power reduction formulas",
+    "page": 248,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Trigonometric Integrals",
+    "section_page_start": 241
+  },
+  {
+    "item": "trigonometric substitution",
+    "page": 250,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Trigonometric Substitution",
+    "section_page_start": 250
+  },
+  {
+    "item": "partial fraction decomposition",
+    "page": 262,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Partial Fractions",
+    "section_page_start": 262
+  },
+  {
+    "item": "rational functions",
+    "page": 262,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Partial Fractions",
+    "section_page_start": 262
+  },
+  {
+    "item": "method of equating coefficients",
+    "page": 264,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Partial Fractions",
+    "section_page_start": 262
+  },
+  {
+    "item": "method of strategic substitution",
+    "page": 264,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Partial Fractions",
+    "section_page_start": 262
+  },
+  {
+    "item": "computer algebra systems (CAS)",
+    "page": 272,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Other Strategies for Integration",
+    "section_page_start": 272
+  },
+  {
+    "item": "integration tables",
+    "page": 272,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Other Strategies for Integration",
+    "section_page_start": 272
+  },
+  {
+    "item": "numerical integration",
+    "page": 276,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "Riemann sums",
+    "page": 276,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "midpoint rule",
+    "page": 277,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "trapezoidal rule",
+    "page": 278,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "absolute error",
+    "page": 280,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "relative error",
+    "page": 280,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "Simpson’s rule",
+    "page": 282,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Numerical Integration",
+    "section_page_start": 276
+  },
+  {
+    "item": "improper integral",
+    "page": 288,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "Gabriel’s Horn",
+    "page": 290,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "probability",
+    "page": 291,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "traffic accidents",
+    "page": 291,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "Laplace transform",
+    "page": 298,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "Laplace transform",
+    "page": 301,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "probability density function",
+    "page": 301,
+    "chapter": 3,
+    "chapter_title": "Techniques of Integration",
+    "section": "Improper Integrals",
+    "section_page_start": 287
+  },
+  {
+    "item": "differential equation",
+    "page": 308,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "solution to a differential equation",
+    "page": 308,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "general solution",
+    "page": 309,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "order of a differential equation",
+    "page": 309,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "initial value",
+    "page": 310,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "initial-value problem",
+    "page": 310,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "particular solution",
+    "page": 310,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "Newton’s second law of motion",
+    "page": 312,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "initial velocity",
+    "page": 313,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Basics of Differential Equations",
+    "section_page_start": 308
+  },
+  {
+    "item": "direction field (slope field)",
+    "page": 319,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "solution curve",
+    "page": 320,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "asymptotically semi-stable solution",
+    "page": 321,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "asymptotically stable solution",
+    "page": 321,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "asymptotically unstable solution",
+    "page": 321,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "equilibrium solution",
+    "page": 321,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "step size",
+    "page": 324,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "Euler’s Method",
+    "page": 325,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "disease epidemics",
+    "page": 332,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Direction Fields and Numerical Methods",
+    "section_page_start": 317
+  },
+  {
+    "item": "autonomous differential equation",
+    "page": 334,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Separable Equations",
+    "section_page_start": 334
+  },
+  {
+    "item": "separable differential equation",
+    "page": 334,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Separable Equations",
+    "section_page_start": 334
+  },
+  {
+    "item": "separation of variables",
+    "page": 334,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Separable Equations",
+    "section_page_start": 334
+  },
+  {
+    "item": "solution concentrations",
+    "page": 337,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Separable Equations",
+    "section_page_start": 334
+  },
+  {
+    "item": "Newton’s law of cooling",
+    "page": 339,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Separable Equations",
+    "section_page_start": 334
+  },
+  {
+    "item": "drugs in the bloodstream",
+    "page": 342,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "Separable Equations",
+    "section_page_start": 334
+  },
+  {
+    "item": "growth rate",
+    "page": 344,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "initial population",
+    "page": 344,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "carrying capacity",
+    "page": 345,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "logistic differential equation",
+    "page": 345,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "phase line",
+    "page": 345,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "threshold population",
+    "page": 352,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "Gompertz equation",
+    "page": 355,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "The Logistic Equation",
+    "section_page_start": 344
+  },
+  {
+    "item": "air resistance",
+    "page": 356,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "First-order Linear Equations",
+    "section_page_start": 356
+  },
+  {
+    "item": "linear",
+    "page": 357,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "First-order Linear Equations",
+    "section_page_start": 356
+  },
+  {
+    "item": "standard form",
+    "page": 358,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "First-order Linear Equations",
+    "section_page_start": 356
+  },
+  {
+    "item": "integrating factor",
+    "page": 359,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "First-order Linear Equations",
+    "section_page_start": 356
+  },
+  {
+    "item": "RC circuit",
+    "page": 364,
+    "chapter": 4,
+    "chapter_title": "Introduction to Differential Equations",
+    "section": "First-order Linear Equations",
+    "section_page_start": 356
+  },
+  {
+    "item": "explicit formulas",
+    "page": 374,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "index variable",
+    "page": 374,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "infinite sequence",
+    "page": 374,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "recurrence relation",
+    "page": 374,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "term",
+    "page": 374,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "arithmetic sequence",
+    "page": 375,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "geometric sequence",
+    "page": 375,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "convergent sequence",
+    "page": 378,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "divergent sequence",
+    "page": 378,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "limit of the sequence",
+    "page": 378,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "bounded above",
+    "page": 386,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "bounded below",
+    "page": 386,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "bounded sequence",
+    "page": 386,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "unbounded sequence",
+    "page": 386,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "monotone sequence",
+    "page": 387,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "Fibonacci numbers",
+    "page": 389,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "golden ratio",
+    "page": 390,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Sequences",
+    "section_page_start": 374
+  },
+  {
+    "item": "convergence of a series",
+    "page": 396,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "divergence of a series",
+    "page": 396,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "infinite series",
+    "page": 396,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "partial sum",
+    "page": 396,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "harmonic series",
+    "page": 398,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "geometric series",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "Koch’s snowflake",
+    "page": 403,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "telescoping series",
+    "page": 406,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "Euler’s constant",
+    "page": 407,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "von Bertalanffy growth",
+    "page": 412,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Infinite Series",
+    "section_page_start": 394
+  },
+  {
+    "item": "Sierpinski triangle",
+    "page": 413,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "The Divergence and Integral Tests",
+    "section_page_start": 413
+  },
+  {
+    "item": "divergence test",
+    "page": 414,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "The Divergence and Integral Tests",
+    "section_page_start": 413
+  },
+  {
+    "item": "integral test",
+    "page": 415,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "The Divergence and Integral Tests",
+    "section_page_start": 413
+  },
+  {
+    "item": "p-series",
+    "page": 419,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "The Divergence and Integral Tests",
+    "section_page_start": 413
+  },
+  {
+    "item": "remainder estimate",
+    "page": 421,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "The Divergence and Integral Tests",
+    "section_page_start": 413
+  },
+  {
+    "item": "coupon collector’s problem",
+    "page": 425,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "The Divergence and Integral Tests",
+    "section_page_start": 413
+  },
+  {
+    "item": "comparison test",
+    "page": 426,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Comparison Tests",
+    "section_page_start": 426
+  },
+  {
+    "item": "limit comparison test",
+    "page": 430,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Comparison Tests",
+    "section_page_start": 426
+  },
+  {
+    "item": "alternating series",
+    "page": 437,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Alternating Series",
+    "section_page_start": 437
+  },
+  {
+    "item": "alternating series test",
+    "page": 439,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Alternating Series",
+    "section_page_start": 437
+  },
+  {
+    "item": "absolute convergence",
+    "page": 441,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Alternating Series",
+    "section_page_start": 437
+  },
+  {
+    "item": "conditional convergence",
+    "page": 441,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Alternating Series",
+    "section_page_start": 437
+  },
+  {
+    "item": "Euler transform",
+    "page": 448,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Alternating Series",
+    "section_page_start": 437
+  },
+  {
+    "item": "ratio test",
+    "page": 449,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Ratio and Root Tests",
+    "section_page_start": 449
+  },
+  {
+    "item": "root test",
+    "page": 452,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Ratio and Root Tests",
+    "section_page_start": 449
+  },
+  {
+    "item": "Ramanujan",
+    "page": 458,
+    "chapter": 5,
+    "chapter_title": "Sequences and Series",
+    "section": "Ratio and Root Tests",
+    "section_page_start": 449
+  },
+  {
+    "item": "power series",
+    "page": 470,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Power Series and Functions",
+    "section_page_start": 470
+  },
+  {
+    "item": "interval of convergence",
+    "page": 472,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Power Series and Functions",
+    "section_page_start": 470
+  },
+  {
+    "item": "radius of convergence",
+    "page": 472,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Power Series and Functions",
+    "section_page_start": 470
+  },
+  {
+    "item": "present value",
+    "page": 485,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Properties of Power Series",
+    "section_page_start": 481
+  },
+  {
+    "item": "term-by-term differentiation of a power series",
+    "page": 489,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Properties of Power Series",
+    "section_page_start": 481
+  },
+  {
+    "item": "term-by-term integration of a power series",
+    "page": 489,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Properties of Power Series",
+    "section_page_start": 481
+  },
+  {
+    "item": "annuities",
+    "page": 494,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Properties of Power Series",
+    "section_page_start": 481
+  },
+  {
+    "item": "Maclaurin series",
+    "page": 498,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Taylor and Maclaurin Series",
+    "section_page_start": 497
+  },
+  {
+    "item": "Taylor polynomials",
+    "page": 498,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Taylor and Maclaurin Series",
+    "section_page_start": 497
+  },
+  {
+    "item": "Taylor series",
+    "page": 498,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Taylor and Maclaurin Series",
+    "section_page_start": 497
+  },
+  {
+    "item": "Maclaurin polynomials",
+    "page": 499,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Taylor and Maclaurin Series",
+    "section_page_start": 497
+  },
+  {
+    "item": "Taylor’s theorem with remainder",
+    "page": 503,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Taylor and Maclaurin Series",
+    "section_page_start": 497
+  },
+  {
+    "item": "binomial series",
+    "page": 514,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "Airy’s equation",
+    "page": 520,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "nonelementary integral",
+    "page": 521,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "elliptic integral",
+    "page": 523,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "Fresnel integrals",
+    "page": 529,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "annuity payments",
+    "page": 534,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "Euler’s formula",
+    "page": 534,
+    "chapter": 6,
+    "chapter_title": "Power Series",
+    "section": "Working with Taylor Series",
+    "section_page_start": 513
+  },
+  {
+    "item": "chambered nautilus",
+    "page": 535,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Introduction",
+    "section_page_start": 535
+  },
+  {
+    "item": "Earth’s orbit",
+    "page": 536,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "parameter",
+    "page": 537,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "parametric curve",
+    "page": 537,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "parametric equations",
+    "page": 537,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "orientation",
+    "page": 538,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "parameterization of a curve",
+    "page": 542,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "cycloid",
+    "page": 543,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "hypocycloid",
+    "page": 543,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "cusps",
+    "page": 544,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "space-filling curves",
+    "page": 544,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "witch of Agnesi",
+    "page": 545,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "curtate cycloid",
+    "page": 547,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "prolate cycloid",
+    "page": 548,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 536
+  },
+  {
+    "item": "epitrochoid",
+    "page": 550,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Calculus of Parametric Curves",
+    "section_page_start": 550
+  },
+  {
+    "item": "polar coordinate system",
+    "page": 566,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "angular coordinate",
+    "page": 567,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "radial coordinate",
+    "page": 567,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "polar axis",
+    "page": 569,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "pole",
+    "page": 569,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "polar equations",
+    "page": 573,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "cardioid",
+    "page": 575,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "limaçon",
+    "page": 575,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "rose",
+    "page": 575,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "chambered nautilus",
+    "page": 576,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "Archimedean spiral",
+    "page": 577,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "symmetry",
+    "page": 578,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 566
+  },
+  {
+    "item": "cissoid of Diocles",
+    "page": 591,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "nappes",
+    "page": 591,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "conic section",
+    "page": 592,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "directrix",
+    "page": 592,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "focus",
+    "page": 592,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "vertex",
+    "page": 592,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "standard form",
+    "page": 593,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "general form",
+    "page": 594,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "major axis",
+    "page": 596,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "minor axis",
+    "page": 597,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "eccentricity",
+    "page": 603,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "focal parameter",
+    "page": 604,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  },
+  {
+    "item": "discriminant",
+    "page": 606,
+    "chapter": 7,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 591
+  }
+]

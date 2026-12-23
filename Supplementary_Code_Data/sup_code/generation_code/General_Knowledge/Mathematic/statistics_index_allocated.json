@@ -1,0 +1,1994 @@
+[
+  {
+    "item": "data",
+    "page": 5,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "statistics",
+    "page": 5,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "descriptive statistics",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "inferential statistics",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "Pearson",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "population",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "Probability",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "sample",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "sampling",
+    "page": 6,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "average",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "Categorical variables",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "data",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "mean",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "Numerical variables",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "parameter",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "proportion",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "representative sample",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "statistic",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "variable",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Introduction and Definitions of Statistics, Probability, and Key Terms",
+    "section_page_start": 5
+  },
+  {
+    "item": "categorical data",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "continuous",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "discrete",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "Qualitative data",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "quantitative continuous data",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "Quantitative data",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "quantitative discrete data",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "bar graph",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "Pareto chart",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "pie chart",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "random sampling",
+    "page": 18,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "cluster sample",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "Convenience sampling",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "Sampling with replacement",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "stratified sample",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "systematic sample",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "nonsampling errors",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "sampling bias",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "sampling errors",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "simple random sampling without replacement",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "population",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "samples",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "Variation",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Data, Sampling, and Variation in Data and Sampling",
+    "section_page_start": 10
+  },
+  {
+    "item": "interval scale",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "level of measurement",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "nominal scale",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "ordinal scale",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "ratio scale",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "frequency",
+    "page": 27,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "relative frequency",
+    "page": 27,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "Cumulative relative frequency",
+    "page": 28,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Frequency, Frequency Tables, and Levels of Measurement",
+    "section_page_start": 26
+  },
+  {
+    "item": "experimental unit",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "explanatory variable",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "lurking variables",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "random assignment",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "response variable",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "treatments",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "Blinding",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "control group",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "double-blind experiment",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "placebo",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "informed consent",
+    "page": 37,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "Institutional Review Boards (IRB)",
+    "page": 37,
+    "chapter": 1,
+    "chapter_title": "Sampling and Data",
+    "section": "Experimental Design and Ethics",
+    "section_page_start": 34
+  },
+  {
+    "item": "outlier",
+    "page": 67,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs",
+    "section_page_start": 66
+  },
+  {
+    "item": "frequency",
+    "page": 75,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "histogram",
+    "page": 75,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "intervals",
+    "page": 75,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "relative frequency",
+    "page": 75,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "Frequency polygons",
+    "page": 80,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "skewed",
+    "page": 81,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "paired data set",
+    "page": 83,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "section_page_start": 75
+  },
+  {
+    "item": "median",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "percentiles",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "quartiles",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "first quartile",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "interquartile range",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "outlier",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "third quartile",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Location of the Data",
+    "section_page_start": 86
+  },
+  {
+    "item": "Box plots",
+    "page": 94,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Box Plots",
+    "section_page_start": 94
+  },
+  {
+    "item": "box-and-whisker plots",
+    "page": 94,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Box Plots",
+    "section_page_start": 94
+  },
+  {
+    "item": "box-whisker plots",
+    "page": 94,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Box Plots",
+    "section_page_start": 94
+  },
+  {
+    "item": "mean",
+    "page": 98,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Center of the Data",
+    "section_page_start": 98
+  },
+  {
+    "item": "median",
+    "page": 98,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Center of the Data",
+    "section_page_start": 98
+  },
+  {
+    "item": "mode",
+    "page": 100,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Center of the Data",
+    "section_page_start": 98
+  },
+  {
+    "item": "sampling distribution",
+    "page": 101,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Center of the Data",
+    "section_page_start": 98
+  },
+  {
+    "item": "frequency table",
+    "page": 102,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Center of the Data",
+    "section_page_start": 98
+  },
+  {
+    "item": "midpoint",
+    "page": 102,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Center of the Data",
+    "section_page_start": 98
+  },
+  {
+    "item": "standard deviation",
+    "page": 107,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Spread of the Data",
+    "section_page_start": 107
+  },
+  {
+    "item": "variance",
+    "page": 108,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Spread of the Data",
+    "section_page_start": 107
+  },
+  {
+    "item": "sampling variability of a statistic",
+    "page": 109,
+    "chapter": 2,
+    "chapter_title": "Descriptive Statistics",
+    "section": "Measures of the Spread of the Data",
+    "section_page_start": 107
+  },
+  {
+    "item": "Equally likely",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "event",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "experiment",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "fair",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "law of large numbers",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "long-term relative frequency",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "outcome",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "Probability",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "sample space",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "unfair",
+    "page": 168,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "\"AND\" Event",
+    "page": 169,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "\"OR\" Event",
+    "page": 169,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "complement of event A",
+    "page": 169,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "conditional probability",
+    "page": 169,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Terminology",
+    "section_page_start": 168
+  },
+  {
+    "item": "dependent events",
+    "page": 173,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Independent and Mutually Exclusive Events",
+    "section_page_start": 172
+  },
+  {
+    "item": "independent events",
+    "page": 173,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Independent and Mutually Exclusive Events",
+    "section_page_start": 172
+  },
+  {
+    "item": "replacement",
+    "page": 173,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Independent and Mutually Exclusive Events",
+    "section_page_start": 172
+  },
+  {
+    "item": "mutually exclusive",
+    "page": 174,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Independent and Mutually Exclusive Events",
+    "section_page_start": 172
+  },
+  {
+    "item": "independent",
+    "page": 179,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Two Basic Rules of Probability",
+    "section_page_start": 179
+  },
+  {
+    "item": "mutually exclusive",
+    "page": 179,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Two Basic Rules of Probability",
+    "section_page_start": 179
+  },
+  {
+    "item": "sample space",
+    "page": 179,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Two Basic Rules of Probability",
+    "section_page_start": 179
+  },
+  {
+    "item": "contingency table",
+    "page": 183,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Contingency Tables",
+    "section_page_start": 183
+  },
+  {
+    "item": "sample space",
+    "page": 189,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Tree and Venn Diagrams",
+    "section_page_start": 189
+  },
+  {
+    "item": "tree diagram",
+    "page": 189,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Tree and Venn Diagrams",
+    "section_page_start": 189
+  },
+  {
+    "item": "Venn diagram",
+    "page": 193,
+    "chapter": 3,
+    "chapter_title": "Probability Topics",
+    "section": "Tree and Venn Diagrams",
+    "section_page_start": 189
+  },
+  {
+    "item": "random variable",
+    "page": 227,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Introduction",
+    "section_page_start": 227
+  },
+  {
+    "item": "probability distribution function",
+    "page": 228,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Probability Distribution Function (PDF) for a Discrete Random Variable",
+    "section_page_start": 228
+  },
+  {
+    "item": "expected value",
+    "page": 230,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Mean or Expected Value and Standard Deviation",
+    "section_page_start": 230
+  },
+  {
+    "item": "mean",
+    "page": 230,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Mean or Expected Value and Standard Deviation",
+    "section_page_start": 230
+  },
+  {
+    "item": "Bernoulli Trial",
+    "page": 237,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Binomial Distribution",
+    "section_page_start": 237
+  },
+  {
+    "item": "binomial probability distribution",
+    "page": 237,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Binomial Distribution",
+    "section_page_start": 237
+  },
+  {
+    "item": "geometric distribution",
+    "page": 245,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Geometric Distribution",
+    "section_page_start": 242
+  },
+  {
+    "item": "hypergeometric probability",
+    "page": 247,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Hypergeometric Distribution",
+    "section_page_start": 247
+  },
+  {
+    "item": "Poisson probability distribution",
+    "page": 250,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Poisson Distribution",
+    "section_page_start": 250
+  },
+  {
+    "item": "hypergeometric experiment",
+    "page": 263,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Formula Review",
+    "section_page_start": 263
+  },
+  {
+    "item": "Poisson probability distribution",
+    "page": 263,
+    "chapter": 4,
+    "chapter_title": "Discrete Random Variables",
+    "section": "Formula Review",
+    "section_page_start": 263
+  },
+  {
+    "item": "probability density function",
+    "page": 291,
+    "chapter": 5,
+    "chapter_title": "Continuous Random Variables",
+    "section": "Introduction",
+    "section_page_start": 291
+  },
+  {
+    "item": "Equally likely",
+    "page": 295,
+    "chapter": 5,
+    "chapter_title": "Continuous Random Variables",
+    "section": "The Uniform Distribution",
+    "section_page_start": 295
+  },
+  {
+    "item": "conditional probability",
+    "page": 299,
+    "chapter": 5,
+    "chapter_title": "Continuous Random Variables",
+    "section": "The Uniform Distribution",
+    "section_page_start": 295
+  },
+  {
+    "item": "exponential distribution",
+    "page": 302,
+    "chapter": 5,
+    "chapter_title": "Continuous Random Variables",
+    "section": "The Exponential Distribution",
+    "section_page_start": 302
+  },
+  {
+    "item": "continuous random variable",
+    "page": 303,
+    "chapter": 5,
+    "chapter_title": "Continuous Random Variables",
+    "section": "The Exponential Distribution",
+    "section_page_start": 302
+  },
+  {
+    "item": "cumulative distribution function (CDF)",
+    "page": 303,
+    "chapter": 5,
+    "chapter_title": "Continuous Random Variables",
+    "section": "The Exponential Distribution",
+    "section_page_start": 302
+  },
+  {
+    "item": "standard normal distribution",
+    "page": 336,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "The Standard Normal Distribution",
+    "section_page_start": 336
+  },
+  {
+    "item": "z-scores",
+    "page": 336,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "The Standard Normal Distribution",
+    "section_page_start": 336
+  },
+  {
+    "item": "Empirical Rule",
+    "page": 338,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "The Standard Normal Distribution",
+    "section_page_start": 336
+  },
+  {
+    "item": "Area to the left",
+    "page": 340,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Using the Normal Distribution",
+    "section_page_start": 340
+  },
+  {
+    "item": "Area to the right",
+    "page": 340,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Using the Normal Distribution",
+    "section_page_start": 340
+  },
+  {
+    "item": "critical value",
+    "page": 343,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Using the Normal Distribution",
+    "section_page_start": 340
+  },
+  {
+    "item": "central limit theorem",
+    "page": 365,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "central limit theorem",
+    "page": 366,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "mean",
+    "page": 366,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normally distributed",
+    "page": 366,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "sample size",
+    "page": 366,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "sample mean",
+    "page": 367,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "standard error of the mean",
+    "page": 367,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "central limit theorem for means",
+    "page": 368,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "mean",
+    "page": 368,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "central limit theorem for sums",
+    "page": 370,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normally distributed",
+    "page": 370,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "sample size",
+    "page": 371,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "percentile",
+    "page": 372,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "central limit theorem",
+    "page": 373,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "law of large numbers",
+    "page": 374,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "mean",
+    "page": 374,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "uniform distribution",
+    "page": 374,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "exponential distribution",
+    "page": 376,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "binomial distribution",
+    "page": 380,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "continuity correction factor",
+    "page": 380,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normal approximation to the binomial",
+    "page": 380,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "inferential statistics",
+    "page": 405,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "parameter",
+    "page": 405,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "confidence interval",
+    "page": 406,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Empirical Rule",
+    "page": 406,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "margin of error",
+    "page": 406,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "point estimate",
+    "page": 406,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "confidence level",
+    "page": 407,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "error bound for a population mean",
+    "page": 407,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "confidence interval",
+    "page": 416,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "standard deviation",
+    "page": 416,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "degrees of freedom",
+    "page": 417,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "error bound for a population mean",
+    "page": 417,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normal distribution",
+    "page": 417,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Student's t-distribution",
+    "page": 417,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "z-score",
+    "page": 417,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "binomial distribution",
+    "page": 420,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "confidence intervals",
+    "page": 420,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "confidence level",
+    "page": 420,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "error bound",
+    "page": 420,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normal distribution",
+    "page": 421,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "confidence intervals",
+    "page": 461,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "hypothesis testing",
+    "page": 461,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "alternative hypothesis",
+    "page": 462,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "hypotheses",
+    "page": 462,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "null hypothesis",
+    "page": 462,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Type I error",
+    "page": 464,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Type II error",
+    "page": 464,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "assumption",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "binomial distribution",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "hypothesis test",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normally distributed",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "null hypothesis",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "p-value",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "simple random sample",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "standard deviation",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Student's t-distribution",
+    "page": 467,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "a",
+    "page": 468,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Central Limit Theorem",
+    "page": 468,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "null hypothesis",
+    "page": 468,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Type I error",
+    "page": 468,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "hypothesis test",
+    "page": 469,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "level of significance",
+    "page": 469,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "p-value",
+    "page": 469,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "standard deviation",
+    "page": 471,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "hypothesis test",
+    "page": 487,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Independent groups",
+    "page": 511,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "matched pairs",
+    "page": 511,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "degrees of freedom (df)",
+    "page": 512,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "standard error",
+    "page": 512,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "random variable",
+    "page": 513,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Cohen's d",
+    "page": 518,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "normal distribution",
+    "page": 520,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "test statistic",
+    "page": 520,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "The standard deviation",
+    "page": 520,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "random variable",
+    "page": 521,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "pooled proportion",
+    "page": 523,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "chi-square distribution",
+    "page": 564,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "expected values",
+    "page": 565,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "goodness-of-fit test",
+    "page": 565,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "observed values",
+    "page": 565,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "contingency table",
+    "page": 574,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "test of independence",
+    "page": 574,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "test for homogeneity",
+    "page": 578,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "population variance",
+    "page": 582,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "test of a single variance",
+    "page": 582,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "bivariate",
+    "page": 617,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "multivariate",
+    "page": 617,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Least-Squares Line",
+    "page": 623,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Line of Best Fit",
+    "page": 623,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "linear regression",
+    "page": 623,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "absolute value of a residual",
+    "page": 625,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "least-squares regression line",
+    "page": 625,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "residual",
+    "page": 625,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Sum of Squared Errors (SSE)",
+    "page": 625,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "coefficient of determination",
+    "page": 630,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "extrapolation",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "influential points",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "interpolation",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "outliers",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "potential outlier",
+    "page": 639,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Analysis of Variance",
+    "page": 679,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "equal standard deviations",
+    "page": 679,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "one-way ANOVA",
+    "page": 679,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "variances",
+    "page": 679,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "F distribution",
+    "page": 680,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "F ratio",
+    "page": 680,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "sum of squares",
+    "page": 680,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Variance between samples",
+    "page": 680,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "Variance within samples",
+    "page": 680,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "mean square",
+    "page": 681,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  },
+  {
+    "item": "balanced design",
+    "page": 687,
+    "chapter": 6,
+    "chapter_title": "The Normal Distribution",
+    "section": "Normal Distribution (Pinkie Length)",
+    "section_page_start": 348
+  }
+]

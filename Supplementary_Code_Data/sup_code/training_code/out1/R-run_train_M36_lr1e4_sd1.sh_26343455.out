@@ -1,0 +1,379 @@
+[Seed] seed=1
+[Shuffle] train=True
+[Dynamic] dynamic_batching=True dynamic_max_seq_len=4096
+Loading weights:   0%|          | 0/225 [00:00<?, ?it/s]Loading weights: 100%|██████████| 225/225 [00:00<00:00, 28170.70it/s]
+[Tokenizer] added_special_tokens=0
+[Args] seq_len=512
+Total parameters: 203,603,968
+Trainable parameters: 203,603,968
+Non-trainable parameters: 0
+{'total_params': 203603968, 'trainable_params': 203603968, 'non_trainable_params': 0}
+[Data] train examples = 228098
+[Data] val examples   = 71032
+[KeywordEval Data] file = /home/ych22001/LLM/AI_Physician/Instruction_tuning/evaluate_FT_GPTGoldStandard/MedGoldQAregex_10.jsonl
+[KeywordEval Data] examples = 100
+[LR] total_steps=53475
+[META] wrote: /home/ych22001/LLM/AI_Physician/Instruction_tuning/dynbatch_ITqamix_conversation/M36_lr1e4_sd1/controls_meta.json
+[STATS] writing new CSV to: /home/ych22001/LLM/AI_Physician/Instruction_tuning/dynbatch_ITqamix_conversation/M36_lr1e4_sd1/all_stats.csv
+[INIT] step_offset=0
+[INIT] tokens_seen=0
+[KeywordEval] enabled=True file=/home/ych22001/LLM/AI_Physician/Instruction_tuning/evaluate_FT_GPTGoldStandard/MedGoldQAregex_10.jsonl n=all max_new_tokens=512
+[2026-07-14 17:11:26,338] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+{'val1_loss': '7.937', 'val1_model_preparation_time': '0.0032', 'val1_accuracy': '0.000355', 'val1_runtime': '1135', 'val1_samples_per_second': '62.61', 'val1_steps_per_second': '0.978', 'epoch': 0}
+[KeywordEval] using 100/100 validation examples for step 0
+[KeywordEval Progress] 1/100 | correct=0
+[KeywordEval Progress] 2/100 | correct=0
+[KeywordEval Progress] 3/100 | correct=0
+[KeywordEval Progress] 4/100 | correct=0
+[KeywordEval Progress] 5/100 | correct=0
+[KeywordEval Progress] 6/100 | correct=0
+[KeywordEval Progress] 7/100 | correct=0
+[KeywordEval Progress] 8/100 | correct=0
+[KeywordEval Progress] 9/100 | correct=0
+[KeywordEval Progress] 10/100 | correct=0
+[KeywordEval Progress] 11/100 | correct=0
+[KeywordEval Progress] 12/100 | correct=0
+[KeywordEval Progress] 13/100 | correct=0
+[KeywordEval Progress] 14/100 | correct=0
+[KeywordEval Progress] 15/100 | correct=0
+[KeywordEval Progress] 16/100 | correct=0
+[KeywordEval Progress] 17/100 | correct=0
+[KeywordEval Progress] 18/100 | correct=0
+[KeywordEval Progress] 19/100 | correct=0
+[KeywordEval Progress] 20/100 | correct=0
+[KeywordEval Progress] 21/100 | correct=0
+[KeywordEval Progress] 22/100 | correct=0
+[KeywordEval Progress] 23/100 | correct=0
+[KeywordEval Progress] 24/100 | correct=0
+[KeywordEval Progress] 25/100 | correct=0
+[KeywordEval Progress] 26/100 | correct=0
+[KeywordEval Progress] 27/100 | correct=0
+[KeywordEval Progress] 28/100 | correct=0
+[KeywordEval Progress] 29/100 | correct=0
+[KeywordEval Progress] 30/100 | correct=0
+[KeywordEval Progress] 31/100 | correct=0
+[KeywordEval Progress] 32/100 | correct=0
+[KeywordEval Progress] 33/100 | correct=0
+[KeywordEval Progress] 34/100 | correct=0
+[KeywordEval Progress] 35/100 | correct=0
+[KeywordEval Progress] 36/100 | correct=0
+[KeywordEval Progress] 37/100 | correct=0
+[KeywordEval Progress] 38/100 | correct=0
+[KeywordEval Progress] 39/100 | correct=0
+[KeywordEval Progress] 40/100 | correct=0
+[KeywordEval Progress] 41/100 | correct=0
+[KeywordEval Progress] 42/100 | correct=0
+[KeywordEval Progress] 43/100 | correct=0
+[KeywordEval Progress] 44/100 | correct=0
+[KeywordEval Progress] 45/100 | correct=0
+[KeywordEval Progress] 46/100 | correct=0
+[KeywordEval Progress] 47/100 | correct=0
+[KeywordEval Progress] 48/100 | correct=0
+[KeywordEval Progress] 49/100 | correct=0
+[KeywordEval Progress] 50/100 | correct=0
+[KeywordEval Progress] 51/100 | correct=0
+[KeywordEval Progress] 52/100 | correct=0
+[KeywordEval Progress] 53/100 | correct=0
+[KeywordEval Progress] 54/100 | correct=0
+[KeywordEval Progress] 55/100 | correct=0
+[KeywordEval Progress] 56/100 | correct=0
+[KeywordEval Progress] 57/100 | correct=0
+[KeywordEval Progress] 58/100 | correct=0
+[KeywordEval Progress] 59/100 | correct=0
+[KeywordEval Progress] 60/100 | correct=0
+[KeywordEval Progress] 61/100 | correct=0
+[KeywordEval Progress] 62/100 | correct=0
+[KeywordEval Progress] 63/100 | correct=0
+[KeywordEval Progress] 64/100 | correct=0
+[KeywordEval Progress] 65/100 | correct=0
+[KeywordEval Progress] 66/100 | correct=0
+[KeywordEval Progress] 67/100 | correct=0
+[KeywordEval Progress] 68/100 | correct=0
+[KeywordEval Progress] 69/100 | correct=0
+[KeywordEval Progress] 70/100 | correct=0
+[KeywordEval Progress] 71/100 | correct=0
+[KeywordEval Progress] 72/100 | correct=0
+[KeywordEval Progress] 73/100 | correct=0
+[KeywordEval Progress] 74/100 | correct=0
+[KeywordEval Progress] 75/100 | correct=0
+[KeywordEval Progress] 76/100 | correct=0
+[KeywordEval Progress] 77/100 | correct=0
+[KeywordEval Progress] 78/100 | correct=0
+[KeywordEval Progress] 79/100 | correct=0
+[KeywordEval Progress] 80/100 | correct=0
+[KeywordEval Progress] 81/100 | correct=0
+[KeywordEval Progress] 82/100 | correct=0
+[KeywordEval Progress] 83/100 | correct=0
+[KeywordEval Progress] 84/100 | correct=0
+[KeywordEval Progress] 85/100 | correct=0
+[KeywordEval Progress] 86/100 | correct=0
+[KeywordEval Progress] 87/100 | correct=0
+[KeywordEval Progress] 88/100 | correct=0
+[KeywordEval Progress] 89/100 | correct=0
+[KeywordEval Progress] 90/100 | correct=0
+[KeywordEval Progress] 91/100 | correct=0
+[KeywordEval Progress] 92/100 | correct=0
+[KeywordEval Progress] 93/100 | correct=0
+[KeywordEval Progress] 94/100 | correct=0
+[KeywordEval Progress] 95/100 | correct=0
+[KeywordEval Progress] 96/100 | correct=0
+[KeywordEval Progress] 97/100 | correct=0
+[KeywordEval Progress] 98/100 | correct=0
+[KeywordEval Progress] 99/100 | correct=0
+[KeywordEval Progress] 100/100 | correct=0
+[KeywordEval Saved] /home/ych22001/LLM/AI_Physician/Instruction_tuning/dynbatch_ITqamix_conversation/M36_lr1e4_sd1/keyword_eval_outputs_step_0.csv
+[KeywordEval] correct/total=0/100 accuracy=0.000000
+[KeywordEval] total_correct=0
+[KeywordEval] total_fail=100
+[KeywordEval] total_qa_pairs=100
+[KeywordEval] avg_token_per_second=51.516050
+{'val1_loss': '7.937', 'val1_model_preparation_time': '0.0032', 'val1_accuracy': '0.000355', 'val1_runtime': '1136', 'val1_samples_per_second': '62.51', 'val1_steps_per_second': '0.977', 'epoch': 0}
+{'phase': 'FinetuneQA', 'step': 0, 'lr': nan, 'tokens_seen': 0, 'seq_mode': 'dynamic', 'val1_loss': 7.936724662780762, 'val1_accuracy': 0.00035495746409437435, 'val1_perplexity': 2798.1804979615067}
+{'phase': 'FinetuneQA', 'step': 0, 'lr': nan, 'tokens_seen': 0, 'seq_mode': 'dynamic', 'val1_loss': 7.936724662780762, 'val1_accuracy': 0.00035495746409437435, 'val1_perplexity': 2798.1804979615067}
+[WarmupCosineReturn] init step=0 lr=1.000000e-05
+{'phase': 'FinetuneQA', 'step': 1, 'lr': 1.0090000000000002e-05, 'tokens_seen': 16659, 'train_loss': 7.9178385734558105, 'train_accuracy': nan, 'train_n_tokens': 0, 'train_perplexity': 2745.829717933092, 'seq_mode': 'dynamic'}
+{'loss': '7.918', 'grad_norm': '6.844', 'learning_rate': '0.0001', 'epoch': '0.0002805'}
+[OOM] CUDA out of memory with batch_size=64. Retrying with batch_size=32.
+[LR] recalculated total_steps=106935
+{'val1_loss': '7.626', 'val1_model_preparation_time': '0.003', 'val1_accuracy': '0.003036', 'val1_runtime': '1136', 'val1_samples_per_second': '62.5', 'val1_steps_per_second': '0.977', 'epoch': 0}
+{'val1_loss': '7.626', 'val1_model_preparation_time': '0.003', 'val1_accuracy': '0.003036', 'val1_runtime': '1136', 'val1_samples_per_second': '62.51', 'val1_steps_per_second': '0.977', 'epoch': 0}
+{'phase': 'FinetuneQA', 'step': 0, 'lr': nan, 'tokens_seen': 0, 'seq_mode': 'dynamic', 'val1_loss': 7.626195907592773, 'val1_accuracy': 0.0030355474135704, 'val1_perplexity': 2051.2320827961066}
+{'phase': 'FinetuneQA', 'step': 0, 'lr': nan, 'tokens_seen': 0, 'seq_mode': 'dynamic', 'val1_loss': 7.626195907592773, 'val1_accuracy': 0.0030355474135704, 'val1_perplexity': 2051.2320827961066}
+[WarmupCosineReturn] init step=0 lr=1.000000e-05
+{'phase': 'FinetuneQA', 'step': 1, 'lr': 1.0090000000000002e-05, 'tokens_seen': 8096, 'train_loss': 7.546407699584961, 'train_accuracy': nan, 'train_n_tokens': 0, 'train_perplexity': 1893.926941948033, 'seq_mode': 'dynamic'}
+{'loss': '7.546', 'grad_norm': '5.767', 'learning_rate': '0.0001', 'epoch': '0.0001403'}
+[OOM] CUDA out of memory with batch_size=32. Retrying with batch_size=16.
+[LR] recalculated total_steps=213855
+{'val1_loss': '1.898', 'val1_model_preparation_time': '0.003', 'val1_accuracy': '0.5852', 'val1_runtime': '1139', 'val1_samples_per_second': '62.38', 'val1_steps_per_second': '0.975', 'epoch': 0}
+{'val1_loss': '1.898', 'val1_model_preparation_time': '0.003', 'val1_accuracy': '0.5852', 'val1_runtime': '1138', 'val1_samples_per_second': '62.4', 'val1_steps_per_second': '0.975', 'epoch': 0}
+{'phase': 'FinetuneQA', 'step': 0, 'lr': nan, 'tokens_seen': 0, 'seq_mode': 'dynamic', 'val1_loss': 1.8975838422775269, 'val1_accuracy': 0.5852377970912609, 'val1_perplexity': 6.66975976660081}
+{'phase': 'FinetuneQA', 'step': 0, 'lr': nan, 'tokens_seen': 0, 'seq_mode': 'dynamic', 'val1_loss': 1.8975838422775269, 'val1_accuracy': 0.5852377970912609, 'val1_perplexity': 6.66975976660081}
+[WarmupCosineReturn] init step=0 lr=1.000000e-05
+{'phase': 'FinetuneQA', 'step': 1, 'lr': 1.0090000000000002e-05, 'tokens_seen': 3409, 'train_loss': 2.0220541954040527, 'train_accuracy': nan, 'train_n_tokens': 0, 'train_perplexity': 7.553826041796591, 'seq_mode': 'dynamic'}
+{'loss': '2.022', 'grad_norm': '1.831', 'learning_rate': '0.0001', 'epoch': '7.014e-05'}
+{'phase': 'FinetuneQA', 'step': 14257, 'lr': 8.655535202498146e-05, 'tokens_seen': 56319912, 'train_loss': 1.4789712993651796, 'train_accuracy': nan, 'train_n_tokens': 0, 'train_perplexity': 4.388428978473708, 'seq_mode': 'dynamic'}
+{'loss': '1.479', 'grad_norm': '4.454', 'learning_rate': '0.0001', 'epoch': '1'}
+{'eval_loss': '1.358', 'eval_model_preparation_time': '0.003', 'eval_accuracy': '0.6688', 'eval_runtime': '1139', 'eval_samples_per_second': '62.38', 'eval_steps_per_second': '0.975', 'epoch': '1'}
+[KeywordEval] using 100/100 validation examples for step 14257
+[KeywordEval Progress] 1/100 | correct=0
+[KeywordEval Progress] 2/100 | correct=0
+[KeywordEval Progress] 3/100 | correct=0
+[KeywordEval Progress] 4/100 | correct=0
+[KeywordEval Progress] 5/100 | correct=0
+[KeywordEval Progress] 6/100 | correct=0
+[KeywordEval Progress] 7/100 | correct=0
+[KeywordEval Progress] 8/100 | correct=0
+[KeywordEval Progress] 9/100 | correct=0
+[KeywordEval Progress] 10/100 | correct=0
+[KeywordEval Progress] 11/100 | correct=0
+[KeywordEval Progress] 12/100 | correct=0
+[KeywordEval Progress] 13/100 | correct=0
+[KeywordEval Progress] 14/100 | correct=0
+[KeywordEval Progress] 15/100 | correct=0
+[KeywordEval Progress] 16/100 | correct=0
+[KeywordEval Progress] 17/100 | correct=0
+[KeywordEval Progress] 18/100 | correct=0
+[KeywordEval Progress] 19/100 | correct=0
+[KeywordEval Progress] 20/100 | correct=0
+[KeywordEval Progress] 21/100 | correct=0
+[KeywordEval Progress] 22/100 | correct=0
+[KeywordEval Progress] 23/100 | correct=0
+[KeywordEval Progress] 24/100 | correct=0
+[KeywordEval Progress] 25/100 | correct=0
+[KeywordEval Progress] 26/100 | correct=1
+[KeywordEval Progress] 27/100 | correct=2
+[KeywordEval Progress] 28/100 | correct=2
+[KeywordEval Progress] 29/100 | correct=2
+[KeywordEval Progress] 30/100 | correct=2
+[KeywordEval Progress] 31/100 | correct=2
+[KeywordEval Progress] 32/100 | correct=2
+[KeywordEval Progress] 33/100 | correct=2
+[KeywordEval Progress] 34/100 | correct=2
+[KeywordEval Progress] 35/100 | correct=2
+[KeywordEval Progress] 36/100 | correct=3
+[KeywordEval Progress] 37/100 | correct=3
+[KeywordEval Progress] 38/100 | correct=3
+[KeywordEval Progress] 39/100 | correct=3
+[KeywordEval Progress] 40/100 | correct=4
+[KeywordEval Progress] 41/100 | correct=4
+[KeywordEval Progress] 42/100 | correct=4
+[KeywordEval Progress] 43/100 | correct=4
+[KeywordEval Progress] 44/100 | correct=4
+[KeywordEval Progress] 45/100 | correct=4
+[KeywordEval Progress] 46/100 | correct=4
+[KeywordEval Progress] 47/100 | correct=4
+[KeywordEval Progress] 48/100 | correct=5
+[KeywordEval Progress] 49/100 | correct=5
+[KeywordEval Progress] 50/100 | correct=5
+[KeywordEval Progress] 51/100 | correct=6
+[KeywordEval Progress] 52/100 | correct=7
+[KeywordEval Progress] 53/100 | correct=7
+[KeywordEval Progress] 54/100 | correct=7
+[KeywordEval Progress] 55/100 | correct=7
+[KeywordEval Progress] 56/100 | correct=7
+[KeywordEval Progress] 57/100 | correct=7
+[KeywordEval Progress] 58/100 | correct=7
+[KeywordEval Progress] 59/100 | correct=7
+[KeywordEval Progress] 60/100 | correct=7
+[KeywordEval Progress] 61/100 | correct=7
+[KeywordEval Progress] 62/100 | correct=7
+[KeywordEval Progress] 63/100 | correct=7
+[KeywordEval Progress] 64/100 | correct=7
+[KeywordEval Progress] 65/100 | correct=7
+[KeywordEval Progress] 66/100 | correct=7
+[KeywordEval Progress] 67/100 | correct=7
+[KeywordEval Progress] 68/100 | correct=7
+[KeywordEval Progress] 69/100 | correct=7
+[KeywordEval Progress] 70/100 | correct=7
+[KeywordEval Progress] 71/100 | correct=8
+[KeywordEval Progress] 72/100 | correct=8
+[KeywordEval Progress] 73/100 | correct=8
+[KeywordEval Progress] 74/100 | correct=8
+[KeywordEval Progress] 75/100 | correct=8
+[KeywordEval Progress] 76/100 | correct=8
+[KeywordEval Progress] 77/100 | correct=8
+[KeywordEval Progress] 78/100 | correct=8
+[KeywordEval Progress] 79/100 | correct=9
+[KeywordEval Progress] 80/100 | correct=9
+[KeywordEval Progress] 81/100 | correct=10
+[KeywordEval Progress] 82/100 | correct=10
+[KeywordEval Progress] 83/100 | correct=10
+[KeywordEval Progress] 84/100 | correct=10
+[KeywordEval Progress] 85/100 | correct=10
+[KeywordEval Progress] 86/100 | correct=10
+[KeywordEval Progress] 87/100 | correct=10
+[KeywordEval Progress] 88/100 | correct=10
+[KeywordEval Progress] 89/100 | correct=10
+[KeywordEval Progress] 90/100 | correct=10
+[KeywordEval Progress] 91/100 | correct=10
+[KeywordEval Progress] 92/100 | correct=11
+[KeywordEval Progress] 93/100 | correct=11
+[KeywordEval Progress] 94/100 | correct=12
+[KeywordEval Progress] 95/100 | correct=12
+[KeywordEval Progress] 96/100 | correct=13
+[KeywordEval Progress] 97/100 | correct=13
+[KeywordEval Progress] 98/100 | correct=13
+[KeywordEval Progress] 99/100 | correct=13
+[KeywordEval Progress] 100/100 | correct=13
+[KeywordEval Saved] /home/ych22001/LLM/AI_Physician/Instruction_tuning/dynbatch_ITqamix_conversation/M36_lr1e4_sd1/keyword_eval_outputs_step_14257.csv
+[KeywordEval] correct/total=13/100 accuracy=0.130000
+[KeywordEval] total_correct=13
+[KeywordEval] total_fail=87
+[KeywordEval] total_qa_pairs=100
+[KeywordEval] avg_token_per_second=54.030603
+{'val1_loss': '1.358', 'val1_model_preparation_time': '0.003', 'val1_accuracy': '0.6688', 'val1_runtime': '1139', 'val1_samples_per_second': '62.39', 'val1_steps_per_second': '0.975', 'epoch': '1'}
+{'phase': 'FinetuneQA', 'step': 14257, 'lr': 8.655535202498146e-05, 'tokens_seen': 56319912, 'seq_mode': 'dynamic', 'val1_loss': 1.3580862283706665, 'val1_accuracy': 0.6687693573866343, 'val1_perplexity': 3.888744007989012}
+{'phase': 'FinetuneQA', 'step': 28514, 'lr': 5.156435771157465e-05, 'tokens_seen': 112639824, 'train_loss': 0.8813008385135372, 'train_accuracy': nan, 'train_n_tokens': 0, 'train_perplexity': 2.4140379383315245, 'seq_mode': 'dynamic'}
+{'loss': '0.8813', 'grad_norm': '5.982', 'learning_rate': '0.0001', 'epoch': '2'}
+{'eval_loss': '1.303', 'eval_model_preparation_time': '0.003', 'eval_accuracy': '0.6834', 'eval_runtime': '1139', 'eval_samples_per_second': '62.38', 'eval_steps_per_second': '0.975', 'epoch': '2'}
+[KeywordEval] using 100/100 validation examples for step 28514
+[KeywordEval Progress] 1/100 | correct=0
+[KeywordEval Progress] 2/100 | correct=0
+[KeywordEval Progress] 3/100 | correct=0
+[KeywordEval Progress] 4/100 | correct=0
+[KeywordEval Progress] 5/100 | correct=0
+[KeywordEval Progress] 6/100 | correct=0
+[KeywordEval Progress] 7/100 | correct=0
+[KeywordEval Progress] 8/100 | correct=0
+[KeywordEval Progress] 9/100 | correct=0
+[KeywordEval Progress] 10/100 | correct=0
+[KeywordEval Progress] 11/100 | correct=0
+[KeywordEval Progress] 12/100 | correct=0
+[KeywordEval Progress] 13/100 | correct=0
+[KeywordEval Progress] 14/100 | correct=0
+[KeywordEval Progress] 15/100 | correct=0
+[KeywordEval Progress] 16/100 | correct=0
+[KeywordEval Progress] 17/100 | correct=0
+[KeywordEval Progress] 18/100 | correct=1
+[KeywordEval Progress] 19/100 | correct=1
+[KeywordEval Progress] 20/100 | correct=1
+[KeywordEval Progress] 21/100 | correct=1
+[KeywordEval Progress] 22/100 | correct=1
+[KeywordEval Progress] 23/100 | correct=1
+[KeywordEval Progress] 24/100 | correct=1
+[KeywordEval Progress] 25/100 | correct=1
+[KeywordEval Progress] 26/100 | correct=2
+[KeywordEval Progress] 27/100 | correct=2
+[KeywordEval Progress] 28/100 | correct=2
+[KeywordEval Progress] 29/100 | correct=2
+[KeywordEval Progress] 30/100 | correct=2
+[KeywordEval Progress] 31/100 | correct=3
+[KeywordEval Progress] 32/100 | correct=3
+[KeywordEval Progress] 33/100 | correct=3
+[KeywordEval Progress] 34/100 | correct=3
+[KeywordEval Progress] 35/100 | correct=3
+[KeywordEval Progress] 36/100 | correct=4
+[KeywordEval Progress] 37/100 | correct=4
+[KeywordEval Progress] 38/100 | correct=4
+[KeywordEval Progress] 39/100 | correct=4
+[KeywordEval Progress] 40/100 | correct=5
+[KeywordEval Progress] 41/100 | correct=5
+[KeywordEval Progress] 42/100 | correct=5
+[KeywordEval Progress] 43/100 | correct=5
+[KeywordEval Progress] 44/100 | correct=5
+[KeywordEval Progress] 45/100 | correct=5
+[KeywordEval Progress] 46/100 | correct=5
+[KeywordEval Progress] 47/100 | correct=5
+[KeywordEval Progress] 48/100 | correct=5
+[KeywordEval Progress] 49/100 | correct=5
+[KeywordEval Progress] 50/100 | correct=6
+[KeywordEval Progress] 51/100 | correct=6
+[KeywordEval Progress] 52/100 | correct=6
+[KeywordEval Progress] 53/100 | correct=6
+[KeywordEval Progress] 54/100 | correct=6
+[KeywordEval Progress] 55/100 | correct=6
+[KeywordEval Progress] 56/100 | correct=6
+[KeywordEval Progress] 57/100 | correct=6
+[KeywordEval Progress] 58/100 | correct=6
+[KeywordEval Progress] 59/100 | correct=6
+[KeywordEval Progress] 60/100 | correct=6
+[KeywordEval Progress] 61/100 | correct=6
+[KeywordEval Progress] 62/100 | correct=6
+[KeywordEval Progress] 63/100 | correct=6
+[KeywordEval Progress] 64/100 | correct=6
+[KeywordEval Progress] 65/100 | correct=6
+[KeywordEval Progress] 66/100 | correct=6
+[KeywordEval Progress] 67/100 | correct=6
+[KeywordEval Progress] 68/100 | correct=6
+[KeywordEval Progress] 69/100 | correct=6
+[KeywordEval Progress] 70/100 | correct=6
+[KeywordEval Progress] 71/100 | correct=6
+[KeywordEval Progress] 72/100 | correct=6
+[KeywordEval Progress] 73/100 | correct=6
+[KeywordEval Progress] 74/100 | correct=6
+[KeywordEval Progress] 75/100 | correct=6
+[KeywordEval Progress] 76/100 | correct=6
+[KeywordEval Progress] 77/100 | correct=6
+[KeywordEval Progress] 78/100 | correct=6
+[KeywordEval Progress] 79/100 | correct=6
+[KeywordEval Progress] 80/100 | correct=6
+[KeywordEval Progress] 81/100 | correct=7
+[KeywordEval Progress] 82/100 | correct=7
+[KeywordEval Progress] 83/100 | correct=7
+[KeywordEval Progress] 84/100 | correct=7
+[KeywordEval Progress] 85/100 | correct=7
+[KeywordEval Progress] 86/100 | correct=7
+[KeywordEval Progress] 87/100 | correct=7
+[KeywordEval Progress] 88/100 | correct=7
+[KeywordEval Progress] 89/100 | correct=7
+[KeywordEval Progress] 90/100 | correct=7
+[KeywordEval Progress] 91/100 | correct=7
+[KeywordEval Progress] 92/100 | correct=8
+[KeywordEval Progress] 93/100 | correct=8
+[KeywordEval Progress] 94/100 | correct=8
+[KeywordEval Progress] 95/100 | correct=8
+[KeywordEval Progress] 96/100 | correct=8
+[KeywordEval Progress] 97/100 | correct=8
+[KeywordEval Progress] 98/100 | correct=8
+[KeywordEval Progress] 99/100 | correct=8
+[KeywordEval Progress] 100/100 | correct=8
+[KeywordEval Saved] /home/ych22001/LLM/AI_Physician/Instruction_tuning/dynbatch_ITqamix_conversation/M36_lr1e4_sd1/keyword_eval_outputs_step_28514.csv
+[KeywordEval] correct/total=8/100 accuracy=0.080000
+[KeywordEval] total_correct=8
+[KeywordEval] total_fail=92
+[KeywordEval] total_qa_pairs=100
+[KeywordEval] avg_token_per_second=54.113736
+{'val1_loss': '1.303', 'val1_model_preparation_time': '0.003', 'val1_accuracy': '0.6834', 'val1_runtime': '1139', 'val1_samples_per_second': '62.37', 'val1_steps_per_second': '0.975', 'epoch': '2'}
+{'phase': 'FinetuneQA', 'step': 28514, 'lr': 5.156435771157465e-05, 'tokens_seen': 112639824, 'seq_mode': 'dynamic', 'val1_loss': 1.302633285522461, 'val1_accuracy': 0.683441000373875, 'val1_perplexity': 3.6789717063907488}
+{'phase': 'FinetuneQA', 'step': 42771, 'lr': 1.8928036011531856e-05, 'tokens_seen': 168959736, 'train_loss': 0.5007155202269061, 'train_accuracy': nan, 'train_n_tokens': 0, 'train_perplexity': 1.6499013862657745, 'seq_mode': 'dynamic'}
+[2026-07-15T05:08:06.039] error: *** JOB 26343455 ON gpu23 CANCELLED AT 2026-07-15T05:08:06 DUE TO TIME LIMIT ***

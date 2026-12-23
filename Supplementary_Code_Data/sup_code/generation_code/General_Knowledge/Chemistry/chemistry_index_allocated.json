@@ -1,0 +1,6834 @@
+[
+  {
+    "item": "chemistry",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "hypothesis",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "laws",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "macroscopic domain",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "microscopic domain",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "scientific method",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "theories",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "symbolic domain",
+    "page": 13,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Chemistry in Context",
+    "section_page_start": 9
+  },
+  {
+    "item": "gas",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "liquid",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "matter",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "plasma",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "solid",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "law of conservation of matter",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "mass",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "weight",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "compounds",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "elements",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "pure substance",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "heterogeneous mixture",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "homogeneous mixture",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "mixture",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "solution",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "atom",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "Dalton",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "molecule",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Phases and Classification of Matter",
+    "section_page_start": 14
+  },
+  {
+    "item": "physical change",
+    "page": 23,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Physical and Chemical Properties",
+    "section_page_start": 23
+  },
+  {
+    "item": "physical property",
+    "page": 23,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Physical and Chemical Properties",
+    "section_page_start": 23
+  },
+  {
+    "item": "chemical change",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Physical and Chemical Properties",
+    "section_page_start": 23
+  },
+  {
+    "item": "chemical property",
+    "page": 24,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Physical and Chemical Properties",
+    "section_page_start": 23
+  },
+  {
+    "item": "extensive property",
+    "page": 25,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Physical and Chemical Properties",
+    "section_page_start": 23
+  },
+  {
+    "item": "intensive property",
+    "page": 25,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Physical and Chemical Properties",
+    "section_page_start": 23
+  },
+  {
+    "item": "International System of Units",
+    "page": 28,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "SI Units",
+    "page": 28,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "units",
+    "page": 28,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "length",
+    "page": 29,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "meter (m)",
+    "page": 29,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "Celsius (°C)",
+    "page": 30,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "IUPAC",
+    "page": 30,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "kelvin (K)",
+    "page": 30,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "kilogram (kg)",
+    "page": 30,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "cubic centimeter (cm3)",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "cubic meter (m3)",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "density",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "liter (L)",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "milliliter (mL)",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "second (s)",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "volume",
+    "page": 31,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurements",
+    "section_page_start": 27
+  },
+  {
+    "item": "exact number",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "uncertainty",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "significant digits",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "significant figures",
+    "page": 35,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "rounding",
+    "page": 36,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "accuracy",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "precision",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Measurement Uncertainty, Accuracy, and Precision",
+    "section_page_start": 33
+  },
+  {
+    "item": "dimensional analysis",
+    "page": 42,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Mathematical Treatment of Measurement Results",
+    "section_page_start": 41
+  },
+  {
+    "item": "factor-label method",
+    "page": 42,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Mathematical Treatment of Measurement Results",
+    "section_page_start": 41
+  },
+  {
+    "item": "unit conversion factor",
+    "page": 42,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Mathematical Treatment of Measurement Results",
+    "section_page_start": 41
+  },
+  {
+    "item": "Fahrenheit",
+    "page": 45,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Mathematical Treatment of Measurement Results",
+    "section_page_start": 41
+  },
+  {
+    "item": "temperature",
+    "page": 45,
+    "chapter": 1,
+    "chapter_title": "Essential Ideas",
+    "section": "Mathematical Treatment of Measurement Results",
+    "section_page_start": 41
+  },
+  {
+    "item": "atom",
+    "page": 62,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Early Ideas in Atomic Theory",
+    "section_page_start": 62
+  },
+  {
+    "item": "Dalton’s atomic theory",
+    "page": 62,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Early Ideas in Atomic Theory",
+    "section_page_start": 62
+  },
+  {
+    "item": "element",
+    "page": 62,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Early Ideas in Atomic Theory",
+    "section_page_start": 62
+  },
+  {
+    "item": "law of constant composition",
+    "page": 64,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Early Ideas in Atomic Theory",
+    "section_page_start": 62
+  },
+  {
+    "item": "law of definite proportions",
+    "page": 64,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Early Ideas in Atomic Theory",
+    "section_page_start": 62
+  },
+  {
+    "item": "law of multiple proportions",
+    "page": 64,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Early Ideas in Atomic Theory",
+    "section_page_start": 62
+  },
+  {
+    "item": "cathode ray",
+    "page": 66,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Thomson",
+    "page": 66,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "electron",
+    "page": 67,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Millikan",
+    "page": 67,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Nagaoka",
+    "page": 68,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "alpha particles",
+    "page": 69,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Geiger",
+    "page": 69,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Marsden",
+    "page": 69,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "nucleus",
+    "page": 69,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Rutherford",
+    "page": 69,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Chadwick",
+    "page": 70,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "isotopes",
+    "page": 70,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "neutrons",
+    "page": 70,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "proton",
+    "page": 70,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "Soddy",
+    "page": 70,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Evolution of Atomic Theory",
+    "section_page_start": 66
+  },
+  {
+    "item": "atomic mass unit (amu)",
+    "page": 71,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "Dalton (Da)",
+    "page": 71,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "fundamental unit of charge (e)",
+    "page": 71,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "unified atomic mass unit (u)",
+    "page": 71,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "anion",
+    "page": 72,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "atomic number (Z)",
+    "page": 72,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "cations",
+    "page": 72,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "ion",
+    "page": 72,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "mass number (A)",
+    "page": 72,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "chemical symbol",
+    "page": 73,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "atomic mass",
+    "page": 77,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Atomic Structure and Symbolism",
+    "section_page_start": 71
+  },
+  {
+    "item": "molecular formula",
+    "page": 79,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "structural formula",
+    "page": 80,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "empirical formula",
+    "page": 81,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "molecular mass",
+    "page": 81,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "Cronin",
+    "page": 82,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "isomers",
+    "page": 83,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "structural isomers",
+    "page": 83,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Formulas",
+    "section_page_start": 79
+  },
+  {
+    "item": "spatial isomers",
+    "page": 84,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "groups",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "Mendeleev",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "Meyer",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "periodic law",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "periodic table",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "periods",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "series",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "metalloids",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "metals",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "nonmetals",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "actinides",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "alkali metals",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "alkaline earth metals",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "chalcogens",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "halogens",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "inert gases",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "inner transition metals",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "lanthanides",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "main-group elements",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "noble gases",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "pnictogens",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "representative elements",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "transition metals",
+    "page": 87,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "The Periodic Table",
+    "section_page_start": 84
+  },
+  {
+    "item": "monatomic ions",
+    "page": 91,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "oxyanions",
+    "page": 91,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "polyatomic ions",
+    "page": 91,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "covalent bonds",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "ionic bonds",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "ionic compound",
+    "page": 93,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "molecular compounds",
+    "page": 95,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Ionic and Molecular Compounds",
+    "section_page_start": 89
+  },
+  {
+    "item": "acids",
+    "page": 96,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Nomenclature",
+    "section_page_start": 96
+  },
+  {
+    "item": "binary compounds",
+    "page": 96,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Nomenclature",
+    "section_page_start": 96
+  },
+  {
+    "item": "nomenclature",
+    "page": 96,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Nomenclature",
+    "section_page_start": 96
+  },
+  {
+    "item": "hydrates",
+    "page": 98,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Nomenclature",
+    "section_page_start": 96
+  },
+  {
+    "item": "binary acid",
+    "page": 102,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Nomenclature",
+    "section_page_start": 96
+  },
+  {
+    "item": "oxyacids",
+    "page": 103,
+    "chapter": 2,
+    "chapter_title": "Atoms, Molecules, and Ions",
+    "section": "Chemical Nomenclature",
+    "section_page_start": 96
+  },
+  {
+    "item": "formula mass",
+    "page": 118,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Formula Mass and the Mole Concept",
+    "section_page_start": 118
+  },
+  {
+    "item": "Avogadro’s number (NA)",
+    "page": 121,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Formula Mass and the Mole Concept",
+    "section_page_start": 118
+  },
+  {
+    "item": "molar mass",
+    "page": 121,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Formula Mass and the Mole Concept",
+    "section_page_start": 118
+  },
+  {
+    "item": "mole",
+    "page": 121,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Formula Mass and the Mole Concept",
+    "section_page_start": 118
+  },
+  {
+    "item": "percent composition",
+    "page": 129,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Determining Empirical and Molecular Formulas",
+    "section_page_start": 129
+  },
+  {
+    "item": "empirical formula mass",
+    "page": 135,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Determining Empirical and Molecular Formulas",
+    "section_page_start": 129
+  },
+  {
+    "item": "aqueous solution",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "concentrated",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "concentration",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "dilute",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "dissolved",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "molarity (M)",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "solute",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "solvent",
+    "page": 137,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "dilution",
+    "page": 141,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Molarity",
+    "section_page_start": 136
+  },
+  {
+    "item": "mass percentage",
+    "page": 144,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Other Units for Solution Concentrations",
+    "section_page_start": 144
+  },
+  {
+    "item": "mass-volume percent",
+    "page": 146,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Other Units for Solution Concentrations",
+    "section_page_start": 144
+  },
+  {
+    "item": "volume percentage",
+    "page": 146,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Other Units for Solution Concentrations",
+    "section_page_start": 144
+  },
+  {
+    "item": "parts per billion (ppb)",
+    "page": 147,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Other Units for Solution Concentrations",
+    "section_page_start": 144
+  },
+  {
+    "item": "parts per million (ppm)",
+    "page": 147,
+    "chapter": 3,
+    "chapter_title": "Composition of Substances and Solutions",
+    "section": "Other Units for Solution Concentrations",
+    "section_page_start": 144
+  },
+  {
+    "item": "chemical equation",
+    "page": 160,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "coefficients",
+    "page": 160,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "products",
+    "page": 160,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "reactants",
+    "page": 160,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "balanced",
+    "page": 161,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "molecular equation",
+    "page": 164,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "complete ionic equation",
+    "page": 165,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "net ionic equation",
+    "page": 165,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "spectator ions",
+    "page": 165,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Writing and Balancing Chemical Equations",
+    "section_page_start": 160
+  },
+  {
+    "item": "insoluble",
+    "page": 166,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "precipitate",
+    "page": 166,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "precipitation reaction",
+    "page": 166,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "solubility",
+    "page": 166,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "soluble",
+    "page": 166,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "acid",
+    "page": 169,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "acid-base reaction",
+    "page": 169,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "strong acids",
+    "page": 170,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "weak acids",
+    "page": 170,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "base",
+    "page": 171,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "strong bases",
+    "page": 171,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "weak bases",
+    "page": 171,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "neutralization reaction",
+    "page": 172,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "salt",
+    "page": 172,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "half-reaction",
+    "page": 174,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "oxidation",
+    "page": 174,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "oxidation number",
+    "page": 175,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "oxidation state",
+    "page": 175,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "oxidizing agent (oxidant)",
+    "page": 175,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "reducing agent (reductant)",
+    "page": 175,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "reduction",
+    "page": 175,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "oxidation-reduction (redox) reactions",
+    "page": 176,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "combustion reactions",
+    "page": 177,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "single-displacement (replacement) reactions",
+    "page": 177,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Classifying Chemical Reactions",
+    "section_page_start": 166
+  },
+  {
+    "item": "stoichiometric factors",
+    "page": 181,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Stoichiometry",
+    "section_page_start": 180
+  },
+  {
+    "item": "stoichiometry",
+    "page": 181,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Stoichiometry",
+    "section_page_start": 180
+  },
+  {
+    "item": "excess reactant",
+    "page": 186,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Yields",
+    "section_page_start": 185
+  },
+  {
+    "item": "limiting reactant",
+    "page": 186,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Yields",
+    "section_page_start": 185
+  },
+  {
+    "item": "actual yield",
+    "page": 188,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Yields",
+    "section_page_start": 185
+  },
+  {
+    "item": "percent yield",
+    "page": 188,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Yields",
+    "section_page_start": 185
+  },
+  {
+    "item": "theoretical yield",
+    "page": 188,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Reaction Yields",
+    "section_page_start": 185
+  },
+  {
+    "item": "quantitative analysis",
+    "page": 190,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "analyte",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "buret",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "end point",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "equivalence point",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "indicators",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "titrant",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "titration analysis",
+    "page": 191,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "gravimetric analysis",
+    "page": 193,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "combustion analysis",
+    "page": 195,
+    "chapter": 4,
+    "chapter_title": "Stoichiometry of Chemical Reactions",
+    "section": "Quantitative Chemical Analysis",
+    "section_page_start": 190
+  },
+  {
+    "item": "thermochemistry",
+    "page": 212,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "energy",
+    "page": 213,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "kinetic energy",
+    "page": 213,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "potential energy",
+    "page": 213,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "temperature",
+    "page": 213,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "thermal energy",
+    "page": 213,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "work (w)",
+    "page": 213,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "endothermic process",
+    "page": 215,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "exothermic process",
+    "page": 215,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "heat (q)",
+    "page": 215,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "calories (cal)",
+    "page": 216,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "heat capacity (C)",
+    "page": 216,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "joule (J)",
+    "page": 216,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "specific heat capacity (c)",
+    "page": 216,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Energy Basics",
+    "section_page_start": 212
+  },
+  {
+    "item": "calorimeter",
+    "page": 221,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "calorimetry",
+    "page": 221,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "surroundings",
+    "page": 221,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "system",
+    "page": 221,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "bomb calorimeter",
+    "page": 230,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "nutritional calorie (Calorie)",
+    "page": 231,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "Atwater system",
+    "page": 232,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Calorimetry",
+    "section_page_start": 221
+  },
+  {
+    "item": "chemical thermodynamics",
+    "page": 233,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "expansion work",
+    "page": 233,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "first law of thermodynamics",
+    "page": 233,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "internal energy (U)",
+    "page": 233,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "enthalpy (H)",
+    "page": 234,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "enthalpy change (ΔH)",
+    "page": 234,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "state function",
+    "page": 234,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "hydrocarbons",
+    "page": 237,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "standard enthalpy of combustion",
+    "page": 237,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "standard state",
+    "page": 237,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "biofuel",
+    "page": 239,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "standard enthalpy of formation (ΔHf°)",
+    "page": 240,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "Hess’s law",
+    "page": 242,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "Hess’s law",
+    "page": 245,
+    "chapter": 5,
+    "chapter_title": "Thermochemistry",
+    "section": "Enthalpy",
+    "section_page_start": 233
+  },
+  {
+    "item": "electromagnetic radiation",
+    "page": 258,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Huygens",
+    "page": 258,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Maxwell",
+    "page": 258,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Newton",
+    "page": 258,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "wave",
+    "page": 258,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Young",
+    "page": 258,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "amplitude",
+    "page": 259,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "electromagnetic spectrum",
+    "page": 259,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "frequency",
+    "page": 259,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "hertz (Hz)",
+    "page": 259,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "wavelength",
+    "page": 259,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "interference patterns",
+    "page": 262,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "nodes",
+    "page": 263,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "quantization",
+    "page": 263,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "standing waves",
+    "page": 263,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "stationary waves",
+    "page": 263,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "blackbody",
+    "page": 264,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "continuous spectrum",
+    "page": 264,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "photons",
+    "page": 266,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "wave-particle duality",
+    "page": 266,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "line spectra",
+    "page": 268,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Balmer",
+    "page": 269,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Bohr",
+    "page": 269,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Rydberg",
+    "page": 269,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electromagnetic Energy",
+    "section_page_start": 258
+  },
+  {
+    "item": "Bohr",
+    "page": 270,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "The Bohr Model",
+    "section_page_start": 270
+  },
+  {
+    "item": "Bohr’s model",
+    "page": 270,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "The Bohr Model",
+    "section_page_start": 270
+  },
+  {
+    "item": "Rutherford",
+    "page": 270,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "The Bohr Model",
+    "section_page_start": 270
+  },
+  {
+    "item": "excited electronic state",
+    "page": 271,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "The Bohr Model",
+    "section_page_start": 270
+  },
+  {
+    "item": "ground electronic state",
+    "page": 271,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "The Bohr Model",
+    "section_page_start": 270
+  },
+  {
+    "item": "quantum numbers",
+    "page": 274,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "de Broglie",
+    "page": 275,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "Davisson",
+    "page": 276,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "Germer",
+    "page": 276,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "Heisenberg uncertainty principle",
+    "page": 278,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "Born",
+    "page": 279,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "principal quantum number",
+    "page": 279,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "quantum mechanics",
+    "page": 279,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "shells",
+    "page": 279,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "wavefunctions",
+    "page": 279,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "atomic orbital",
+    "page": 280,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "d orbitals",
+    "page": 280,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "p orbitals",
+    "page": 280,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "s orbitals",
+    "page": 280,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "secondary (angular momentum) quantum number",
+    "page": 280,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "subshell",
+    "page": 280,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "f orbitals",
+    "page": 281,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "magnetic quantum number",
+    "page": 282,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "degenerate orbitals",
+    "page": 283,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "ms (magnetic spin quantum number)",
+    "page": 283,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "spin quantum number",
+    "page": 283,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "Pauli exclusion principle",
+    "page": 284,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Development of Quantum Theory",
+    "section_page_start": 274
+  },
+  {
+    "item": "Aufbau principle",
+    "page": 288,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "electron configuration",
+    "page": 288,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "orbital diagrams",
+    "page": 289,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "Hund’s rule",
+    "page": 290,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "core electrons",
+    "page": 291,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "valence electrons",
+    "page": 291,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "valence shell",
+    "page": 294,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Electronic Structure of Atoms (Electron Configurations)",
+    "section_page_start": 287
+  },
+  {
+    "item": "covalent radius",
+    "page": 296,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Periodic Variations in Element Properties",
+    "section_page_start": 295
+  },
+  {
+    "item": "effective nuclear charge (Zeff)",
+    "page": 298,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Periodic Variations in Element Properties",
+    "section_page_start": 295
+  },
+  {
+    "item": "ionization energy",
+    "page": 299,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Periodic Variations in Element Properties",
+    "section_page_start": 295
+  },
+  {
+    "item": "isoelectronic",
+    "page": 299,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Periodic Variations in Element Properties",
+    "section_page_start": 295
+  },
+  {
+    "item": "electron affinity",
+    "page": 302,
+    "chapter": 6,
+    "chapter_title": "Electronic Structure and Periodic Properties of Elements",
+    "section": "Periodic Variations in Element Properties",
+    "section_page_start": 295
+  },
+  {
+    "item": "Fuller",
+    "page": 313,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Ionic Bonding",
+    "section_page_start": 313
+  },
+  {
+    "item": "ionic bonds",
+    "page": 314,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Ionic Bonding",
+    "section_page_start": 313
+  },
+  {
+    "item": "inert pair effect",
+    "page": 315,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Ionic Bonding",
+    "section_page_start": 313
+  },
+  {
+    "item": "bond length",
+    "page": 317,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Covalent Bonding",
+    "section_page_start": 317
+  },
+  {
+    "item": "covalent bonds",
+    "page": 317,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Covalent Bonding",
+    "section_page_start": 317
+  },
+  {
+    "item": "pure covalent bond",
+    "page": 318,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Covalent Bonding",
+    "section_page_start": 317
+  },
+  {
+    "item": "electronegativity",
+    "page": 319,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Covalent Bonding",
+    "section_page_start": 317
+  },
+  {
+    "item": "polar covalent bond",
+    "page": 319,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Covalent Bonding",
+    "section_page_start": 317
+  },
+  {
+    "item": "Pauling",
+    "page": 320,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Covalent Bonding",
+    "section_page_start": 317
+  },
+  {
+    "item": "Lewis symbol",
+    "page": 323,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "Lewis structures",
+    "page": 324,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "lone pairs",
+    "page": 324,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "octet rule",
+    "page": 324,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "single bond",
+    "page": 324,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "double bond",
+    "page": 325,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "triple bond",
+    "page": 325,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "Smalley",
+    "page": 329,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "free radicals",
+    "page": 330,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "hypervalent molecules",
+    "page": 331,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Lewis Symbols and Structures",
+    "section_page_start": 322
+  },
+  {
+    "item": "formal charge",
+    "page": 332,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Formal Charges and Resonance",
+    "section_page_start": 332
+  },
+  {
+    "item": "molecular structure",
+    "page": 334,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Formal Charges and Resonance",
+    "section_page_start": 332
+  },
+  {
+    "item": "resonance",
+    "page": 335,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Formal Charges and Resonance",
+    "section_page_start": 332
+  },
+  {
+    "item": "resonance forms",
+    "page": 335,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Formal Charges and Resonance",
+    "section_page_start": 332
+  },
+  {
+    "item": "resonance hybrid",
+    "page": 335,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Formal Charges and Resonance",
+    "section_page_start": 332
+  },
+  {
+    "item": "lattice energy (ΔHlattice)",
+    "page": 340,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Strengths of Ionic and Covalent Bonds",
+    "section_page_start": 336
+  },
+  {
+    "item": "Born-Haber cycle",
+    "page": 341,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Strengths of Ionic and Covalent Bonds",
+    "section_page_start": 336
+  },
+  {
+    "item": "bond angle",
+    "page": 343,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "bond distance",
+    "page": 343,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "valence shell electron-pair repulsion theory (VSEPR theory)",
+    "page": 343,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "linear",
+    "page": 344,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "octahedral",
+    "page": 344,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "tetrahedral",
+    "page": 344,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "trigonal bipyramidal",
+    "page": 344,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "trigonal planar",
+    "page": 344,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "electron-pair geometry",
+    "page": 345,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "molecular structure",
+    "page": 345,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "axial position",
+    "page": 347,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "equatorial position",
+    "page": 347,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "bond dipole moment",
+    "page": 354,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "dipole moment",
+    "page": 354,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "polar molecule",
+    "page": 354,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "vector",
+    "page": 354,
+    "chapter": 7,
+    "chapter_title": "Chemical Bonding and Molecular Geometry",
+    "section": "Molecular Structure and Polarity",
+    "section_page_start": 343
+  },
+  {
+    "item": "overlap",
+    "page": 376,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Valence Bond Theory",
+    "section_page_start": 376
+  },
+  {
+    "item": "valence bond theory",
+    "page": 376,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Valence Bond Theory",
+    "section_page_start": 376
+  },
+  {
+    "item": "node",
+    "page": 378,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Valence Bond Theory",
+    "section_page_start": 376
+  },
+  {
+    "item": "pi bond (π bond)",
+    "page": 378,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Valence Bond Theory",
+    "section_page_start": 376
+  },
+  {
+    "item": "sigma bonds (σ bonds)",
+    "page": 378,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Valence Bond Theory",
+    "section_page_start": 376
+  },
+  {
+    "item": "hybrid orbitals",
+    "page": 380,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "hybridization",
+    "page": 380,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "sp hybrid orbitals",
+    "page": 381,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "sp2 hybrid orbitals",
+    "page": 382,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "sp3 hybrid orbitals",
+    "page": 384,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "sp3d hybrid orbitals",
+    "page": 386,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "sp3d2 hybrid orbitals",
+    "page": 386,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Hybrid Atomic Orbitals",
+    "section_page_start": 379
+  },
+  {
+    "item": "paramagnetism",
+    "page": 393,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "diamagnetic",
+    "page": 394,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "Gouy",
+    "page": 394,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "homonuclear diatomic molecules",
+    "page": 395,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "linear combination of atomic orbitals (LCAO)",
+    "page": 395,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "molecular orbital (Ψ²)",
+    "page": 395,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "molecular orbital theory",
+    "page": 395,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "σs molecular orbital",
+    "page": 395,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "antibonding orbitals",
+    "page": 396,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "bonding orbitals",
+    "page": 396,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "pi (π) bonding molecular orbital",
+    "page": 396,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "π* antibonding molecular orbital",
+    "page": 396,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "σs* molecular orbital",
+    "page": 396,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "degenerate orbitals",
+    "page": 397,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "Kohn",
+    "page": 398,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "molecular orbital diagram",
+    "page": 399,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "bond order",
+    "page": 400,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "s-p mixing",
+    "page": 402,
+    "chapter": 8,
+    "chapter_title": "Advanced Theories of Covalent Bonding",
+    "section": "Molecular Orbital Theory",
+    "section_page_start": 393
+  },
+  {
+    "item": "pressure",
+    "page": 416,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "atmosphere (atm)",
+    "page": 417,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "bar",
+    "page": 417,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "pascal (Pa)",
+    "page": 417,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "pounds per square inch (psi)",
+    "page": 417,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "barometer",
+    "page": 418,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "hydrostatic pressure",
+    "page": 419,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "torr",
+    "page": 419,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "manometer",
+    "page": 420,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Gas Pressure",
+    "section_page_start": 416
+  },
+  {
+    "item": "Amontons’s law",
+    "page": 426,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "Gay-Lussac’s law",
+    "page": 426,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "absolute zero",
+    "page": 427,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "Charles’s law",
+    "page": 428,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "Boyle’s law",
+    "page": 431,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "Avogadro’s law",
+    "page": 433,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "ideal gas",
+    "page": 433,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "ideal gas constant",
+    "page": 433,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "ideal gas law",
+    "page": 433,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "standard molar volume",
+    "page": 436,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "standard temperature and pressure (STP)",
+    "page": 436,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Ideal Gas Law",
+    "section_page_start": 425
+  },
+  {
+    "item": "Lavoisier",
+    "page": 437,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Stoichiometry of Gases",
+    "section_page_start": 437
+  },
+  {
+    "item": "Dalton’s law of partial pressures",
+    "page": 440,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Stoichiometry of Gases",
+    "section_page_start": 437
+  },
+  {
+    "item": "partial pressure",
+    "page": 440,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Stoichiometry of Gases",
+    "section_page_start": 437
+  },
+  {
+    "item": "mole fraction (X)",
+    "page": 441,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Stoichiometry of Gases",
+    "section_page_start": 437
+  },
+  {
+    "item": "vapor pressure of water",
+    "page": 443,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Stoichiometry of Gases",
+    "section_page_start": 437
+  },
+  {
+    "item": "Solomon",
+    "page": 448,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Stoichiometry of Gases",
+    "section_page_start": 437
+  },
+  {
+    "item": "diffusion",
+    "page": 449,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Effusion and Diffusion of Gases",
+    "section_page_start": 449
+  },
+  {
+    "item": "mean free path",
+    "page": 449,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Effusion and Diffusion of Gases",
+    "section_page_start": 449
+  },
+  {
+    "item": "effusion",
+    "page": 450,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Effusion and Diffusion of Gases",
+    "section_page_start": 449
+  },
+  {
+    "item": "Graham’s law of effusion",
+    "page": 450,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Effusion and Diffusion of Gases",
+    "section_page_start": 449
+  },
+  {
+    "item": "rate of diffusion",
+    "page": 450,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Effusion and Diffusion of Gases",
+    "section_page_start": 449
+  },
+  {
+    "item": "kinetic molecular theory",
+    "page": 454,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Kinetic-Molecular Theory",
+    "section_page_start": 454
+  },
+  {
+    "item": "root mean square speed",
+    "page": 456,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Kinetic-Molecular Theory",
+    "section_page_start": 454
+  },
+  {
+    "item": "urms",
+    "page": 456,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "The Kinetic-Molecular Theory",
+    "section_page_start": 454
+  },
+  {
+    "item": "compressibility factor (Z)",
+    "page": 459,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Non-Ideal Gas Behavior",
+    "section_page_start": 458
+  },
+  {
+    "item": "van der Waals equation",
+    "page": 460,
+    "chapter": 9,
+    "chapter_title": "Gases",
+    "section": "Non-Ideal Gas Behavior",
+    "section_page_start": 458
+  },
+  {
+    "item": "intermolecular forces",
+    "page": 476,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "dispersion force",
+    "page": 478,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "induced dipole",
+    "page": 478,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "instantaneous dipole",
+    "page": 478,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "London",
+    "page": 478,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "London dispersion force",
+    "page": 478,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "van der Waals forces",
+    "page": 478,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "polarizability",
+    "page": 479,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "Autumn",
+    "page": 481,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "Greaney",
+    "page": 481,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "Hu",
+    "page": 481,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "dipole-dipole attraction",
+    "page": 482,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "hydrogen bonding",
+    "page": 483,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Intermolecular Forces",
+    "section_page_start": 476
+  },
+  {
+    "item": "viscosity",
+    "page": 487,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Properties of Liquids",
+    "section_page_start": 487
+  },
+  {
+    "item": "cohesive forces",
+    "page": 488,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Properties of Liquids",
+    "section_page_start": 487
+  },
+  {
+    "item": "surface tension",
+    "page": 489,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Properties of Liquids",
+    "section_page_start": 487
+  },
+  {
+    "item": "adhesive forces",
+    "page": 490,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Properties of Liquids",
+    "section_page_start": 487
+  },
+  {
+    "item": "capillary action",
+    "page": 490,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Properties of Liquids",
+    "section_page_start": 487
+  },
+  {
+    "item": "condensation",
+    "page": 493,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "dynamic equilibrium",
+    "page": 493,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "vapor pressure",
+    "page": 493,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "vaporization",
+    "page": 493,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "boiling point",
+    "page": 495,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "normal boiling point",
+    "page": 495,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "Clausius-Clapeyron equation",
+    "page": 496,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "melting",
+    "page": 498,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "deposition",
+    "page": 499,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "freezing",
+    "page": 499,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "freezing point",
+    "page": 499,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "melting point",
+    "page": 499,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "sublimation",
+    "page": 499,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Transitions",
+    "section_page_start": 493
+  },
+  {
+    "item": "phase diagram",
+    "page": 503,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Diagrams",
+    "section_page_start": 503
+  },
+  {
+    "item": "triple point",
+    "page": 506,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Diagrams",
+    "section_page_start": 503
+  },
+  {
+    "item": "critical point",
+    "page": 508,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Diagrams",
+    "section_page_start": 503
+  },
+  {
+    "item": "supercritical fluid",
+    "page": 508,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Phase Diagrams",
+    "section_page_start": 503
+  },
+  {
+    "item": "amorphous solids",
+    "page": 510,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "crystalline solids",
+    "page": 510,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "ionic solids",
+    "page": 511,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "metallic solids",
+    "page": 511,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "covalent network solids",
+    "page": 512,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "molecular solids",
+    "page": 512,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "Geim",
+    "page": 514,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "Novoselov",
+    "page": 514,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "interstitial sites",
+    "page": 515,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "vacancies",
+    "page": 515,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "The Solid State of Matter",
+    "section_page_start": 510
+  },
+  {
+    "item": "unit cell",
+    "page": 516,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "coordination number",
+    "page": 517,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "simple cubic structure",
+    "page": 517,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "simple cubic unit cell",
+    "page": 517,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "body-centered cubic (BCC) solid",
+    "page": 519,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "body-centered cubic unit cell",
+    "page": 519,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "face-centered cubic unit cell",
+    "page": 519,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "cubic closest packing (CCP)",
+    "page": 520,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "face-centered cubic (FCC) solid",
+    "page": 520,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "isomorphous",
+    "page": 520,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "hexagonal closest packing (HCP)",
+    "page": 521,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "holes",
+    "page": 525,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "octahedral hole",
+    "page": 525,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "tetrahedral hole",
+    "page": 525,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "space lattice",
+    "page": 528,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "Bragg",
+    "page": 530,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "Bragg equation",
+    "page": 530,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "diffraction",
+    "page": 530,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "X-ray crystallography",
+    "page": 530,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "Crick",
+    "page": 532,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "Franklin",
+    "page": 532,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "Watson",
+    "page": 532,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "Wilkins",
+    "page": 532,
+    "chapter": 10,
+    "chapter_title": "Liquids and Solids",
+    "section": "Lattice Structures in Crystalline Solids",
+    "section_page_start": 516
+  },
+  {
+    "item": "alloys",
+    "page": 548,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "The Dissolution Process",
+    "section_page_start": 548
+  },
+  {
+    "item": "ideal solution",
+    "page": 549,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "The Dissolution Process",
+    "section_page_start": 548
+  },
+  {
+    "item": "spontaneous process",
+    "page": 549,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "The Dissolution Process",
+    "section_page_start": 548
+  },
+  {
+    "item": "solvation",
+    "page": 550,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "The Dissolution Process",
+    "section_page_start": 548
+  },
+  {
+    "item": "electrolytes",
+    "page": 552,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Electrolytes",
+    "section_page_start": 552
+  },
+  {
+    "item": "nonelectrolytes",
+    "page": 552,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Electrolytes",
+    "section_page_start": 552
+  },
+  {
+    "item": "strong electrolyte",
+    "page": 552,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Electrolytes",
+    "section_page_start": 552
+  },
+  {
+    "item": "weak electrolyte",
+    "page": 552,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Electrolytes",
+    "section_page_start": 552
+  },
+  {
+    "item": "ion-dipole attraction",
+    "page": 553,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Electrolytes",
+    "section_page_start": 552
+  },
+  {
+    "item": "dissociation",
+    "page": 554,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Electrolytes",
+    "section_page_start": 552
+  },
+  {
+    "item": "saturated",
+    "page": 555,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "solubility",
+    "page": 555,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "supersaturated",
+    "page": 555,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "unsaturated",
+    "page": 555,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "Henry’s law",
+    "page": 557,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "Henry’s law",
+    "page": 559,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "miscible",
+    "page": 560,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "immiscible",
+    "page": 561,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "partially miscible",
+    "page": 562,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Solubility",
+    "section_page_start": 555
+  },
+  {
+    "item": "colligative properties",
+    "page": 564,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "molality",
+    "page": 565,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "Raoult’s law",
+    "page": 568,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "boiling point elevation",
+    "page": 571,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "boiling point elevation constant",
+    "page": 571,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "freezing point depression",
+    "page": 573,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "freezing point depression constant",
+    "page": 573,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "osmosis",
+    "page": 576,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "osmotic pressure (Π)",
+    "page": 576,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "semipermeable membranes",
+    "page": 576,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "crenation",
+    "page": 578,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "hemolysis",
+    "page": 578,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "hypertonic",
+    "page": 578,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "hypotonic",
+    "page": 578,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "isotonic",
+    "page": 578,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "van’t Hoff factor (i)",
+    "page": 581,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "activity",
+    "page": 582,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "Debye",
+    "page": 582,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "Hückel",
+    "page": 582,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colligative Properties",
+    "section_page_start": 564
+  },
+  {
+    "item": "colloidal dispersions",
+    "page": 583,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "colloids",
+    "page": 583,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "suspensions",
+    "page": 583,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "Tyndall effect",
+    "page": 584,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "dispersed phase",
+    "page": 585,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "dispersion medium",
+    "page": 585,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "emulsifying agent",
+    "page": 586,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "emulsion",
+    "page": 586,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "amphiphilic",
+    "page": 587,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "Cottrell",
+    "page": 589,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "gel",
+    "page": 590,
+    "chapter": 11,
+    "chapter_title": "Solutions and Colloids",
+    "section": "Colloids",
+    "section_page_start": 583
+  },
+  {
+    "item": "rate expression",
+    "page": 600,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Chemical Reaction Rates",
+    "section_page_start": 600
+  },
+  {
+    "item": "rate of reaction",
+    "page": 600,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Chemical Reaction Rates",
+    "section_page_start": 600
+  },
+  {
+    "item": "average rate",
+    "page": 601,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Chemical Reaction Rates",
+    "section_page_start": 600
+  },
+  {
+    "item": "initial rate",
+    "page": 601,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Chemical Reaction Rates",
+    "section_page_start": 600
+  },
+  {
+    "item": "instantaneous rate",
+    "page": 601,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Chemical Reaction Rates",
+    "section_page_start": 600
+  },
+  {
+    "item": "catalysts",
+    "page": 607,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "rate equations",
+    "page": 607,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "rate laws",
+    "page": 607,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "overall reaction order",
+    "page": 608,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "rate constant",
+    "page": 608,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "reaction orders",
+    "page": 608,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "method of initial rates",
+    "page": 609,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Rate Laws",
+    "section_page_start": 607
+  },
+  {
+    "item": "integrated rate laws",
+    "page": 614,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Integrated Rate Laws",
+    "section_page_start": 614
+  },
+  {
+    "item": "half-life of a reaction (t1/2)",
+    "page": 622,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Integrated Rate Laws",
+    "section_page_start": 614
+  },
+  {
+    "item": "collision theory",
+    "page": 625,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "activated complex",
+    "page": 626,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "activation energy (Ea)",
+    "page": 626,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "transition state",
+    "page": 626,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "Arrhenius equation",
+    "page": 627,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "frequency factor",
+    "page": 627,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "reaction diagrams",
+    "page": 627,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Collision Theory",
+    "section_page_start": 625
+  },
+  {
+    "item": "elementary reaction",
+    "page": 630,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "intermediates",
+    "page": 630,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "reaction mechanism",
+    "page": 630,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "bimolecular reaction",
+    "page": 631,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "molecularity",
+    "page": 631,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "unimolecular reaction",
+    "page": 631,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "rate-limiting step",
+    "page": 632,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "termolecular reaction",
+    "page": 632,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Reaction Mechanisms",
+    "section_page_start": 630
+  },
+  {
+    "item": "homogeneous catalyst",
+    "page": 636,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Catalysis",
+    "section_page_start": 635
+  },
+  {
+    "item": "Molina",
+    "page": 637,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Catalysis",
+    "section_page_start": 635
+  },
+  {
+    "item": "heterogeneous catalyst",
+    "page": 639,
+    "chapter": 12,
+    "chapter_title": "Kinetics",
+    "section": "Catalysis",
+    "section_page_start": 635
+  },
+  {
+    "item": "equilibrium",
+    "page": 658,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Chemical Equilibria",
+    "section_page_start": 657
+  },
+  {
+    "item": "reversible reactions",
+    "page": 658,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Chemical Equilibria",
+    "section_page_start": 657
+  },
+  {
+    "item": "reaction quotient (Q)",
+    "page": 660,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Equilibrium Constants",
+    "section_page_start": 660
+  },
+  {
+    "item": "equilibrium constant (K)",
+    "page": 663,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Equilibrium Constants",
+    "section_page_start": 660
+  },
+  {
+    "item": "law of mass action",
+    "page": 663,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Equilibrium Constants",
+    "section_page_start": 660
+  },
+  {
+    "item": "homogeneous equilibrium",
+    "page": 665,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Equilibrium Constants",
+    "section_page_start": 660
+  },
+  {
+    "item": "heterogeneous equilibrium",
+    "page": 667,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Equilibrium Constants",
+    "section_page_start": 660
+  },
+  {
+    "item": "Le Châtelier’s principle",
+    "page": 669,
+    "chapter": 13,
+    "chapter_title": "Fundamental Equilibrium Concepts",
+    "section": "Le Châtelier’s Principle",
+    "section_page_start": 669
+  },
+  {
+    "item": "acid ionization",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "Arrhenius",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "base ionization",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "Boyle",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "Brønsted-Lowry acid",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "Brønsted-Lowry base",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "Davy",
+    "page": 694,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "amphiprotic",
+    "page": 695,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "amphoteric",
+    "page": 695,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "autoionization",
+    "page": 695,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "ion-product constant for water (Kw)",
+    "page": 695,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Brønsted-Lowry Acids and Bases",
+    "section_page_start": 693
+  },
+  {
+    "item": "acidic",
+    "page": 697,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "pH and pOH",
+    "section_page_start": 697
+  },
+  {
+    "item": "basic",
+    "page": 697,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "pH and pOH",
+    "section_page_start": 697
+  },
+  {
+    "item": "neutral",
+    "page": 697,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "pH and pOH",
+    "section_page_start": 697
+  },
+  {
+    "item": "pH",
+    "page": 697,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "pH and pOH",
+    "section_page_start": 697
+  },
+  {
+    "item": "pOH",
+    "page": 697,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "pH and pOH",
+    "section_page_start": 697
+  },
+  {
+    "item": "acid-ionization constant (Ka)",
+    "page": 703,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Relative Strengths of Acids and Bases",
+    "section_page_start": 702
+  },
+  {
+    "item": "percent ionization",
+    "page": 703,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Relative Strengths of Acids and Bases",
+    "section_page_start": 702
+  },
+  {
+    "item": "base-ionization constant (Kb)",
+    "page": 704,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Relative Strengths of Acids and Bases",
+    "section_page_start": 702
+  },
+  {
+    "item": "oxyacids",
+    "page": 715,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Relative Strengths of Acids and Bases",
+    "section_page_start": 702
+  },
+  {
+    "item": "monoprotic acids",
+    "page": 721,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Polyprotic Acids",
+    "section_page_start": 721
+  },
+  {
+    "item": "diprotic acids",
+    "page": 722,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Polyprotic Acids",
+    "section_page_start": 721
+  },
+  {
+    "item": "stepwise ionization",
+    "page": 722,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Polyprotic Acids",
+    "section_page_start": 721
+  },
+  {
+    "item": "buffer",
+    "page": 724,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "diprotic base",
+    "page": 724,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "triprotic acid",
+    "page": 724,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "buffer capacity",
+    "page": 727,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "Hasselbalch",
+    "page": 729,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "Henderson",
+    "page": 729,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "Henderson-Hasselbalch equation",
+    "page": 729,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Buffers",
+    "section_page_start": 724
+  },
+  {
+    "item": "titration curve",
+    "page": 730,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Acid-Base Titrations",
+    "section_page_start": 730
+  },
+  {
+    "item": "acid-base indicators",
+    "page": 734,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Acid-Base Titrations",
+    "section_page_start": 730
+  },
+  {
+    "item": "color change interval",
+    "page": 735,
+    "chapter": 14,
+    "chapter_title": "Acid-Base Equilibria",
+    "section": "Acid-Base Titrations",
+    "section_page_start": 730
+  },
+  {
+    "item": "selective precipitation",
+    "page": 759,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Precipitation and Dissolution",
+    "section_page_start": 749
+  },
+  {
+    "item": "coordinate covalent bond",
+    "page": 763,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "Lewis",
+    "page": 763,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "Lewis acid",
+    "page": 764,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "Lewis acid-base adduct",
+    "page": 764,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "Lewis acid-base chemistry",
+    "page": 764,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "Lewis base",
+    "page": 764,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "dissociation constant (Kd)",
+    "page": 765,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "formation constant (Kf)",
+    "page": 765,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "ligands",
+    "page": 765,
+    "chapter": 15,
+    "chapter_title": "Equilibria of Other Reaction Classes",
+    "section": "Lewis Acids and Bases",
+    "section_page_start": 763
+  },
+  {
+    "item": "nonspontaneous process",
+    "page": 784,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Spontaneity",
+    "section_page_start": 783
+  },
+  {
+    "item": "spontaneous process",
+    "page": 784,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Spontaneity",
+    "section_page_start": 783
+  },
+  {
+    "item": "Carnot",
+    "page": 787,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Entropy",
+    "section_page_start": 787
+  },
+  {
+    "item": "Clausius",
+    "page": 787,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Entropy",
+    "section_page_start": 787
+  },
+  {
+    "item": "entropy (S)",
+    "page": 787,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Entropy",
+    "section_page_start": 787
+  },
+  {
+    "item": "reversible process",
+    "page": 787,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Entropy",
+    "section_page_start": 787
+  },
+  {
+    "item": "Boltzmann",
+    "page": 788,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Entropy",
+    "section_page_start": 787
+  },
+  {
+    "item": "microstate",
+    "page": 788,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Entropy",
+    "section_page_start": 787
+  },
+  {
+    "item": "second law of thermodynamics",
+    "page": 793,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Second and Third Laws of Thermodynamics",
+    "section_page_start": 793
+  },
+  {
+    "item": "standard entropies (S°)",
+    "page": 795,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Second and Third Laws of Thermodynamics",
+    "section_page_start": 793
+  },
+  {
+    "item": "standard entropy change (ΔS°)",
+    "page": 795,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Second and Third Laws of Thermodynamics",
+    "section_page_start": 793
+  },
+  {
+    "item": "third law of thermodynamics",
+    "page": 795,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Second and Third Laws of Thermodynamics",
+    "section_page_start": 793
+  },
+  {
+    "item": "free energy change (ΔG)",
+    "page": 797,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Free Energy",
+    "section_page_start": 797
+  },
+  {
+    "item": "Gibbs",
+    "page": 797,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Free Energy",
+    "section_page_start": 797
+  },
+  {
+    "item": "Gibbs free energy (G)",
+    "page": 797,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Free Energy",
+    "section_page_start": 797
+  },
+  {
+    "item": "standard free energy changes (ΔG°)",
+    "page": 798,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Free Energy",
+    "section_page_start": 797
+  },
+  {
+    "item": "standard free energy of formation (ΔGf°)",
+    "page": 799,
+    "chapter": 16,
+    "chapter_title": "Thermodynamics",
+    "section": "Free Energy",
+    "section_page_start": 797
+  },
+  {
+    "item": "anode",
+    "page": 821,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "cathode",
+    "page": 821,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "galvanic cells",
+    "page": 821,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "half-cells",
+    "page": 821,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "salt bridge",
+    "page": 821,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "voltaic cells",
+    "page": 821,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "cell notations",
+    "page": 822,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "cell schematics",
+    "page": 822,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "active electrodes",
+    "page": 823,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "inert electrode",
+    "page": 823,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Galvanic Cells",
+    "section_page_start": 821
+  },
+  {
+    "item": "cell potentials (Ecell)",
+    "page": 824,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrode and Cell Potentials",
+    "section_page_start": 824
+  },
+  {
+    "item": "standard cell potential (E°cell)",
+    "page": 824,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrode and Cell Potentials",
+    "section_page_start": 824
+  },
+  {
+    "item": "standard hydrogen electrode (SHE)",
+    "page": 824,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrode and Cell Potentials",
+    "section_page_start": 824
+  },
+  {
+    "item": "electrode potential (EX)",
+    "page": 825,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrode and Cell Potentials",
+    "section_page_start": 824
+  },
+  {
+    "item": "standard electrode potential (E°X)",
+    "page": 825,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrode and Cell Potentials",
+    "section_page_start": 824
+  },
+  {
+    "item": "Nernst equation",
+    "page": 832,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Potential, Free Energy, and Equilibrium",
+    "section_page_start": 830
+  },
+  {
+    "item": "concentration cell",
+    "page": 833,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Potential, Free Energy, and Equilibrium",
+    "section_page_start": 830
+  },
+  {
+    "item": "battery",
+    "page": 834,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "alkaline batteries",
+    "page": 835,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "dry cell",
+    "page": 835,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "primary cells",
+    "page": 835,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "secondary cells",
+    "page": 835,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "Nickel-cadmium",
+    "page": 836,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "lithium ion batteries",
+    "page": 837,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "lead acid battery",
+    "page": 838,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "fuel cell",
+    "page": 839,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Batteries and Fuel Cells",
+    "section_page_start": 834
+  },
+  {
+    "item": "corrosion",
+    "page": 840,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Corrosion",
+    "section_page_start": 840
+  },
+  {
+    "item": "cathodic protection",
+    "page": 842,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Corrosion",
+    "section_page_start": 840
+  },
+  {
+    "item": "galvanization",
+    "page": 842,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Corrosion",
+    "section_page_start": 840
+  },
+  {
+    "item": "sacrificial anodes",
+    "page": 842,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Corrosion",
+    "section_page_start": 840
+  },
+  {
+    "item": "electrolysis",
+    "page": 843,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrolysis",
+    "section_page_start": 843
+  },
+  {
+    "item": "electroplating",
+    "page": 846,
+    "chapter": 17,
+    "chapter_title": "Electrochemistry",
+    "section": "Electrolysis",
+    "section_page_start": 843
+  },
+  {
+    "item": "metalloid",
+    "page": 858,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "metals",
+    "page": 858,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "representative elements",
+    "page": 858,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "representative metals",
+    "page": 858,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "passivation",
+    "page": 859,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "alkaline earth metals",
+    "page": 861,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "allotropes",
+    "page": 866,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "Bismuth",
+    "page": 866,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Periodicity",
+    "section_page_start": 858
+  },
+  {
+    "item": "Downs cell",
+    "page": 867,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Occurrence and Preparation of Representative Metals",
+    "section_page_start": 867
+  },
+  {
+    "item": "Hall",
+    "page": 868,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Occurrence and Preparation of Representative Metals",
+    "section_page_start": 867
+  },
+  {
+    "item": "Hall–Héroult cell",
+    "page": 868,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Occurrence and Preparation of Representative Metals",
+    "section_page_start": 867
+  },
+  {
+    "item": "Héroult",
+    "page": 868,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Occurrence and Preparation of Representative Metals",
+    "section_page_start": 867
+  },
+  {
+    "item": "chemical reduction",
+    "page": 869,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Occurrence and Preparation of Representative Metals",
+    "section_page_start": 867
+  },
+  {
+    "item": "Pidgeon process",
+    "page": 870,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Metalloids",
+    "section_page_start": 870
+  },
+  {
+    "item": "amorphous",
+    "page": 872,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Metalloids",
+    "section_page_start": 870
+  },
+  {
+    "item": "borates",
+    "page": 875,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Metalloids",
+    "section_page_start": 870
+  },
+  {
+    "item": "polymorphs",
+    "page": 876,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Metalloids",
+    "section_page_start": 870
+  },
+  {
+    "item": "silicates",
+    "page": 877,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "acid anhydrides",
+    "page": 879,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "disproportionation reactions",
+    "page": 879,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "Fuller",
+    "page": 881,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "Smalley",
+    "page": 881,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "Geim",
+    "page": 882,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "Novoselov",
+    "page": 882,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nonmetals",
+    "section_page_start": 877
+  },
+  {
+    "item": "hydrogenation",
+    "page": 887,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Hydrogen",
+    "section_page_start": 885
+  },
+  {
+    "item": "Haber process",
+    "page": 888,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Hydrogen",
+    "section_page_start": 885
+  },
+  {
+    "item": "hydrogen halides",
+    "page": 890,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Hydrogen",
+    "section_page_start": 885
+  },
+  {
+    "item": "bicarbonate anion",
+    "page": 891,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Carbonates",
+    "section_page_start": 891
+  },
+  {
+    "item": "carbonates",
+    "page": 891,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Carbonates",
+    "section_page_start": 891
+  },
+  {
+    "item": "hydrogen carbonates",
+    "page": 891,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Carbonates",
+    "section_page_start": 891
+  },
+  {
+    "item": "nitrogen fixation",
+    "page": 893,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Nitrogen",
+    "section_page_start": 893
+  },
+  {
+    "item": "ozone",
+    "page": 900,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "photosynthesis",
+    "page": 900,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "hydroxides",
+    "page": 901,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "oxides",
+    "page": 901,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "peroxides",
+    "page": 901,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "superoxides",
+    "page": 901,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "base anhydrides",
+    "page": 904,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "chlor-alkali process",
+    "page": 904,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "hydrogen sulfates",
+    "page": 907,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "hydrogen sulfites",
+    "page": 907,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "Ostwald process",
+    "page": 907,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "sulfates",
+    "page": 907,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "sulfites",
+    "page": 907,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "nitrates",
+    "page": 908,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Oxygen",
+    "section_page_start": 899
+  },
+  {
+    "item": "Frasch process",
+    "page": 913,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Sulfur",
+    "section_page_start": 913
+  },
+  {
+    "item": "halides",
+    "page": 917,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Halogens",
+    "section_page_start": 915
+  },
+  {
+    "item": "interhalogens",
+    "page": 919,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Halogens",
+    "section_page_start": 915
+  },
+  {
+    "item": "Bartlett",
+    "page": 920,
+    "chapter": 18,
+    "chapter_title": "Representative Metals, Metalloids, and Nonmetals",
+    "section": "Noble Gases",
+    "section_page_start": 920
+  },
+  {
+    "item": "d-block elements",
+    "page": 935,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "f-block elements",
+    "page": 935,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "actinide series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "actinoid series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "first transition series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "fourth transition series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "lanthanide series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "lanthanoid series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "second transition series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "third transition series",
+    "page": 936,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "rare earth elements",
+    "page": 937,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "coordination compounds",
+    "page": 938,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "platinum metals",
+    "page": 938,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "smelting",
+    "page": 940,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "steel",
+    "page": 942,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "hydrometallurgy",
+    "page": 943,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "superconductor",
+    "page": 947,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Transition Metals and Compounds",
+    "section_page_start": 935
+  },
+  {
+    "item": "central metal",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "coordination compounds",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "coordination number",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "coordination sphere",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "donor atom",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "ligands",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "monodentate",
+    "page": 949,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "bidentate ligands",
+    "page": 950,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "chelate",
+    "page": 950,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "chelating ligands",
+    "page": 950,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "polydentate ligand",
+    "page": 950,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "cis configuration",
+    "page": 955,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "trans configuration",
+    "page": 955,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "enantiomers",
+    "page": 956,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "linkage isomers",
+    "page": 956,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "optical isomers",
+    "page": 956,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "coordination isomers",
+    "page": 957,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "ionization isomers",
+    "page": 957,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Coordination Chemistry",
+    "section_page_start": 948
+  },
+  {
+    "item": "crystal field theory",
+    "page": 962,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "crystal field splitting",
+    "page": 963,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "eg orbitals",
+    "page": 963,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "spectrochemical series",
+    "page": 963,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "t2g orbitals",
+    "page": 963,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "Δoct",
+    "page": 963,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "high-spin complexes",
+    "page": 964,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "low-spin complexes",
+    "page": 964,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "pairing energy (P)",
+    "page": 964,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "strong-field ligands",
+    "page": 964,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "weak-field ligands",
+    "page": 964,
+    "chapter": 19,
+    "chapter_title": "Transition Metals and Coordination Chemistry",
+    "section": "Spectroscopic and Magnetic Properties",
+    "section_page_start": 962
+  },
+  {
+    "item": "Wohler",
+    "page": 977,
+    "chapter": null,
+    "chapter_title": null,
+    "section": null,
+    "section_page_start": null
+  },
+  {
+    "item": "alkanes",
+    "page": 978,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "organic compounds",
+    "page": 978,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "saturated hydrocarbons",
+    "page": 978,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "skeletal structure",
+    "page": 979,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "IUPAC",
+    "page": 983,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "substituents",
+    "page": 983,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "alkyl group",
+    "page": 984,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "substitution reaction",
+    "page": 987,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "alkenes",
+    "page": 988,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "functional group",
+    "page": 988,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "addition reaction",
+    "page": 991,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "alkynes",
+    "page": 992,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "aromatic hydrocarbons",
+    "page": 993,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Hydrocarbons",
+    "section_page_start": 978
+  },
+  {
+    "item": "alcohols",
+    "page": 995,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Alcohols and Ethers",
+    "section_page_start": 995
+  },
+  {
+    "item": "ethers",
+    "page": 996,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Alcohols and Ethers",
+    "section_page_start": 995
+  },
+  {
+    "item": "aldehydes",
+    "page": 999,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Aldehydes, Ketones, Carboxylic Acids, and Esters",
+    "section_page_start": 999
+  },
+  {
+    "item": "carbonyl group",
+    "page": 999,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Aldehydes, Ketones, Carboxylic Acids, and Esters",
+    "section_page_start": 999
+  },
+  {
+    "item": "ketones",
+    "page": 999,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Aldehydes, Ketones, Carboxylic Acids, and Esters",
+    "section_page_start": 999
+  },
+  {
+    "item": "carboxylic acids",
+    "page": 1003,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Aldehydes, Ketones, Carboxylic Acids, and Esters",
+    "section_page_start": 999
+  },
+  {
+    "item": "esters",
+    "page": 1003,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Aldehydes, Ketones, Carboxylic Acids, and Esters",
+    "section_page_start": 999
+  },
+  {
+    "item": "amines",
+    "page": 1005,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Amines and Amides",
+    "section_page_start": 1005
+  },
+  {
+    "item": "amides",
+    "page": 1008,
+    "chapter": 20,
+    "chapter_title": "Organic Chemistry",
+    "section": "Amines and Amides",
+    "section_page_start": 1005
+  },
+  {
+    "item": "nuclear chemistry",
+    "page": 1022,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "nucleons",
+    "page": 1022,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "nuclide",
+    "page": 1022,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "mass defect",
+    "page": 1023,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "mass-energy equivalence equation",
+    "page": 1023,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "nuclear binding energy",
+    "page": 1023,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "strong nuclear force",
+    "page": 1023,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "electron volts (eV)",
+    "page": 1024,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "band of stability",
+    "page": 1025,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "magic numbers",
+    "page": 1026,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "radioactivity",
+    "page": 1026,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "radioisotope",
+    "page": 1026,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "binding energy per nucleon",
+    "page": 1027,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Structure and Stability",
+    "section_page_start": 1022
+  },
+  {
+    "item": "nuclear reactions",
+    "page": 1028,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "alpha particles",
+    "page": 1029,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "antimatter",
+    "page": 1029,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "beta particles",
+    "page": 1029,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "gamma rays (γ)",
+    "page": 1029,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "positrons",
+    "page": 1029,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "Chadwick",
+    "page": 1030,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "Curie",
+    "page": 1030,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "Rutherford",
+    "page": 1030,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Nuclear Equations",
+    "section_page_start": 1028
+  },
+  {
+    "item": "daughter nuclide",
+    "page": 1031,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "parent nuclide",
+    "page": 1031,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "Perrier",
+    "page": 1031,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "radioactive decay",
+    "page": 1031,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "Segre",
+    "page": 1031,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "alpha (α) decay",
+    "page": 1032,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "beta (β) decay",
+    "page": 1032,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "gamma emission (γ emission)",
+    "page": 1032,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "electron capture",
+    "page": 1033,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "positron emission (β+ decay)",
+    "page": 1033,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "radioactive decay series",
+    "page": 1034,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "half-life",
+    "page": 1035,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "radiometric dating",
+    "page": 1037,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "radiocarbon dating",
+    "page": 1038,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Radioactive Decay",
+    "section_page_start": 1031
+  },
+  {
+    "item": "nuclear transmutation",
+    "page": 1042,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "particle accelerators",
+    "page": 1042,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "transmutation",
+    "page": 1042,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "fission",
+    "page": 1044,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "transuranium elements",
+    "page": 1044,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "chain reaction",
+    "page": 1046,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "critical mass",
+    "page": 1047,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "fissile",
+    "page": 1047,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "fissionable",
+    "page": 1047,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "subcritical mass",
+    "page": 1047,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "supercritical mass",
+    "page": 1047,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "nuclear reactor",
+    "page": 1048,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "nuclear fuel",
+    "page": 1049,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "nuclear moderator",
+    "page": 1049,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "control rods",
+    "page": 1050,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "reactor coolant",
+    "page": 1050,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "containment system",
+    "page": 1051,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "fusion",
+    "page": 1053,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "fusion reactor",
+    "page": 1054,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Transmutation and Nuclear Energy",
+    "section_page_start": 1042
+  },
+  {
+    "item": "radioactive label",
+    "page": 1055,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Uses of Radioisotopes",
+    "section_page_start": 1055
+  },
+  {
+    "item": "radioactive tracer",
+    "page": 1055,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Uses of Radioisotopes",
+    "section_page_start": 1055
+  },
+  {
+    "item": "external beam radiation therapy",
+    "page": 1056,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Uses of Radioisotopes",
+    "section_page_start": 1055
+  },
+  {
+    "item": "internal radiation therapy (brachytherapy)",
+    "page": 1056,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Uses of Radioisotopes",
+    "section_page_start": 1055
+  },
+  {
+    "item": "radiation therapy",
+    "page": 1056,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Uses of Radioisotopes",
+    "section_page_start": 1055
+  },
+  {
+    "item": "chemotherapy",
+    "page": 1057,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Uses of Radioisotopes",
+    "section_page_start": 1055
+  },
+  {
+    "item": "ionizing radiation",
+    "page": 1060,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "nonionizing radiation",
+    "page": 1060,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "Geiger counter",
+    "page": 1062,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "radiation dosimeters",
+    "page": 1062,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "scintillation counter",
+    "page": 1062,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "becquerel (Bq)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "curie (Ci)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "gray (Gy)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "millicurie (mCi)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "radiation absorbed dose (rad)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "RBE",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "relative biological effectiveness",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "roentgen equivalent for man (rem)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  },
+  {
+    "item": "sievert (Sv)",
+    "page": 1063,
+    "chapter": 21,
+    "chapter_title": "Nuclear Chemistry",
+    "section": "Biological Effects of Radiation",
+    "section_page_start": 1059
+  }
+]

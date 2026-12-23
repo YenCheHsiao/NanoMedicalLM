@@ -1,0 +1,18 @@
+The generation_code folder contains 3 different folder "conversation", "General_Knowledge", and "Medicine". 
+"conversation" folder contains the Python files for generating the 2 types of conversational data used in the training and the sh files containing the submission command with the input arguments of the codes.
+"General_Knowledge" folder contains 7 different folders with the name of the subjects. Each folder contain the Python files for extracting the table of contents, topics, and generating the summaries.
+"Medicine" folder contains 7 different folders with the name of the medical subjects. Each folder contain the Python files for generating the table of contents, topics, summaries, question-answering data.
+
+The tokenizer folder contains the Python files and submission script for training the tokenizer with 2048 and 4096 tokens and the tokenizers are also provided.
+
+The training_code contains the Python files used for training and other folders containing the submission files, the printed results, the Python files for evaluation and visualization.
+Specifically,
+"generated_sh_SaveModel" folder contains the submission files for saving the models and their printed output.
+"generated_train_sh" folder contains the submission files for hyperparameter tuning. 
+"out1" contains the printed output from the hyperparameter tuning and the files for visualization.
+"generated_train_sh_2_LR" folder contains the submission files for tuning the warmup steps for the selected best model: M28. 
+"out2" contains the printed output from the the tuning of the warmup steps.
+"generated_train_sh_3" folder contains the submission files for training the selected best model, M28, on the training data and on all the data.
+"out2" contains the printed output from the the tuning of the warmup steps.
+"save_Model_2Kvocab_GK_5w1h2ex_conv_noGoldinVal_all_lowercase.py" and "save_Model_4Kvocab_GK_5w1h2ex_conv_noGoldinVal_all_lowercase" are the files used to save the model architecture and initial weights before the training.
+The remaining Python files are the codes used for training. The main file is "finetune_qa_separate_goldstandard_eval_external_loader_auto_oom"

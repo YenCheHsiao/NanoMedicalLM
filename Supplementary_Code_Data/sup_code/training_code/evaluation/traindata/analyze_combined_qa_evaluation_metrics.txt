@@ -1,0 +1,22 @@
+Metric summary
+Score 0 and Score 1 are separate counts. The Score-1 rate is Score 1 / Valid.
+Dataset                              | Metric               | Valid | Score 0 | Score 1 | Null  | Score-1 rate (%) | 95% bootstrap CI (%)
+-------------------------------------+----------------------+-------+---------+---------+-------+------------------+---------------------
+evaluated_outputs_trainDirectQA.json | Answer correctness   | 29754 | 22312   | 7442    | 0     | 25.01            | 24.52-25.51         
+evaluated_outputs_trainDirectQA.json | CoT-step correctness | 0     | 0       | 0       | 29754 | N/A              | N/A                 
+evaluated_outputs_trainDirectQA.json | English usage        | 29754 | 1531    | 28223   | 0     | 94.85            | 94.61-95.11         
+evaluated_outputs_trainDirectQA.json | Grammar              | 29754 | 870     | 28884   | 0     | 97.08            | 96.88-97.26         
+evaluated_outputs_trainCoTQA.json    | Answer correctness   | 10137 | 9753    | 384     | 0     | 3.79             | 3.42-4.16           
+evaluated_outputs_trainCoTQA.json    | CoT-step correctness | 10137 | 9770    | 367     | 0     | 3.62             | 3.27-4.00           
+evaluated_outputs_trainCoTQA.json    | English usage        | 10137 | 733     | 9404    | 0     | 92.77            | 92.27-93.26         
+evaluated_outputs_trainCoTQA.json    | Grammar              | 10137 | 434     | 9703    | 0     | 95.72            | 95.32-96.10         
+Combined Direct QA + CoT QA          | Answer correctness   | 39891 | 32065   | 7826    | 0     | 19.62            | 19.23-20.01         
+Combined Direct QA + CoT QA          | CoT-step correctness | 10137 | 9770    | 367     | 29754 | 3.62             | 3.26-3.99           
+Combined Direct QA + CoT QA          | English usage        | 39891 | 2264    | 37627   | 0     | 94.32            | 94.09-94.55         
+Combined Direct QA + CoT QA          | Grammar              | 39891 | 1304    | 38587   | 0     | 96.73            | 96.56-96.90         
+
+Exact specified pattern
+evaluated_outputs_trainDirectQA.json: 20631 of 29754 (69.34%)
+evaluated_outputs_trainCoTQA.json: 0 of 10137 (0.00%)
+Combined Direct QA + CoT QA: 20631 of 39891 (51.72%)
+Saved summary to D:\PhD thesis\AI physician\Instruction tuning\code\dynbatch_ITqamix_conversation\Model_scripts\ablation\evaluation\traindata\combined_qa_evaluation_metric_bootstrap_summary.json

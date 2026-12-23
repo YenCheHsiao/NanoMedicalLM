@@ -1,0 +1,101 @@
+[
+  {
+    "chapter": 1,
+    "title": "Integration",
+    "page": 5,
+    "sections": [
+      {"title": "Introduction", "page": 5},
+      {"title": "Approximating Areas", "page": 6},
+      {"title": "The Definite Integral", "page": 24},
+      {"title": "The Fundamental Theorem of Calculus", "page": 40},
+      {"title": "Integration Formulas and the Net Change Theorem", "page": 56},
+      {"title": "Substitution", "page": 74},
+      {"title": "Integrals Involving Exponential and Logarithmic Functions", "page": 83},
+      {"title": "Integrals Resulting in Inverse Trigonometric Functions", "page": 94}
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Applications of Integration",
+    "page": 107,
+    "sections": [
+      {"title": "Introduction", "page": 107},
+      {"title": "Areas between Curves", "page": 108},
+      {"title": "Determining Volumes by Slicing", "page": 119},
+      {"title": "Volumes of Revolution: Cylindrical Shells", "page": 137},
+      {"title": "Arc Length of a Curve and Surface Area", "page": 150},
+      {"title": "Physical Applications", "page": 162},
+      {"title": "Moments and Centers of Mass", "page": 177},
+      {"title": "Integrals, Exponential Functions, and Logarithms", "page": 193},
+      {"title": "Exponential Growth and Decay", "page": 203},
+      {"title": "Calculus of the Hyperbolic Functions", "page": 213}
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Techniques of Integration",
+    "page": 231,
+    "sections": [
+      {"title": "Introduction", "page": 231},
+      {"title": "Integration by Parts", "page": 231},
+      {"title": "Trigonometric Integrals", "page": 241},
+      {"title": "Trigonometric Substitution", "page": 250},
+      {"title": "Partial Fractions", "page": 262},
+      {"title": "Other Strategies for Integration", "page": 272},
+      {"title": "Numerical Integration", "page": 276},
+      {"title": "Improper Integrals", "page": 287}
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Introduction to Differential Equations",
+    "page": 307,
+    "sections": [
+      {"title": "Introduction", "page": 307},
+      {"title": "Basics of Differential Equations", "page": 308},
+      {"title": "Direction Fields and Numerical Methods", "page": 317},
+      {"title": "Separable Equations", "page": 334},
+      {"title": "The Logistic Equation", "page": 344},
+      {"title": "First-order Linear Equations", "page": 356}
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Sequences and Series",
+    "page": 373,
+    "sections": [
+      {"title": "Introduction", "page": 373},
+      {"title": "Sequences", "page": 374},
+      {"title": "Infinite Series", "page": 394},
+      {"title": "The Divergence and Integral Tests", "page": 413},
+      {"title": "Comparison Tests", "page": 426},
+      {"title": "Alternating Series", "page": 437},
+      {"title": "Ratio and Root Tests", "page": 449}
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Power Series",
+    "page": 469,
+    "sections": [
+      {"title": "Introduction", "page": 469},
+      {"title": "Power Series and Functions", "page": 470},
+      {"title": "Properties of Power Series", "page": 481},
+      {"title": "Taylor and Maclaurin Series", "page": 497},
+      {"title": "Working with Taylor Series", "page": 513}
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Parametric Equations and Polar Coordinates",
+    "page": 535,
+    "sections": [
+      {"title": "Introduction", "page": 535},
+      {"title": "Parametric Equations", "page": 536},
+      {"title": "Calculus of Parametric Curves", "page": 550},
+      {"title": "Polar Coordinates", "page": 566},
+      {"title": "Area and Arc Length in Polar Coordinates", "page": 583},
+      {"title": "Conic Sections", "page": 591}
+    ]
+  }
+]

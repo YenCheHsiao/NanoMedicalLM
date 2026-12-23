@@ -1,0 +1,25 @@
+#!/bin/bash
+
+#SBATCH --partition=general-gpu
+#SBATCH --gres=gpu:1
+#SBATCH --constraint=epyc64
+#SBATCH --constraint=a100
+#SBATCH --mem=256G
+#SBATCH --output=R-%x_%j.out
+
+module purge
+source /gpfs/homefs1/ych22001/miniconda3/etc/profile.d/conda.sh
+conda activate HF_LLM
+
+python save_Model_2Kvocab_GK_5w1h2ex_conv_all_lowercase.py \
+  --num_layers 4 \
+  --q_heads 4 \
+  --kv_heads 4 \
+  --embed_dim 512 \
+  --ffn_neurons 2048 \
+  --emb_dropout 0.0 \
+  --attn_dropout 0.0 \
+  --ffn_dropout 0.0 \
+  --resid_dropout 0.0 \
+  --save_name "M4" \
+  --dtype float32

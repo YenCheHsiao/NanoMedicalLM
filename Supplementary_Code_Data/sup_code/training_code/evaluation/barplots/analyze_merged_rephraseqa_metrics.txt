@@ -1,0 +1,14 @@
+Dataset: evaluated_outputs_rephraseQA_merged.json
+Total records: 37829
+Score 0 and Score 1 are separate counts. Score-1 rate = Score 1 / Valid.
+Metric               | Valid | Score 0 | Score 1 | Null  | Missing | Score-1 rate (%) | 95% bootstrap CI (%)
+---------------------+-------+---------+---------+-------+---------+------------------+---------------------
+Answer correctness   | 37829 | 32209   | 5620    | 0     | 0       | 14.86            | 14.50-15.22         
+CoT-step correctness | 12315 | 11999   | 316     | 25514 | 0       | 2.57             | 2.29-2.85           
+English usage        | 37829 | 2584    | 35245   | 0     | 0       | 93.17            | 92.91-93.42         
+Grammar              | 37829 | 1727    | 36102   | 0     | 0       | 95.43            | 95.23-95.65         
+
+Exact specified pattern
+18941 of 37829 records (50.07%)
+
+Saved summary to D:\PhD thesis\AI physician\Instruction tuning\code\dynbatch_ITqamix_conversation\Model_scripts\ablation\evaluation\rephrase\model_response_outs\merged_rephraseqa_metric_bootstrap_summary.json

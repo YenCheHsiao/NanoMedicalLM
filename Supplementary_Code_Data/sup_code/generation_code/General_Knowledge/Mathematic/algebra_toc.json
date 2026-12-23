@@ -1,0 +1,133 @@
+[
+  {
+    "chapter": 1,
+    "title": "Prerequisites",
+    "page": 7,
+    "sections": [
+      {"title": "Introduction to Prerequisites", "page": 7},
+      {"title": "Real Numbers: Algebra Essentials", "page": 7},
+      {"title": "Exponents and Scientific Notation", "page": 24},
+      {"title": "Radicals and Rational Exponents", "page": 39},
+      {"title": "Polynomials", "page": 50},
+      {"title": "Factoring Polynomials", "page": 59},
+      {"title": "Rational Expressions", "page": 68}
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Equations and Inequalities",
+    "page": 83,
+    "sections": [
+      {"title": "Introduction to Equations and Inequalities", "page": 83},
+      {"title": "The Rectangular Coordinate Systems and Graphs", "page": 83},
+      {"title": "Linear Equations in One Variable", "page": 98},
+      {"title": "Models and Applications", "page": 115},
+      {"title": "Complex Numbers", "page": 125},
+      {"title": "Quadratic Equations", "page": 134},
+      {"title": "Other Types of Equations", "page": 149},
+      {"title": "Linear Inequalities and Absolute Value Inequalities", "page": 161}
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Functions",
+    "page": 181,
+    "sections": [
+      {"title": "Introduction to Functions", "page": 181},
+      {"title": "Functions and Function Notation", "page": 181},
+      {"title": "Domain and Range", "page": 205},
+      {"title": "Rates of Change and Behavior of Graphs", "page": 223},
+      {"title": "Composition of Functions", "page": 239},
+      {"title": "Transformation of Functions", "page": 255},
+      {"title": "Absolute Value Functions", "page": 287},
+      {"title": "Inverse Functions", "page": 295}
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Linear Functions",
+    "page": 323,
+    "sections": [
+      {"title": "Introduction to Linear Functions", "page": 323},
+      {"title": "Linear Functions", "page": 323},
+      {"title": "Modeling with Linear Functions", "page": 360},
+      {"title": "Fitting Linear Models to Data", "page": 374}
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Polynomial and Rational Functions",
+    "page": 399,
+    "sections": [
+      {"title": "Introduction to Polynomial and Rational Functions", "page": 399},
+      {"title": "Quadratic Functions", "page": 400},
+      {"title": "Power Functions and Polynomial Functions", "page": 419},
+      {"title": "Graphs of Polynomial Functions", "page": 438},
+      {"title": "Dividing Polynomials", "page": 460},
+      {"title": "Zeros of Polynomial Functions", "page": 471},
+      {"title": "Rational Functions", "page": 484},
+      {"title": "Inverses and Radical Functions", "page": 508},
+      {"title": "Modeling Using Variation", "page": 521}
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Exponential and Logarithmic Functions",
+    "page": 541,
+    "sections": [
+      {"title": "Introduction to Exponential and Logarithmic Functions", "page": 541},
+      {"title": "Exponential Functions", "page": 542},
+      {"title": "Graphs of Exponential Functions", "page": 561},
+      {"title": "Logarithmic Functions", "page": 575},
+      {"title": "Graphs of Logarithmic Functions", "page": 584},
+      {"title": "Logarithmic Properties", "page": 606},
+      {"title": "Exponential and Logarithmic Equations", "page": 618},
+      {"title": "Exponential and Logarithmic Models", "page": 631},
+      {"title": "Fitting Exponential Models to Data", "page": 650}
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Systems of Equations and Inequalities",
+    "page": 681,
+    "sections": [
+      {"title": "Introduction to Systems of Equations and Inequalities", "page": 681},
+      {"title": "Systems of Linear Equations: Two Variables", "page": 682},
+      {"title": "Systems of Linear Equations: Three Variables", "page": 701},
+      {"title": "Systems of Nonlinear Equations and Inequalities: Two Variables", "page": 713},
+      {"title": "Partial Fractions", "page": 725},
+      {"title": "Matrices and Matrix Operations", "page": 735},
+      {"title": "Solving Systems with Gaussian Elimination", "page": 748},
+      {"title": "Solving Systems with Inverses", "page": 762},
+      {"title": "Solving Systems with Cramer's Rule", "page": 777}
+    ]
+  },
+  {
+    "chapter": 8,
+    "title": "Analytic Geometry",
+    "page": 801,
+    "sections": [
+      {"title": "Introduction to Analytic Geometry", "page": 801},
+      {"title": "The Ellipse", "page": 802},
+      {"title": "The Hyperbola", "page": 818},
+      {"title": "The Parabola", "page": 835},
+      {"title": "Rotation of Axes", "page": 851},
+      {"title": "Conic Sections in Polar Coordinates", "page": 866}
+    ]
+  },
+  {
+    "chapter": 9,
+    "title": "Sequences, Probability, and Counting Theory",
+    "page": 885,
+    "sections": [
+      {"title": "Introduction to Sequences, Probability and Counting Theory", "page": 885},
+      {"title": "Sequences and Their Notations", "page": 885},
+      {"title": "Arithmetic Sequences", "page": 900},
+      {"title": "Geometric Sequences", "page": 912},
+      {"title": "Series and Their Notations", "page": 921},
+      {"title": "Counting Principles", "page": 935},
+      {"title": "Binomial Theorem", "page": 946},
+      {"title": "Probability", "page": 953}
+    ]
+  }
+]

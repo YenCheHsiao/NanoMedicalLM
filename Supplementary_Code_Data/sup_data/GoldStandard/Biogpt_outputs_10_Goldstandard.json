@@ -1,0 +1,1428 @@
+[
+  {
+    "question": "What type of tissue covers body surfaces and lines hollow organs?",
+    "model_response": "The skin is the most important tissue for the detection of hollow organs.",
+    "ground_truth": "The correct answer is epithelium.",
+    "keywords": [
+      "epithelium"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.6577134132385254,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.04384756088256836,
+    "token_per_second": 22.806285683214615
+  },
+  {
+    "question": "What major tissue type binds, supports, and anchors body structures?",
+    "model_response": "The role of the extracellular matrix in the development of the human body.",
+    "ground_truth": "The correct answer is connective tissue.",
+    "keywords": [
+      "connective tissue"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16417717933654785,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010945145289103191,
+    "token_per_second": 91.3647076933354
+  },
+  {
+    "question": "Which nerve cell carries electrical signals in the nervous system?",
+    "model_response": "The role of the peripheral nervous system in the control of the immune system.",
+    "ground_truth": "The correct answer is neuron.",
+    "keywords": [
+      "neuron"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16983866691589355,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010614916682243347,
+    "token_per_second": 94.20705125955458
+  },
+  {
+    "question": "What junction lets one nerve cell signal to another cell?",
+    "model_response": "The role of the extracellular matrix in the development of the nervous system.",
+    "ground_truth": "The correct answer is synapse.",
+    "keywords": [
+      "synapse"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15916872024536133,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010611248016357423,
+    "token_per_second": 94.23962181059973
+  },
+  {
+    "question": "Which small blood vessel is specialized for exchange between blood and tissues?",
+    "model_response": "The role of the endothelium in the regulation of blood flow.",
+    "ground_truth": "The correct answer is capillary.",
+    "keywords": [
+      "capillary"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1378324031829834,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010602492552537184,
+    "token_per_second": 94.31744422783859
+  },
+  {
+    "question": "What tiny air sacs are the main gas-exchange sites in the lungs?",
+    "model_response": "The gas-exchange sacs of the lung are not the only sites of gas exchange in the body.",
+    "ground_truth": "The correct answer is alveoli.",
+    "keywords": [
+      "alveoli"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.2324211597442627,
+    "generated_tokens": 22,
+    "time_per_token_sec": 0.010564598170193758,
+    "token_per_second": 94.65575347875816
+  },
+  {
+    "question": "What functional unit of the kidney filters blood and helps form urine?",
+    "model_response": "The kidney filter is a complex structure that is composed of a number of different cell types.",
+    "ground_truth": "The correct answer is nephron.",
+    "keywords": [
+      "nephron"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.20001840591430664,
+    "generated_tokens": 19,
+    "time_per_token_sec": 0.010527284521805612,
+    "token_per_second": 94.9912579952273
+  },
+  {
+    "question": "What cluster of kidney capillaries begins blood filtration?",
+    "model_response": "The capillary network is a key element in the regulation of glomerular filtration rate.",
+    "ground_truth": "The correct answer is glomerulus.",
+    "keywords": [
+      "glomerulus"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.17014193534851074,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010633870959281921,
+    "token_per_second": 94.03913248798041
+  },
+  {
+    "question": "What fingerlike projections in the small intestine increase absorptive surface area?",
+    "model_response": "The effect of the intestinal mucosa on the absorption of water and solutes.",
+    "ground_truth": "The correct answer is villi.",
+    "keywords": [
+      "villi"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16024541854858398,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010683027903238933,
+    "token_per_second": 93.6064203011971
+  },
+  {
+    "question": "What structure attaches skeletal muscle to bone?",
+    "model_response": "The role of the extracellular matrix in skeletal muscle-bone interactions.",
+    "ground_truth": "The correct answer is tendon.",
+    "keywords": [
+      "tendon"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1486971378326416,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010621224130902971,
+    "token_per_second": 94.15110609430141
+  },
+  {
+    "question": "What single cell is formed immediately after sperm and egg unite?",
+    "model_response": "The sperm-egg fusion is a complex process that involves multiple cell types.",
+    "ground_truth": "The correct answer is zygote.",
+    "keywords": [
+      "zygote"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16877150535583496,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010548219084739685,
+    "token_per_second": 94.80273323548234
+  },
+  {
+    "question": "What temporary organ exchanges nutrients, gases, and wastes between mother and fetus?",
+    "model_response": "The role of the placenta in the transfer of nutrients and gases.",
+    "ground_truth": "The correct answer is placenta.",
+    "keywords": [
+      "placenta"
+    ],
+    "matched_keywords": [
+      "placenta"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.14888381958007812,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010634558541434152,
+    "token_per_second": 94.03305234569167
+  },
+  {
+    "question": "What early developmental process establishes the three primary germ layers?",
+    "model_response": "The role of the notochord in the formation of the three germ layers.",
+    "ground_truth": "The correct answer is gastrulation.",
+    "keywords": [
+      "gastrulation"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1697084903717041,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010606780648231506,
+    "token_per_second": 94.27931369229667
+  },
+  {
+    "question": "What process makes a general cell become a specialized cell type?",
+    "model_response": "The role of the cytoskeleton in the development of specialized cells.",
+    "ground_truth": "The correct answer is differentiation.",
+    "keywords": [
+      "differentiation"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13787627220153809,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010605867092426006,
+    "token_per_second": 94.28743461382166
+  },
+  {
+    "question": "What process maintains a relatively stable internal environment?",
+    "model_response": "The role of the internal environment in the development of the internal environment.",
+    "ground_truth": "The correct answer is homeostasis.",
+    "keywords": [
+      "homeostasis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1585102081298828,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010567347208658854,
+    "token_per_second": 94.63112929426629
+  },
+  {
+    "question": "What control mechanism opposes a change to return a variable toward normal?",
+    "model_response": "The role of the hippocampus.",
+    "ground_truth": "The correct answer is negative feedback.",
+    "keywords": [
+      "negative feedback"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.07589197158813477,
+    "generated_tokens": 7,
+    "time_per_token_sec": 0.010841710226876395,
+    "token_per_second": 92.23637037642077
+  },
+  {
+    "question": "What passive movement sends particles from high concentration to low concentration?",
+    "model_response": "The effect of passive movement on the particle concentration in the presence of a high concentration of particles.",
+    "ground_truth": "The correct answer is diffusion.",
+    "keywords": [
+      "diffusion"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.21119213104248047,
+    "generated_tokens": 20,
+    "time_per_token_sec": 0.010559606552124023,
+    "token_per_second": 94.70049807858172
+  },
+  {
+    "question": "What passive movement of water occurs across a selectively permeable membrane?",
+    "model_response": "Water movement across a selectively permeable membrane is not a passive process.",
+    "ground_truth": "The correct answer is osmosis.",
+    "keywords": [
+      "osmosis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.14877557754516602,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010626826967511858,
+    "token_per_second": 94.10146632265509
+  },
+  {
+    "question": "What membrane process uses energy to move substances against a concentration gradient?",
+    "model_response": "The role of membrane fluidity.",
+    "ground_truth": "The correct answer is active transport.",
+    "keywords": [
+      "active transport"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.07498311996459961,
+    "generated_tokens": 7,
+    "time_per_token_sec": 0.010711874280657088,
+    "token_per_second": 93.35434432849394
+  },
+  {
+    "question": "What kidney process moves fluid from blood into the forming urine?",
+    "model_response": "The role of the kidney in the regulation of fluid balance.",
+    "ground_truth": "The correct answer is filtration.",
+    "keywords": [
+      "filtration"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13780879974365234,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010600676903357873,
+    "token_per_second": 94.33359861040947
+  },
+  {
+    "question": "What kidney process returns useful substances from forming urine back to blood?",
+    "model_response": "The kidney is a source of substances that are excreted into urine.",
+    "ground_truth": "The correct answer is reabsorption.",
+    "keywords": [
+      "reabsorption"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15134644508361816,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010810460363115584,
+    "token_per_second": 92.50299861529663
+  },
+  {
+    "question": "What breathing process moves air into and out of the lungs?",
+    "model_response": "The role of the diaphragm in the control of breathing.",
+    "ground_truth": "The correct answer is ventilation.",
+    "keywords": [
+      "ventilation"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.12746644020080566,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010622203350067139,
+    "token_per_second": 94.1424266739988
+  },
+  {
+    "question": "What process delivers blood flow to body tissues?",
+    "model_response": "The role of the endothelium.",
+    "ground_truth": "The correct answer is perfusion.",
+    "keywords": [
+      "perfusion"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.07493925094604492,
+    "generated_tokens": 7,
+    "time_per_token_sec": 0.010705607278006417,
+    "token_per_second": 93.40899343976483
+  },
+  {
+    "question": "What measurement equals heart rate multiplied by stroke volume?",
+    "model_response": "The relationship between heart rate and stroke volume is not linear.",
+    "ground_truth": "The correct answer is cardiac output.",
+    "keywords": [
+      "cardiac output"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13846731185913086,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010651331681471605,
+    "token_per_second": 93.88497418961593
+  },
+  {
+    "question": "What vital sign measures the force of blood against artery walls?",
+    "model_response": "The systolic blood pressure (SBP) and diastolic blood pressure (DBP) are the most important vital sign measures to assess the force of blood against artery walls.",
+    "ground_truth": "The correct answer is blood pressure.",
+    "keywords": [
+      "blood pressure"
+    ],
+    "matched_keywords": [
+      "blood pressure"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.3373832702636719,
+    "generated_tokens": 32,
+    "time_per_token_sec": 0.010543227195739746,
+    "token_per_second": 94.84761937066811
+  },
+  {
+    "question": "Which pancreatic hormone lowers blood sugar after a meal?",
+    "model_response": "GLP-1 and GIP are the most important.",
+    "ground_truth": "The correct answer is insulin.",
+    "keywords": [
+      "insulin"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.11764764785766602,
+    "generated_tokens": 11,
+    "time_per_token_sec": 0.010695240714333275,
+    "token_per_second": 93.49953186746377
+  },
+  {
+    "question": "Which pancreatic hormone raises blood sugar during fasting?",
+    "model_response": "Glucagon is the most important.",
+    "ground_truth": "The correct answer is glucagon.",
+    "keywords": [
+      "glucagon"
+    ],
+    "matched_keywords": [
+      "glucagon"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.0747995376586914,
+    "generated_tokens": 7,
+    "time_per_token_sec": 0.010685648236955916,
+    "token_per_second": 93.58346614307753
+  },
+  {
+    "question": "Which hormone increases water reabsorption in the kidney collecting duct?",
+    "model_response": "The role of vasopressin.",
+    "ground_truth": "The correct answer is ADH.",
+    "keywords": [
+      "ADH"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.06461882591247559,
+    "generated_tokens": 6,
+    "time_per_token_sec": 0.010769804318745932,
+    "token_per_second": 92.85219771908011
+  },
+  {
+    "question": "What wave-like movement pushes food through the digestive tract?",
+    "model_response": "The role of the gut microbiota in the regulation of digestion.",
+    "ground_truth": "The correct answer is peristalsis.",
+    "keywords": [
+      "peristalsis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.137864351272583,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010604950097891001,
+    "token_per_second": 94.29558751048431
+  },
+  {
+    "question": "What fluid made by the liver helps digest fats?",
+    "model_response": "The role of the liver in the digestion of fats.",
+    "ground_truth": "The correct answer is bile.",
+    "keywords": [
+      "bile"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1274256706237793,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010618805885314941,
+    "token_per_second": 94.17254734667759
+  },
+  {
+    "question": "What acid produced by stomach parietal cells helps digest food and kill many microbes?",
+    "model_response": "The role of H (+) -K (+) -ATPase in gastric acid secretion.",
+    "ground_truth": "The correct answer is hydrochloric acid.",
+    "keywords": [
+      "hydrochloric acid"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.18976545333862305,
+    "generated_tokens": 18,
+    "time_per_token_sec": 0.010542525185479058,
+    "token_per_second": 94.8539351252742
+  },
+  {
+    "question": "What lung substance reduces surface tension in air sacs?",
+    "model_response": "The role of surfactant protein A.",
+    "ground_truth": "The correct answer is surfactant.",
+    "keywords": [
+      "surfactant"
+    ],
+    "matched_keywords": [
+      "surfactant"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.08582639694213867,
+    "generated_tokens": 8,
+    "time_per_token_sec": 0.010728299617767334,
+    "token_per_second": 93.21141612636187
+  },
+  {
+    "question": "What biological catalyst speeds chemical reactions?",
+    "model_response": "The role of the active site.",
+    "ground_truth": "The correct answer is enzyme.",
+    "keywords": [
+      "enzyme"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.08960175514221191,
+    "generated_tokens": 8,
+    "time_per_token_sec": 0.01120021939277649,
+    "token_per_second": 89.2839653341919
+  },
+  {
+    "question": "What molecule provides the immediate usable energy for most cellular work?",
+    "model_response": "The role of the cytoskeleton in the regulation of cell shape and motility.",
+    "ground_truth": "The correct answer is ATP.",
+    "keywords": [
+      "ATP"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15920448303222656,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010613632202148438,
+    "token_per_second": 94.21845235955864
+  },
+  {
+    "question": "What building block is used to make proteins?",
+    "model_response": "The role of the C-terminal domain in the folding of the protein.",
+    "ground_truth": "The correct answer is amino acid.",
+    "keywords": [
+      "amino acid"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1709742546081543,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010685890913009644,
+    "token_per_second": 93.5813408671934
+  },
+  {
+    "question": "Which macromolecule is built from chains of amino acids?",
+    "model_response": "The amino acid sequence of the protein is not the only factor determining the structure of the protein.",
+    "ground_truth": "The correct answer is protein.",
+    "keywords": [
+      "protein"
+    ],
+    "matched_keywords": [
+      "protein"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.2102046012878418,
+    "generated_tokens": 20,
+    "time_per_token_sec": 0.01051023006439209,
+    "token_per_second": 95.14539585464725
+  },
+  {
+    "question": "Which nutrient class includes fats, oils, and many membrane components?",
+    "model_response": "The role of dietary fat in the development of obesity.",
+    "ground_truth": "The correct answer is lipid.",
+    "keywords": [
+      "lipid"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.12716460227966309,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010597050189971924,
+    "token_per_second": 94.36588315362593
+  },
+  {
+    "question": "Which nutrient class includes sugars and starches?",
+    "model_response": "Sugar-sweetened beverages are associated with higher risk of type 2 diabetes in adults.",
+    "ground_truth": "The correct answer is carbohydrate.",
+    "keywords": [
+      "carbohydrate"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.19034218788146973,
+    "generated_tokens": 18,
+    "time_per_token_sec": 0.010574565993414985,
+    "token_per_second": 94.56652884125192
+  },
+  {
+    "question": "Which simple sugar is the main fuel carried in blood?",
+    "model_response": "Sugar-sweetened beverages are the main fuel for children's diets.",
+    "ground_truth": "The correct answer is glucose.",
+    "keywords": [
+      "glucose"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15879487991333008,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.01058632532755534,
+    "token_per_second": 94.4614839482669
+  },
+  {
+    "question": "What storage form of sugar is kept mainly in animal liver and muscle?",
+    "model_response": "The liver is the main storage form of sugar in ruminants.",
+    "ground_truth": "The correct answer is glycogen.",
+    "keywords": [
+      "glycogen"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13809633255004883,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010622794811542217,
+    "token_per_second": 94.13718496317449
+  },
+  {
+    "question": "What pathway breaks down sugar to begin cellular energy production?",
+    "model_response": "The role of the pentose phosphate pathway in the regulation of glucose metabolism.",
+    "ground_truth": "The correct answer is glycolysis.",
+    "keywords": [
+      "glycolysis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15987491607666016,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010658327738444011,
+    "token_per_second": 93.82334870347945
+  },
+  {
+    "question": "What organic nutrient is needed in small amounts for normal metabolism?",
+    "model_response": "The role of the gut microbiota in the regulation of the host metabolome.",
+    "ground_truth": "The correct answer is vitamin.",
+    "keywords": [
+      "vitamin"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1581592559814453,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.01054395039876302,
+    "token_per_second": 94.84111383123697
+  },
+  {
+    "question": "What chemical system helps resist changes in pH?",
+    "model_response": "The role of the hydroxyl radical.",
+    "ground_truth": "The correct answer is buffer.",
+    "keywords": [
+      "buffer"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.08527970314025879,
+    "generated_tokens": 8,
+    "time_per_token_sec": 0.010659962892532349,
+    "token_per_second": 93.8089569430427
+  },
+  {
+    "question": "Which molecule stores inherited information in cells?",
+    "model_response": "The role of the cytoskeleton.",
+    "ground_truth": "The correct answer is DNA.",
+    "keywords": [
+      "DNA"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.07500100135803223,
+    "generated_tokens": 7,
+    "time_per_token_sec": 0.010714428765433175,
+    "token_per_second": 93.33208721553069
+  },
+  {
+    "question": "Which molecule carries genetic instructions from DNA toward protein-making machinery?",
+    "model_response": "The role of DNA methylation in the regulation of gene expression.",
+    "ground_truth": "The correct answer is RNA.",
+    "keywords": [
+      "RNA"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13760852813720703,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010585271395169772,
+    "token_per_second": 94.47088909371902
+  },
+  {
+    "question": "What unit of heredity provides instructions for a functional product?",
+    "model_response": "The effect of the number of units of heredity on the quality of a functional product.",
+    "ground_truth": "The correct answer is gene.",
+    "keywords": [
+      "gene"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.20977520942687988,
+    "generated_tokens": 20,
+    "time_per_token_sec": 0.010488760471343995,
+    "token_per_second": 95.34015031919814
+  },
+  {
+    "question": "What is an alternative version of the same hereditary unit called?",
+    "model_response": "The new version of the hereditary unit is a more appropriate and effective way to prevent the transmission of hereditary diseases.",
+    "ground_truth": "The correct answer is allele.",
+    "keywords": [
+      "allele"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.2420203685760498,
+    "generated_tokens": 23,
+    "time_per_token_sec": 0.010522624720697817,
+    "token_per_second": 95.03332358066686
+  },
+  {
+    "question": "What change in genetic material can alter inherited information?",
+    "model_response": "The role of epigenetics in the evolution of the human genome.",
+    "ground_truth": "The correct answer is mutation.",
+    "keywords": [
+      "mutation"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13823413848876953,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010633395268366886,
+    "token_per_second": 94.0433393814376
+  },
+  {
+    "question": "What DNA-containing structure carries many hereditary units?",
+    "model_response": "The role of DNA in the formation of the hereditary unit.",
+    "ground_truth": "The correct answer is chromosome.",
+    "keywords": [
+      "chromosome"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1380014419555664,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.01061549553504357,
+    "token_per_second": 94.20191423931446
+  },
+  {
+    "question": "What cell compartment contains most human genetic material?",
+    "model_response": "The human genome is not a single cell compartment.",
+    "ground_truth": "The correct answer is nucleus.",
+    "keywords": [
+      "nucleus"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.11709928512573242,
+    "generated_tokens": 11,
+    "time_per_token_sec": 0.010645389556884766,
+    "token_per_second": 93.93737961926092
+  },
+  {
+    "question": "What cellular machine builds proteins from messenger instructions?",
+    "model_response": "The role of the ribosome in the evolution of protein synthesis.",
+    "ground_truth": "The correct answer is ribosome.",
+    "keywords": [
+      "ribosome"
+    ],
+    "matched_keywords": [
+      "ribosome"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.13810372352600098,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010623363348153921,
+    "token_per_second": 94.13214696961064
+  },
+  {
+    "question": "What process copies DNA information into RNA?",
+    "model_response": "The use of RNA-seq data to identify the origin of the human mitochondrial genome.",
+    "ground_truth": "The correct answer is transcription.",
+    "keywords": [
+      "transcription"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.18978214263916016,
+    "generated_tokens": 18,
+    "time_per_token_sec": 0.010543452368842231,
+    "token_per_second": 94.84559374073497
+  },
+  {
+    "question": "What process uses an RNA message to build a protein?",
+    "model_response": "The RNA-protein interaction is a key to the function of the protein.",
+    "ground_truth": "The correct answer is translation.",
+    "keywords": [
+      "translation"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16844820976257324,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010528013110160828,
+    "token_per_second": 94.98468415040982
+  },
+  {
+    "question": "What cell division process produces genetically identical body cells?",
+    "model_response": "The role of the cell cycle in the formation of the body plan.",
+    "ground_truth": "The correct answer is mitosis.",
+    "keywords": [
+      "mitosis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1584622859954834,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010564152399698894,
+    "token_per_second": 94.65974762239351
+  },
+  {
+    "question": "What cell division process produces gametes with half the usual chromosome number?",
+    "model_response": "The role of the spindle in the generation of haploid gametes.",
+    "ground_truth": "The correct answer is meiosis.",
+    "keywords": [
+      "meiosis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13739609718322754,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010568930552555965,
+    "token_per_second": 94.61695249366194
+  },
+  {
+    "question": "What single-celled prokaryote can cause infection?",
+    "model_response": "The role of the cell wall in the pathogenesis of bacterial infections.",
+    "ground_truth": "The correct answer is bacterium.",
+    "keywords": [
+      "bacterium"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.14754986763000488,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010539276259286063,
+    "token_per_second": 94.88317559935948
+  },
+  {
+    "question": "What infectious agent must enter a host cell to reproduce?",
+    "model_response": "The role of the host cell in the replication of the virus.",
+    "ground_truth": "The correct answer is virus.",
+    "keywords": [
+      "virus"
+    ],
+    "matched_keywords": [
+      "virus"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.14795303344726562,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.01056807381766183,
+    "token_per_second": 94.62462292123243
+  },
+  {
+    "question": "Which eukaryotic microbe group includes yeasts and molds?",
+    "model_response": "Yeasts are the most abundant group in the environment.",
+    "ground_truth": "The correct answer is fungus.",
+    "keywords": [
+      "fungus"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13751673698425293,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010578210537250225,
+    "token_per_second": 94.53394754042654
+  },
+  {
+    "question": "Which single-celled eukaryotic parasite group includes many intestinal parasites?",
+    "model_response": "The genus Giardia is the most common single-celled eukaryotic parasite group in humans.",
+    "ground_truth": "The correct answer is protozoan.",
+    "keywords": [
+      "protozoan"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.18886494636535645,
+    "generated_tokens": 18,
+    "time_per_token_sec": 0.01049249702029758,
+    "token_per_second": 95.30619814001517
+  },
+  {
+    "question": "What laboratory method separates many bacteria by cell-wall structure?",
+    "model_response": "The cell-wall-specific enzyme, muramidase, is a useful tool for separating bacteria by cell-wall structure.",
+    "ground_truth": "The correct answer is Gram stain.",
+    "keywords": [
+      "Gram stain"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.2631807327270508,
+    "generated_tokens": 25,
+    "time_per_token_sec": 0.010527229309082032,
+    "token_per_second": 94.99175620096752
+  },
+  {
+    "question": "What organism or agent causes disease?",
+    "model_response": "The role of the microbiome in the pathogenesis of IBD.",
+    "ground_truth": "The correct answer is pathogen.",
+    "keywords": [
+      "pathogen"
+    ],
+    "matched_keywords": [
+      "pathogen"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.1274113655090332,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010617613792419434,
+    "token_per_second": 94.18312057215354
+  },
+  {
+    "question": "What medicine kills bacteria or stops bacterial growth?",
+    "model_response": "The role of antibiotics in the treatment of bacterial infections.",
+    "ground_truth": "The correct answer is antibiotic.",
+    "keywords": [
+      "antibiotic"
+    ],
+    "matched_keywords": [
+      "antibiotic"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.12726855278015137,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010605712731679281,
+    "token_per_second": 94.2888069194066
+  },
+  {
+    "question": "What process removes or destroys all living microbes from equipment?",
+    "model_response": "The effect of a new process on the microbial community structure of a hospital water system.",
+    "ground_truth": "The correct answer is sterilization.",
+    "keywords": [
+      "sterilization"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.18923592567443848,
+    "generated_tokens": 18,
+    "time_per_token_sec": 0.010513106981913248,
+    "token_per_second": 95.11935926462084
+  },
+  {
+    "question": "What foreign substance can be recognized by the immune system?",
+    "model_response": "The role of the innate immune system in the pathogenesis of foreign body granulomas.",
+    "ground_truth": "The correct answer is antigen.",
+    "keywords": [
+      "antigen"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16840648651123047,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010525405406951904,
+    "token_per_second": 95.00821691290979
+  },
+  {
+    "question": "What Y-shaped immune protein binds a specific foreign target?",
+    "model_response": "The role of the C-terminal domain in the recognition of the target.",
+    "ground_truth": "The correct answer is antibody.",
+    "keywords": [
+      "antibody"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16860365867614746,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010537728667259216,
+    "token_per_second": 94.89711033336869
+  },
+  {
+    "question": "What process lets immune cells engulf microbes?",
+    "model_response": "The role of phagocytosis in the control of intracellular pathogens.",
+    "ground_truth": "The correct answer is phagocytosis.",
+    "keywords": [
+      "phagocytosis"
+    ],
+    "matched_keywords": [
+      "phagocytosis"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.12676358222961426,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010563631852467855,
+    "token_per_second": 94.66441219895239
+  },
+  {
+    "question": "What immediate defense system responds before prior exposure?",
+    "model_response": "The role of the hypothalamic-pituitary-adrenal axis.",
+    "ground_truth": "The correct answer is innate immunity.",
+    "keywords": [
+      "innate immunity"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.12712764739990234,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.01059397061665853,
+    "token_per_second": 94.39331447904398
+  },
+  {
+    "question": "What defense system becomes more targeted after specific exposure?",
+    "model_response": "The role of the hypothalamic-pituitary-adrenal axis.",
+    "ground_truth": "The correct answer is adaptive immunity.",
+    "keywords": [
+      "adaptive immunity"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.12687468528747559,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010572890440622965,
+    "token_per_second": 94.5815153969456
+  },
+  {
+    "question": "Which white blood cell group includes T cells and B cells?",
+    "model_response": "T cells are more likely to be found in the blood of patients with anti-T cell antibodies than in those with anti-B cell antibodies.",
+    "ground_truth": "The correct answer is lymphocyte.",
+    "keywords": [
+      "lymphocyte"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.31186366081237793,
+    "generated_tokens": 30,
+    "time_per_token_sec": 0.010395455360412597,
+    "token_per_second": 96.19588227064541
+  },
+  {
+    "question": "What blood protein system helps mark microbes for destruction?",
+    "model_response": "The role of the complement system in the pathogenesis of sepsis.",
+    "ground_truth": "The correct answer is complement.",
+    "keywords": [
+      "complement"
+    ],
+    "matched_keywords": [
+      "complement"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.1376495361328125,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010588425856370192,
+    "token_per_second": 94.44274470679525
+  },
+  {
+    "question": "What tissue response commonly causes redness, heat, swelling, and pain?",
+    "model_response": "The role of the skin in the development of these symptoms.",
+    "ground_truth": "The correct answer is inflammation.",
+    "keywords": [
+      "inflammation"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1371140480041504,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010547234461857723,
+    "token_per_second": 94.81158341708718
+  },
+  {
+    "question": "What form of uncontrolled cell death often involves membrane rupture?",
+    "model_response": "The role of the mitochondrial permeability transition pore in the pathogenesis of liver injury.",
+    "ground_truth": "The correct answer is necrosis.",
+    "keywords": [
+      "necrosis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1695413589477539,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.01059633493423462,
+    "token_per_second": 94.37225287860635
+  },
+  {
+    "question": "What programmed cell death usually avoids triggering tissue inflammation?",
+    "model_response": "Programmed cell death is not always a protective mechanism.",
+    "ground_truth": "The correct answer is apoptosis.",
+    "keywords": [
+      "apoptosis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1272902488708496,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010607520739237467,
+    "token_per_second": 94.27273578650444
+  },
+  {
+    "question": "What is abnormal fluid accumulation in body tissues called?",
+    "model_response": "The most common cause of abnormal fluid accumulation in body tissues is fluid retention.",
+    "ground_truth": "The correct answer is edema.",
+    "keywords": [
+      "edema"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16863322257995605,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010539576411247253,
+    "token_per_second": 94.88047346313228
+  },
+  {
+    "question": "What is a clot formed inside a blood vessel called?",
+    "model_response": "The clot is a complex structure that is formed by the interaction of blood cells, plasma proteins, and the extracellular matrix.",
+    "ground_truth": "The correct answer is thrombus.",
+    "keywords": [
+      "thrombus"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.26061344146728516,
+    "generated_tokens": 25,
+    "time_per_token_sec": 0.010424537658691406,
+    "token_per_second": 95.9275157077355
+  },
+  {
+    "question": "What is a detached mass that travels through blood and can block a vessel called?",
+    "model_response": "The detached mass is a mass of blood that is not a vessel.",
+    "ground_truth": "The correct answer is embolus.",
+    "keywords": [
+      "embolus"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15743517875671387,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010495678583780924,
+    "token_per_second": 95.2773078955857
+  },
+  {
+    "question": "What is localized tissue death from loss of blood supply called?",
+    "model_response": "The role of the endothelium in the pathogenesis of tissue death.",
+    "ground_truth": "The correct answer is infarction.",
+    "keywords": [
+      "infarction"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13848543167114258,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010652725513164815,
+    "token_per_second": 93.8726900232418
+  },
+  {
+    "question": "What is an abnormal mass caused by excessive cell growth called?",
+    "model_response": "The most common cause of an abnormal mass is a benign tumor.",
+    "ground_truth": "The correct answer is tumor.",
+    "keywords": [
+      "tumor"
+    ],
+    "matched_keywords": [
+      "tumor"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.1476287841796875,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010544913155691964,
+    "token_per_second": 94.83245478036176
+  },
+  {
+    "question": "What is spread of malignant cells to distant sites called?",
+    "model_response": "The spread of malignant cells to distant sites is a common phenomenon in cancer patients.",
+    "ground_truth": "The correct answer is metastasis.",
+    "keywords": [
+      "metastasis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.17879295349121094,
+    "generated_tokens": 17,
+    "time_per_token_sec": 0.010517232558306526,
+    "token_per_second": 95.08204696017665
+  },
+  {
+    "question": "What is enlargement of a tissue or organ from increased cell size called?",
+    "model_response": "The size of a tissue or organ is determined by the number of cells in the tissue or organ, the number of cells in the organ, the number of cells in the organ, and the number of cells in the organ.",
+    "ground_truth": "The correct answer is hypertrophy.",
+    "keywords": [
+      "hypertrophy"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.478701114654541,
+    "generated_tokens": 46,
+    "time_per_token_sec": 0.01040654597075089,
+    "token_per_second": 96.09336304386154
+  },
+  {
+    "question": "What cellular target binds a signal molecule to start a response?",
+    "model_response": "The role of the signal molecule in the activation of the signal transduction pathway.",
+    "ground_truth": "The correct answer is receptor.",
+    "keywords": [
+      "receptor"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16934895515441895,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010584309697151184,
+    "token_per_second": 94.47947278688893
+  },
+  {
+    "question": "What term describes a substance that activates a cellular target?",
+    "model_response": "The term \"cell-mediated\" is not appropriate.",
+    "ground_truth": "The correct answer is agonist.",
+    "keywords": [
+      "agonist"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1272602081298828,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.0106050173441569,
+    "token_per_second": 94.29498958348945
+  },
+  {
+    "question": "What term describes a substance that blocks another ligand from activating a target?",
+    "model_response": "The term \"receptor-ligand\" is not a proper term for a substance that blocks a target.",
+    "ground_truth": "The correct answer is antagonist.",
+    "keywords": [
+      "antagonist"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.21998834609985352,
+    "generated_tokens": 21,
+    "time_per_token_sec": 0.010475635528564453,
+    "token_per_second": 95.45960216668942
+  },
+  {
+    "question": "What field describes how the body absorbs, distributes, metabolizes, and excretes medicines?",
+    "model_response": "The body absorbs, distributes, metabolizes, and excretes medicines in a manner that is consistent with the body's ability to absorb, distribute, metabolize, and excrete a drug.",
+    "ground_truth": "The correct answer is pharmacokinetics.",
+    "keywords": [
+      "pharmacokinetics"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.4156157970428467,
+    "generated_tokens": 40,
+    "time_per_token_sec": 0.010390394926071167,
+    "token_per_second": 96.24273255397055
+  },
+  {
+    "question": "What field describes how medicines affect the body?",
+    "model_response": "The body is a complex system that is affected by many factors.",
+    "ground_truth": "The correct answer is pharmacodynamics.",
+    "keywords": [
+      "pharmacodynamics"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1479790210723877,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010569930076599121,
+    "token_per_second": 94.60800523306304
+  },
+  {
+    "question": "What relationship connects medicine amount with biological effect?",
+    "model_response": "The relationship between medicine amount and biological effect is not linear.",
+    "ground_truth": "The correct answer is dose-response.",
+    "keywords": [
+      "dose-response"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13719892501831055,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010553763462946964,
+    "token_per_second": 94.75292899171784
+  },
+  {
+    "question": "What term describes the maximum effect a medicine can produce?",
+    "model_response": "The term \"maximum effect\" is not a single term, but a set of terms that describe the maximum effect a medicine can produce.",
+    "ground_truth": "The correct answer is efficacy.",
+    "keywords": [
+      "efficacy"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.292224645614624,
+    "generated_tokens": 28,
+    "time_per_token_sec": 0.010436594486236572,
+    "token_per_second": 95.81669588856462
+  },
+  {
+    "question": "What term means the time needed for a drug concentration to fall by 50 percent?",
+    "model_response": "The time needed for a drug concentration to fall by 50 percent is a function of the drug's half-life, the rate of absorption, and the rate of elimination.",
+    "ground_truth": "The correct answer is half-life.",
+    "keywords": [
+      "half-life"
+    ],
+    "matched_keywords": [
+      "half-life"
+    ],
+    "is_correct": 1,
+    "generation_time_sec": 0.364593505859375,
+    "generated_tokens": 35,
+    "time_per_token_sec": 0.010416957310267858,
+    "token_per_second": 95.99732150330627
+  },
+  {
+    "question": "Which blood cell carries oxygen using hemoglobin?",
+    "model_response": "The role of hemoglobin in the oxygen transport of blood.",
+    "ground_truth": "The correct answer is erythrocyte.",
+    "keywords": [
+      "erythrocyte"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.12715911865234375,
+    "generated_tokens": 12,
+    "time_per_token_sec": 0.010596593221028646,
+    "token_per_second": 94.36995260094798
+  },
+  {
+    "question": "Which blood cell type helps defend against infection?",
+    "model_response": "Neutrophils are the most important cell type in the innate immune response to infection.",
+    "ground_truth": "The correct answer is leukocyte.",
+    "keywords": [
+      "leukocyte"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.16870403289794922,
+    "generated_tokens": 16,
+    "time_per_token_sec": 0.010544002056121826,
+    "token_per_second": 94.84064918399766
+  },
+  {
+    "question": "What blood cell fragment helps form clots?",
+    "model_response": "The role of fibrin in the formation of clots.",
+    "ground_truth": "The correct answer is platelet.",
+    "keywords": [
+      "platelet"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.11691093444824219,
+    "generated_tokens": 11,
+    "time_per_token_sec": 0.010628266768022017,
+    "token_per_second": 94.0887184925361
+  },
+  {
+    "question": "What iron-containing protein in red blood cells carries oxygen?",
+    "model_response": "The role of the iron-containing protein in the regulation of the oxygen-carrying capacity of red blood cells.",
+    "ground_truth": "The correct answer is hemoglobin.",
+    "keywords": [
+      "hemoglobin"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.24104094505310059,
+    "generated_tokens": 23,
+    "time_per_token_sec": 0.010480041089265243,
+    "token_per_second": 95.41947321411791
+  },
+  {
+    "question": "What process stops bleeding by forming a stable clot?",
+    "model_response": "The role of the fibrinolytic system in the pathogenesis of venous thromboembolism.",
+    "ground_truth": "The correct answer is hemostasis.",
+    "keywords": [
+      "hemostasis"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.14853143692016602,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.01060938835144043,
+    "token_per_second": 94.25614058742893
+  },
+  {
+    "question": "What is elevated body temperature during infection or inflammation called?",
+    "model_response": "Elevated body temperature is a common clinical sign of infection or inflammation.",
+    "ground_truth": "The correct answer is fever.",
+    "keywords": [
+      "fever"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1481485366821289,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.01058203833443778,
+    "token_per_second": 94.499752164537
+  },
+  {
+    "question": "What is a life-threatening state of inadequate tissue blood flow called?",
+    "model_response": "The current state of knowledge regarding the pathophysiology of this condition is reviewed.",
+    "ground_truth": "The correct answer is shock.",
+    "keywords": [
+      "shock"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.15822219848632812,
+    "generated_tokens": 15,
+    "time_per_token_sec": 0.010548146565755208,
+    "token_per_second": 94.80338500855896
+  },
+  {
+    "question": "What condition means persistently high arterial blood pressure?",
+    "model_response": "The role of the renin-angiotensin system.",
+    "ground_truth": "The correct answer is hypertension.",
+    "keywords": [
+      "hypertension"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.10585379600524902,
+    "generated_tokens": 10,
+    "time_per_token_sec": 0.010585379600524903,
+    "token_per_second": 94.46992339796795
+  },
+  {
+    "question": "What chronic disease causes high blood sugar because insulin action or secretion is impaired?",
+    "model_response": "The insulin resistance syndrome is a major cause of high blood sugar.",
+    "ground_truth": "The correct answer is diabetes mellitus.",
+    "keywords": [
+      "diabetes mellitus"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.14780783653259277,
+    "generated_tokens": 14,
+    "time_per_token_sec": 0.010557702609470912,
+    "token_per_second": 94.71757606649558
+  },
+  {
+    "question": "What condition occurs when the body has too little water?",
+    "model_response": "The effect of water deprivation on the perception of body size.",
+    "ground_truth": "The correct answer is dehydration.",
+    "keywords": [
+      "dehydration"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13824152946472168,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.01063396380497859,
+    "token_per_second": 94.03831142737403
+  },
+  {
+    "question": "What condition means tissues are not receiving enough oxygen?",
+    "model_response": "The role of oxygen in the development of the human placenta.",
+    "ground_truth": "The correct answer is hypoxia.",
+    "keywords": [
+      "hypoxia"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.13930797576904297,
+    "generated_tokens": 13,
+    "time_per_token_sec": 0.010715998136080228,
+    "token_per_second": 93.31841862057162
+  },
+  {
+    "question": "What is yellow discoloration of skin or eyes from bilirubin accumulation called?",
+    "model_response": "Yellow discoloration of skin or eyes from bilirubin accumulation is a rare but important clinical finding.",
+    "ground_truth": "The correct answer is jaundice.",
+    "keywords": [
+      "jaundice"
+    ],
+    "matched_keywords": [],
+    "is_correct": 0,
+    "generation_time_sec": 0.1890721321105957,
+    "generated_tokens": 18,
+    "time_per_token_sec": 0.010504007339477539,
+    "token_per_second": 95.2017613546088
+  }
+]

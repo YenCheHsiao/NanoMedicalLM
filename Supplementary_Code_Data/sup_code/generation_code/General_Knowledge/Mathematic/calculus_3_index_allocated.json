@@ -1,0 +1,2578 @@
+[
+  {
+    "item": "chambered nautilus",
+    "page": 7,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Introduction",
+    "section_page_start": 7
+  },
+  {
+    "item": "Earth’s orbit",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "parameter",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "parametric curve",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "parametric equations",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "orientation",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "parameterization of a curve",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "cycloid",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "hypocycloid",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "cusps",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "space-filling curves",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "witch of Agnesi",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "curtate cycloid",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "prolate cycloid",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Parametric Equations",
+    "section_page_start": 8
+  },
+  {
+    "item": "epitrochoid",
+    "page": 22,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Calculus of Parametric Curves",
+    "section_page_start": 22
+  },
+  {
+    "item": "polar coordinate system",
+    "page": 38,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "angular coordinate",
+    "page": 39,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "radial coordinate",
+    "page": 39,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "polar axis",
+    "page": 41,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "pole",
+    "page": 41,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "polar equations",
+    "page": 45,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "cardioid",
+    "page": 47,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "limaçon",
+    "page": 47,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "rose",
+    "page": 47,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "chambered nautilus",
+    "page": 48,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "Archimedean spiral",
+    "page": 49,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "symmetry",
+    "page": 50,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Polar Coordinates",
+    "section_page_start": 38
+  },
+  {
+    "item": "cissoid of Diocles",
+    "page": 63,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "nappes",
+    "page": 63,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "conic section",
+    "page": 64,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "directrix",
+    "page": 64,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "focus",
+    "page": 64,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "vertex",
+    "page": 64,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "standard form",
+    "page": 65,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "general form",
+    "page": 66,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "major axis",
+    "page": 68,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "minor axis",
+    "page": 69,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "eccentricity",
+    "page": 75,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "focal parameter",
+    "page": 76,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "discriminant",
+    "page": 78,
+    "chapter": 1,
+    "chapter_title": "Parametric Equations and Polar Coordinates",
+    "section": "Conic Sections",
+    "section_page_start": 63
+  },
+  {
+    "item": "equivalent vectors",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "initial point",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "magnitude",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "terminal point",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "vector",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "zero vector",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "scalar",
+    "page": 91,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "scalar multiplication",
+    "page": 91,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "parallelogram method",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "triangle method",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "vector addition",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "vector difference",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "vector sum",
+    "page": 92,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "triangle inequality",
+    "page": 93,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "standard-position vector",
+    "page": 95,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "components",
+    "page": 96,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "magnitude",
+    "page": 97,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "normalization",
+    "page": 100,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "unit vector",
+    "page": 100,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "standard unit vectors",
+    "page": 101,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "force",
+    "page": 102,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "speed",
+    "page": 106,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in the Plane",
+    "section_page_start": 90
+  },
+  {
+    "item": "three-dimensional rectangular coordinate system",
+    "page": 109,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in Three Dimensions",
+    "section_page_start": 109
+  },
+  {
+    "item": "right-hand rule",
+    "page": 110,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in Three Dimensions",
+    "section_page_start": 109
+  },
+  {
+    "item": "coordinate planes",
+    "page": 111,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in Three Dimensions",
+    "section_page_start": 109
+  },
+  {
+    "item": "octants",
+    "page": 111,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in Three Dimensions",
+    "section_page_start": 109
+  },
+  {
+    "item": "sphere",
+    "page": 116,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in Three Dimensions",
+    "section_page_start": 109
+  },
+  {
+    "item": "standard equation of a sphere",
+    "page": 116,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Vectors in Three Dimensions",
+    "section_page_start": 109
+  },
+  {
+    "item": "dot product",
+    "page": 132,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "normal",
+    "page": 136,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "orthogonal",
+    "page": 136,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "orthogonal vectors",
+    "page": 136,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "perpendicular",
+    "page": 136,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "direction angles",
+    "page": 138,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "direction cosines",
+    "page": 138,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "scalar projection",
+    "page": 140,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "vector projection",
+    "page": 140,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "resolution of a vector into components",
+    "page": 141,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "work done by the force",
+    "page": 144,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Dot Product",
+    "section_page_start": 132
+  },
+  {
+    "item": "cross product",
+    "page": 150,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Cross Product",
+    "section_page_start": 149
+  },
+  {
+    "item": "vector product",
+    "page": 153,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Cross Product",
+    "section_page_start": 149
+  },
+  {
+    "item": "determinant",
+    "page": 155,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Cross Product",
+    "section_page_start": 149
+  },
+  {
+    "item": "triple scalar product",
+    "page": 158,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Cross Product",
+    "section_page_start": 149
+  },
+  {
+    "item": "parallelepiped",
+    "page": 160,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Cross Product",
+    "section_page_start": 149
+  },
+  {
+    "item": "torque",
+    "page": 162,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "The Cross Product",
+    "section_page_start": 149
+  },
+  {
+    "item": "direction vector",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "parametric equations of a line",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "symmetric equations of a line",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "vector equation of a line",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "skew lines",
+    "page": 174,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "normal vector",
+    "page": 177,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "vector equation of a plane",
+    "page": 177,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "general form of the equation of a plane",
+    "page": 178,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "scalar equation of a plane",
+    "page": 178,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Equations of Lines and Planes in Space",
+    "section_page_start": 169
+  },
+  {
+    "item": "cylinder",
+    "page": 193,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "rulings",
+    "page": 193,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "traces",
+    "page": 195,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "ellipsoid",
+    "page": 196,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "quadric surfaces",
+    "page": 196,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "elliptic paraboloid",
+    "page": 197,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "hyperboloid of one sheet",
+    "page": 201,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "hyperboloid of two sheets",
+    "page": 201,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "elliptic cone",
+    "page": 202,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "elliptic paraboloid",
+    "page": 202,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Quadric Surfaces",
+    "section_page_start": 192
+  },
+  {
+    "item": "cylindrical coordinate system",
+    "page": 210,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Cylindrical and Spherical Coordinates",
+    "section_page_start": 209
+  },
+  {
+    "item": "spherical coordinate system",
+    "page": 215,
+    "chapter": 2,
+    "chapter_title": "Vectors in Space",
+    "section": "Cylindrical and Spherical Coordinates",
+    "section_page_start": 209
+  },
+  {
+    "item": "component functions",
+    "page": 236,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "vector-valued function",
+    "page": 236,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "initial point",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "plane curve",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "space curve",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "standard position",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "terminal point",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "vector parameterization",
+    "page": 237,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "helix",
+    "page": 239,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "helix",
+    "page": 240,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "limit of a vector-valued function",
+    "page": 240,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "reparameterization",
+    "page": 240,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Introduction and Vector-Valued Functions and Space Curves",
+    "section_page_start": 235
+  },
+  {
+    "item": "derivative",
+    "page": 243,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "derivative of a vector-valued function",
+    "page": 244,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "chain rule",
+    "page": 245,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "constant multiple rule",
+    "page": 245,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "product rule",
+    "page": 245,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "sum and difference rules",
+    "page": 245,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "tangent vector",
+    "page": 247,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "principal unit tangent vector",
+    "page": 248,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "definite integral of a vector-valued function",
+    "page": 249,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "indefinite integral of a vector-valued function",
+    "page": 249,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Calculus of Vector-Valued Functions",
+    "section_page_start": 243
+  },
+  {
+    "item": "arc-length function",
+    "page": 258,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "arc-length parameterization",
+    "page": 259,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "curvature",
+    "page": 261,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "binormal vector",
+    "page": 264,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "principal unit normal vector",
+    "page": 264,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "smooth",
+    "page": 265,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "Frenet frame of reference",
+    "page": 268,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "normal plane",
+    "page": 268,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "osculating circle",
+    "page": 269,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "radius of curvature",
+    "page": 269,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Arc Length and Curvature",
+    "section_page_start": 256
+  },
+  {
+    "item": "acceleration vector",
+    "page": 274,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "vector-valued functions",
+    "page": 274,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "velocity vector",
+    "page": 274,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "normal component of acceleration",
+    "page": 277,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "tangential component of acceleration",
+    "page": 277,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "projectile motion",
+    "page": 279,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "Brahe",
+    "page": 284,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "Kepler",
+    "page": 284,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "Kepler’s laws of planetary motion",
+    "page": 284,
+    "chapter": 3,
+    "chapter_title": "Vector-Valued Functions",
+    "section": "Motion in Space",
+    "section_page_start": 274
+  },
+  {
+    "item": "function of two variables",
+    "page": 302,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "surface",
+    "page": 304,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "topographical map",
+    "page": 307,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "contour map",
+    "page": 308,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "level curve of a function of two variables",
+    "page": 308,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "graph of a function of two variables",
+    "page": 310,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "vertical trace",
+    "page": 310,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "level surface of a function of three variables",
+    "page": 313,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Functions of Several Variables",
+    "section_page_start": 302
+  },
+  {
+    "item": "s-disk",
+    "page": 317,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "limit of a function of two variables",
+    "page": 318,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "boundary point",
+    "page": 322,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "interior point",
+    "page": 322,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "closed set",
+    "page": 323,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "connected set",
+    "page": 323,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "open set",
+    "page": 323,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "region",
+    "page": 323,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "s-ball",
+    "page": 327,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Limits and Continuity",
+    "section_page_start": 316
+  },
+  {
+    "item": "partial derivative",
+    "page": 330,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "contour map",
+    "page": 333,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "higher-order partial derivatives",
+    "page": 337,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "mixed partial derivatives",
+    "page": 337,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "heat equation",
+    "page": 339,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "Laplace’s equation",
+    "page": 339,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "partial differential equation",
+    "page": 339,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "wave equation",
+    "page": 339,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "William Thomson (Lord Kelvin)",
+    "page": 342,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "Ernest Rutherford",
+    "page": 343,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Partial Derivatives",
+    "section_page_start": 330
+  },
+  {
+    "item": "Cobb-Douglas production function",
+    "page": 347,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "tangent plane",
+    "page": 347,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "linear approximation",
+    "page": 351,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "differentiable",
+    "page": 353,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "error term",
+    "page": 353,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "total differential",
+    "page": 356,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "electrical power",
+    "page": 360,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "electrical resistance",
+    "page": 360,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "simple pendulum",
+    "page": 360,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Tangent Planes and Linear Approximations",
+    "section_page_start": 347
+  },
+  {
+    "item": "intermediate variables",
+    "page": 362,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "The Chain Rule",
+    "section_page_start": 361
+  },
+  {
+    "item": "tree diagram",
+    "page": 364,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "The Chain Rule",
+    "section_page_start": 361
+  },
+  {
+    "item": "independent variables",
+    "page": 365,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "The Chain Rule",
+    "section_page_start": 361
+  },
+  {
+    "item": "generalized chain rule",
+    "page": 366,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "The Chain Rule",
+    "section_page_start": 361
+  },
+  {
+    "item": "implicit differentiation",
+    "page": 369,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "The Chain Rule",
+    "section_page_start": 361
+  },
+  {
+    "item": "homogeneous functions",
+    "page": 372,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "The Chain Rule",
+    "section_page_start": 361
+  },
+  {
+    "item": "directional derivative",
+    "page": 375,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Directional Derivatives and the Gradient",
+    "section_page_start": 374
+  },
+  {
+    "item": "gradient",
+    "page": 377,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Directional Derivatives and the Gradient",
+    "section_page_start": 374
+  },
+  {
+    "item": "directional cosines",
+    "page": 383,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Directional Derivatives and the Gradient",
+    "section_page_start": 374
+  },
+  {
+    "item": "electrical potential",
+    "page": 386,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Maxima/Minima Problems",
+    "section_page_start": 386
+  },
+  {
+    "item": "critical point of a function of two variables",
+    "page": 387,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Maxima/Minima Problems",
+    "section_page_start": 386
+  },
+  {
+    "item": "local extremum",
+    "page": 389,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Maxima/Minima Problems",
+    "section_page_start": 386
+  },
+  {
+    "item": "discriminant",
+    "page": 390,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Maxima/Minima Problems",
+    "section_page_start": 386
+  },
+  {
+    "item": "saddle point",
+    "page": 390,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Maxima/Minima Problems",
+    "section_page_start": 386
+  },
+  {
+    "item": "constraints",
+    "page": 403,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Lagrange Multipliers",
+    "section_page_start": 402
+  },
+  {
+    "item": "objective function",
+    "page": 403,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Lagrange Multipliers",
+    "section_page_start": 402
+  },
+  {
+    "item": "optimization problem",
+    "page": 403,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Lagrange Multipliers",
+    "section_page_start": 402
+  },
+  {
+    "item": "Lagrange multiplier",
+    "page": 404,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Lagrange Multipliers",
+    "section_page_start": 402
+  },
+  {
+    "item": "method of Lagrange multipliers",
+    "page": 404,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Lagrange Multipliers",
+    "section_page_start": 402
+  },
+  {
+    "item": "Cobb-Douglas function",
+    "page": 407,
+    "chapter": 4,
+    "chapter_title": "Differentiation of Functions of Several Variables",
+    "section": "Lagrange Multipliers",
+    "section_page_start": 402
+  },
+  {
+    "item": "double Riemann sum",
+    "page": 421,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over Rectangular Regions",
+    "section_page_start": 420
+  },
+  {
+    "item": "double integral",
+    "page": 422,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over Rectangular Regions",
+    "section_page_start": 420
+  },
+  {
+    "item": "Fubini’s theorem",
+    "page": 425,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over Rectangular Regions",
+    "section_page_start": 420
+  },
+  {
+    "item": "iterated integral",
+    "page": 425,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over Rectangular Regions",
+    "section_page_start": 420
+  },
+  {
+    "item": "Type I",
+    "page": 441,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over General Regions",
+    "section_page_start": 440
+  },
+  {
+    "item": "Type II",
+    "page": 441,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over General Regions",
+    "section_page_start": 440
+  },
+  {
+    "item": "improper double integral",
+    "page": 452,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over General Regions",
+    "section_page_start": 440
+  },
+  {
+    "item": "independent random variables",
+    "page": 455,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over General Regions",
+    "section_page_start": 440
+  },
+  {
+    "item": "joint density function",
+    "page": 455,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over General Regions",
+    "section_page_start": 440
+  },
+  {
+    "item": "expected values",
+    "page": 456,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals over General Regions",
+    "section_page_start": 440
+  },
+  {
+    "item": "lunes of Alhazen",
+    "page": 464,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals in Polar Coordinates",
+    "section_page_start": 464
+  },
+  {
+    "item": "polar rectangle",
+    "page": 464,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals in Polar Coordinates",
+    "section_page_start": 464
+  },
+  {
+    "item": "Reuleaux triangle",
+    "page": 464,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals in Polar Coordinates",
+    "section_page_start": 464
+  },
+  {
+    "item": "symmetry",
+    "page": 474,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Double Integrals in Polar Coordinates",
+    "section_page_start": 464
+  },
+  {
+    "item": "Fubini’s theorem",
+    "page": 486,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Triple Integrals",
+    "section_page_start": 484
+  },
+  {
+    "item": "triple integral",
+    "page": 486,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Triple Integrals",
+    "section_page_start": 484
+  },
+  {
+    "item": "general bounded region",
+    "page": 488,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Triple Integrals",
+    "section_page_start": 484
+  },
+  {
+    "item": "triple integral in cylindrical coordinates",
+    "page": 505,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Triple Integrals in Cylindrical and Spherical Coordinates",
+    "section_page_start": 503
+  },
+  {
+    "item": "triple integral in spherical coordinates",
+    "page": 511,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Triple Integrals in Cylindrical and Spherical Coordinates",
+    "section_page_start": 503
+  },
+  {
+    "item": "radius of gyration",
+    "page": 536,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Calculating Centers of Mass and Moments of Inertia",
+    "section_page_start": 528
+  },
+  {
+    "item": "one-to-one transformation",
+    "page": 546,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Change of Variables in Multiple Integrals",
+    "section_page_start": 545
+  },
+  {
+    "item": "planar transformation",
+    "page": 546,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Change of Variables in Multiple Integrals",
+    "section_page_start": 545
+  },
+  {
+    "item": "transformation",
+    "page": 546,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Change of Variables in Multiple Integrals",
+    "section_page_start": 545
+  },
+  {
+    "item": "Jacobian",
+    "page": 549,
+    "chapter": 5,
+    "chapter_title": "Multiple Integration",
+    "section": "Change of Variables in Multiple Integrals",
+    "section_page_start": 545
+  },
+  {
+    "item": "domain",
+    "page": 577,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "vector field",
+    "page": 577,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "radial field",
+    "page": 578,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "rotational field",
+    "page": 580,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "hurricanes",
+    "page": 582,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "unit vector field",
+    "page": 584,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "conservative field",
+    "page": 586,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "gradient field",
+    "page": 587,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "potential function",
+    "page": 588,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "Clairaut’s theorem",
+    "page": 590,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "cross-partial property",
+    "page": 590,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "flow line",
+    "page": 592,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Vector Fields",
+    "section_page_start": 576
+  },
+  {
+    "item": "line integral",
+    "page": 593,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "scalar line integral",
+    "page": 594,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "closed curve",
+    "page": 599,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "orientation of a curve",
+    "page": 599,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "vector line integral",
+    "page": 600,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "piecewise smooth curve",
+    "page": 603,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "mass of a wire",
+    "page": 606,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "work done by a vector field",
+    "page": 607,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "flux",
+    "page": 609,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "circulation",
+    "page": 610,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Line Integrals",
+    "section_page_start": 593
+  },
+  {
+    "item": "closed curve",
+    "page": 616,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "simple curve",
+    "page": 616,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "connected region",
+    "page": 618,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "simply connected region",
+    "page": 618,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "Fundamental Theorem for Line Integrals",
+    "page": 620,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "independent of path",
+    "page": 622,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "path independent",
+    "page": 622,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "gravitational force",
+    "page": 628,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Conservative Vector Fields",
+    "section_page_start": 616
+  },
+  {
+    "item": "Green’s theorem",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Green’s Theorem",
+    "section_page_start": 636
+  },
+  {
+    "item": "theorem",
+    "page": 637,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Green’s Theorem",
+    "section_page_start": 636
+  },
+  {
+    "item": "normal form of Green’s theorem",
+    "page": 643,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Green’s Theorem",
+    "section_page_start": 636
+  },
+  {
+    "item": "stream function",
+    "page": 647,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Green’s Theorem",
+    "section_page_start": 636
+  },
+  {
+    "item": "harmonic function",
+    "page": 648,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Green’s Theorem",
+    "section_page_start": 636
+  },
+  {
+    "item": "Laplace’s equation",
+    "page": 648,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Green’s Theorem",
+    "section_page_start": 636
+  },
+  {
+    "item": "divergence",
+    "page": 661,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Divergence and Curl",
+    "section_page_start": 660
+  },
+  {
+    "item": "Gauss’s law for magnetism",
+    "page": 663,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Divergence and Curl",
+    "section_page_start": 660
+  },
+  {
+    "item": "curl",
+    "page": 667,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Divergence and Curl",
+    "section_page_start": 660
+  },
+  {
+    "item": "Laplace operator",
+    "page": 671,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Divergence and Curl",
+    "section_page_start": 660
+  },
+  {
+    "item": "parameter domain",
+    "page": 675,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "parameter space",
+    "page": 675,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "parameterized surface",
+    "page": 675,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "parametric surface",
+    "page": 675,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "regular parameterization",
+    "page": 680,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "grid curves",
+    "page": 682,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "surface area",
+    "page": 683,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "surface integral of a scalar-valued function",
+    "page": 687,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "orientation of a surface",
+    "page": 692,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "mass flux",
+    "page": 694,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "surface integral of a vector field",
+    "page": 694,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "flux integral",
+    "page": 696,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "surface integral",
+    "page": 696,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "heat flow",
+    "page": 698,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Surface Integrals",
+    "section_page_start": 675
+  },
+  {
+    "item": "Stokes’ theorem",
+    "page": 707,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Stokes’ Theorem",
+    "section_page_start": 706
+  },
+  {
+    "item": "surface independent",
+    "page": 712,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Stokes’ Theorem",
+    "section_page_start": 706
+  },
+  {
+    "item": "Faraday’s law",
+    "page": 715,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "Stokes’ Theorem",
+    "section_page_start": 706
+  },
+  {
+    "item": "Fundamental Theorem for Line Integrals",
+    "page": 722,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "Fundamental Theorem of Calculus",
+    "page": 722,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "Green’s theorem",
+    "page": 722,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "divergence theorem",
+    "page": 723,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "Stokes’ theorem",
+    "page": 723,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "electrostatic fields",
+    "page": 730,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "Gauss’ law",
+    "page": 730,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "inverse-square law",
+    "page": 730,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "Fourier’s law of heat transfer",
+    "page": 737,
+    "chapter": 6,
+    "chapter_title": "Vector Calculus",
+    "section": "The Divergence Theorem",
+    "section_page_start": 722
+  },
+  {
+    "item": "homogeneous linear equation",
+    "page": 746,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "nonhomogeneous linear equation",
+    "page": 746,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "superposition principle",
+    "page": 748,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "linearly dependent",
+    "page": 749,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "linearly independent",
+    "page": 749,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "general solution to a differential equation",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "characteristic equation",
+    "page": 751,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "complex conjugates",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "complex number",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "Euler’s formula",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "boundary conditions",
+    "page": 754,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "boundary-value problem",
+    "page": 754,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "initial-value problems",
+    "page": 754,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Second-Order Linear Equations",
+    "section_page_start": 746
+  },
+  {
+    "item": "complementary equation",
+    "page": 759,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Nonhomogeneous Linear Equations",
+    "section_page_start": 758
+  },
+  {
+    "item": "particular solution",
+    "page": 759,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Nonhomogeneous Linear Equations",
+    "section_page_start": 758
+  },
+  {
+    "item": "method of undetermined coefficients",
+    "page": 760,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Nonhomogeneous Linear Equations",
+    "section_page_start": 758
+  },
+  {
+    "item": "method of variation of parameters",
+    "page": 764,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Nonhomogeneous Linear Equations",
+    "section_page_start": 758
+  },
+  {
+    "item": "spring-mass system",
+    "page": 769,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "angular frequency",
+    "page": 770,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "Hooke’s law",
+    "page": 770,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "simple harmonic motion",
+    "page": 770,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "overdamped",
+    "page": 774,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "steady-state solution",
+    "page": 781,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "transient solution",
+    "page": 781,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "resonance",
+    "page": 782,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "Tacoma Narrows Bridge",
+    "page": 782,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "RLC series circuit",
+    "page": 783,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Applications",
+    "section_page_start": 769
+  },
+  {
+    "item": "power series",
+    "page": 786,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Series Solutions of Differential Equations",
+    "section_page_start": 786
+  },
+  {
+    "item": "Bessel functions",
+    "page": 791,
+    "chapter": 7,
+    "chapter_title": "Second-Order Differential Equations",
+    "section": "Series Solutions of Differential Equations",
+    "section_page_start": 786
+  }
+]

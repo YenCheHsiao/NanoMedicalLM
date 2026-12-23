@@ -1,0 +1,5330 @@
+[
+  {
+    "item": "integers",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "natural numbers",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "rational numbers",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "whole numbers",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "irrational numbers",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "real number line",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "real numbers",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "integers",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "irrational numbers",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "natural numbers",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "rational numbers",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "whole numbers",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "base",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "exponent",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "exponential notation",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "order of operations",
+    "page": 12,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "associative property of addition",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "associative property of multiplication",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "commutative property of addition",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "commutative property of multiplication",
+    "page": 14,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "distributive property",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "identity property of addition",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "identity property of multiplication",
+    "page": 15,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "inverse property of addition",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "inverse property of multiplication",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "algebraic expression",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "constant",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "variable",
+    "page": 17,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "equation",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "formula",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Introduction to Prerequisites and Real Numbers: Algebra Essentials",
+    "section_page_start": 7
+  },
+  {
+    "item": "scientific notation",
+    "page": 33,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Exponents and Scientific Notation",
+    "section_page_start": 24
+  },
+  {
+    "item": "scientific notation",
+    "page": 34,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Exponents and Scientific Notation",
+    "section_page_start": 24
+  },
+  {
+    "item": "principal square root",
+    "page": 39,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "radical",
+    "page": 39,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "radical expression",
+    "page": 39,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "radicand",
+    "page": 39,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "principal square root",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "radical",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "radical expression",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "radicand",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "index",
+    "page": 45,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "principal nth root",
+    "page": 45,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "Radical expressions",
+    "page": 46,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Radicals and Rational Exponents",
+    "section_page_start": 39
+  },
+  {
+    "item": "binomial",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "coefficient",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "degree",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "leading coefficient",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "leading term",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "monomial",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "polynomial",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "term of a polynomial",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "trinomial",
+    "page": 51,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "FOIL",
+    "page": 53,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "perfect square trinomial",
+    "page": 55,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "difference of squares",
+    "page": 56,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Polynomials",
+    "section_page_start": 50
+  },
+  {
+    "item": "greatest common factor",
+    "page": 60,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Factoring Polynomials",
+    "section_page_start": 59
+  },
+  {
+    "item": "factor by grouping",
+    "page": 62,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Factoring Polynomials",
+    "section_page_start": 59
+  },
+  {
+    "item": "rational expression",
+    "page": 68,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Rational Expressions",
+    "section_page_start": 68
+  },
+  {
+    "item": "least common denominator",
+    "page": 71,
+    "chapter": 1,
+    "chapter_title": "Prerequisites",
+    "section": "Rational Expressions",
+    "section_page_start": 68
+  },
+  {
+    "item": "Cartesian coordinate system",
+    "page": 84,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "origin",
+    "page": 84,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "quadrant",
+    "page": 84,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "x-axis",
+    "page": 84,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "y-axis",
+    "page": 84,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "ordered pair",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "x-coordinate",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "y-coordinate",
+    "page": 85,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "equation in two variables",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "graph in two variables",
+    "page": 86,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "intercepts",
+    "page": 89,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "x-intercept",
+    "page": 89,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "y-intercept",
+    "page": 89,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "distance formula",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "Pythagorean Theorem",
+    "page": 90,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "midpoint formula",
+    "page": 93,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Introduction to Equations and Inequalities and The Rectangular Coordinate Systems and Graphs",
+    "section_page_start": 83
+  },
+  {
+    "item": "conditional equation",
+    "page": 99,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "identity equation",
+    "page": 99,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "inconsistent equation",
+    "page": 99,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "linear equation",
+    "page": 99,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "solution set",
+    "page": 99,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "rational expression",
+    "page": 100,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "rational number",
+    "page": 100,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "least common denominator",
+    "page": 101,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "rational equation",
+    "page": 102,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "slope",
+    "page": 104,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "standard form",
+    "page": 107,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "vertical line",
+    "page": 107,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "horizontal line",
+    "page": 108,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "parallel",
+    "page": 108,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "perpendicular",
+    "page": 109,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "reciprocal",
+    "page": 109,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "point-slope formula",
+    "page": 110,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Equations in One Variable",
+    "section_page_start": 98
+  },
+  {
+    "item": "area",
+    "page": 118,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Models and Applications",
+    "section_page_start": 115
+  },
+  {
+    "item": "perimeter",
+    "page": 118,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Models and Applications",
+    "section_page_start": 115
+  },
+  {
+    "item": "volume",
+    "page": 118,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Models and Applications",
+    "section_page_start": 115
+  },
+  {
+    "item": "complex number",
+    "page": 126,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Complex Numbers",
+    "section_page_start": 125
+  },
+  {
+    "item": "complex plane",
+    "page": 126,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Complex Numbers",
+    "section_page_start": 125
+  },
+  {
+    "item": "imaginary number",
+    "page": 126,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Complex Numbers",
+    "section_page_start": 125
+  },
+  {
+    "item": "complex conjugate",
+    "page": 130,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Complex Numbers",
+    "section_page_start": 125
+  },
+  {
+    "item": "factoring",
+    "page": 135,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "greatest common factor",
+    "page": 135,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "quadratic equation",
+    "page": 135,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "zero-product property",
+    "page": 135,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "square root property",
+    "page": 140,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "completing the square",
+    "page": 141,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "quadratic equation",
+    "page": 141,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "completing the square",
+    "page": 142,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "quadratic equation",
+    "page": 142,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "quadratic formula",
+    "page": 142,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "quadratic formula",
+    "page": 143,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "discriminant",
+    "page": 144,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "quadratic formula",
+    "page": 144,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "Pythagorean Theorem",
+    "page": 145,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Quadratic Equations",
+    "section_page_start": 134
+  },
+  {
+    "item": "polynomial equation",
+    "page": 152,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Other Types of Equations",
+    "section_page_start": 149
+  },
+  {
+    "item": "extraneous solutions",
+    "page": 153,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Other Types of Equations",
+    "section_page_start": 149
+  },
+  {
+    "item": "radicand",
+    "page": 153,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Other Types of Equations",
+    "section_page_start": 149
+  },
+  {
+    "item": "radical equation",
+    "page": 154,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Other Types of Equations",
+    "section_page_start": 149
+  },
+  {
+    "item": "absolute value equation",
+    "page": 156,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Other Types of Equations",
+    "section_page_start": 149
+  },
+  {
+    "item": "equation in quadratic form",
+    "page": 157,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Other Types of Equations",
+    "section_page_start": 149
+  },
+  {
+    "item": "interval",
+    "page": 162,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "interval notation",
+    "page": 162,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "set-builder notation",
+    "page": 162,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "addition property",
+    "page": 163,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "multiplication property",
+    "page": 163,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "compound inequality",
+    "page": 165,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "absolute value inequality",
+    "page": 166,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "absolute value inequality",
+    "page": 167,
+    "chapter": 2,
+    "chapter_title": "Equations and Inequalities",
+    "section": "Linear Inequalities and Absolute Value Inequalities",
+    "section_page_start": 161
+  },
+  {
+    "item": "dependent variable",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "domain",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "function",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "independent variable",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "input",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "natural numbers",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "ordered pair",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "output",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "range",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "relation",
+    "page": 182,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "function notation",
+    "page": 184,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "equation",
+    "page": 189,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "formula",
+    "page": 189,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "domain",
+    "page": 191,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "one-to-one function",
+    "page": 194,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "vertical line test",
+    "page": 195,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "horizontal line test",
+    "page": 196,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Introduction to Functions and Functions and Function Notation",
+    "section_page_start": 181
+  },
+  {
+    "item": "domain",
+    "page": 205,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "domain and range",
+    "page": 205,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "interval notation",
+    "page": 205,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "domain",
+    "page": 206,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "domain",
+    "page": 207,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "ordered pair",
+    "page": 207,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "domain",
+    "page": 208,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "set-builder notation",
+    "page": 209,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "absolute value function",
+    "page": 213,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "constant function",
+    "page": 213,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "absolute value",
+    "page": 216,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "magnitude",
+    "page": 216,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "modulus",
+    "page": 216,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "piecewise function",
+    "page": 216,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "function",
+    "page": 217,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Domain and Range",
+    "section_page_start": 205
+  },
+  {
+    "item": "average rate of change",
+    "page": 223,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "rate of change",
+    "page": 223,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "electrostatic force",
+    "page": 226,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "endpoint",
+    "page": 226,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "local extrema",
+    "page": 228,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "local maximum",
+    "page": 228,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "local minimum",
+    "page": 228,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "decreasing function",
+    "page": 229,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "increasing function",
+    "page": 229,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "interval notation",
+    "page": 229,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "absolute maximum",
+    "page": 233,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "absolute minimum",
+    "page": 233,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Rates of Change and Behavior of Graphs",
+    "section_page_start": 223
+  },
+  {
+    "item": "cost function",
+    "page": 239,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "combining functions",
+    "page": 241,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "composite function",
+    "page": 241,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "composition of functions",
+    "page": 241,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "commutative",
+    "page": 242,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "domain of a composite function",
+    "page": 246,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "decompose a composite function",
+    "page": 248,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Composition of Functions",
+    "section_page_start": 239
+  },
+  {
+    "item": "transformation",
+    "page": 255,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "vertical shift",
+    "page": 256,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "magnitude",
+    "page": 257,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "horizontal shift",
+    "page": 258,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "horizontal reflection",
+    "page": 265,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "vertical reflection",
+    "page": 265,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "even function",
+    "page": 269,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "odd function",
+    "page": 269,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "vertical compression",
+    "page": 271,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "vertical stretch",
+    "page": 271,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "horizontal compression",
+    "page": 275,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "horizontal stretch",
+    "page": 275,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Transformation of Functions",
+    "section_page_start": 255
+  },
+  {
+    "item": "absolute value",
+    "page": 287,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Absolute Value Functions",
+    "section_page_start": 287
+  },
+  {
+    "item": "absolute value functions",
+    "page": 287,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Absolute Value Functions",
+    "section_page_start": 287
+  },
+  {
+    "item": "origin",
+    "page": 288,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Absolute Value Functions",
+    "section_page_start": 287
+  },
+  {
+    "item": "absolute value functions",
+    "page": 291,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Absolute Value Functions",
+    "section_page_start": 287
+  },
+  {
+    "item": "Celsius",
+    "page": 295,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Inverse Functions",
+    "section_page_start": 295
+  },
+  {
+    "item": "Fahrenheit",
+    "page": 295,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Inverse Functions",
+    "section_page_start": 295
+  },
+  {
+    "item": "inverse function",
+    "page": 296,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Inverse Functions",
+    "section_page_start": 295
+  },
+  {
+    "item": "one-to-one function",
+    "page": 296,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Inverse Functions",
+    "section_page_start": 295
+  },
+  {
+    "item": "reciprocal",
+    "page": 296,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Inverse Functions",
+    "section_page_start": 295
+  },
+  {
+    "item": "Restricting the domain",
+    "page": 304,
+    "chapter": 3,
+    "chapter_title": "Functions",
+    "section": "Inverse Functions",
+    "section_page_start": 295
+  },
+  {
+    "item": "linear function",
+    "page": 324,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "slope-intercept form",
+    "page": 324,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "linear function",
+    "page": 325,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "slope",
+    "page": 325,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "slope-intercept form",
+    "page": 325,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "y-intercept",
+    "page": 325,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "decreasing function",
+    "page": 326,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "decreasing linear function",
+    "page": 326,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "increasing function",
+    "page": 326,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "increasing linear function",
+    "page": 326,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "point-slope form",
+    "page": 329,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "slope-intercept form",
+    "page": 329,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "compression",
+    "page": 338,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "transformation",
+    "page": 338,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "vertical shift",
+    "page": 338,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "vertical stretch",
+    "page": 338,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "x-intercept",
+    "page": 342,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "horizontal line",
+    "page": 344,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "vertical line",
+    "page": 344,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "horizontal line",
+    "page": 345,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "vertical line",
+    "page": 345,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "parallel lines",
+    "page": 346,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "perpendicular lines",
+    "page": 347,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "parallel lines",
+    "page": 348,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "perpendicular lines",
+    "page": 348,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Introduction to Linear Functions and Linear Functions",
+    "section_page_start": 323
+  },
+  {
+    "item": "linear model",
+    "page": 361,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Modeling with Linear Functions",
+    "section_page_start": 360
+  },
+  {
+    "item": "rate of change",
+    "page": 361,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Modeling with Linear Functions",
+    "section_page_start": 360
+  },
+  {
+    "item": "system of linear equations",
+    "page": 366,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Modeling with Linear Functions",
+    "section_page_start": 360
+  },
+  {
+    "item": "linear model",
+    "page": 374,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "linear relationship",
+    "page": 374,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "scatter plot",
+    "page": 374,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "model breakdown",
+    "page": 376,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "extrapolation",
+    "page": 377,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "interpolation",
+    "page": 377,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "least squares regression",
+    "page": 378,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "regression line",
+    "page": 378,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "correlation coefficient",
+    "page": 379,
+    "chapter": 4,
+    "chapter_title": "Linear Functions",
+    "section": "Fitting Linear Models to Data",
+    "section_page_start": 374
+  },
+  {
+    "item": "axis of symmetry",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "maximum value",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "minimum value",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "parabola",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "roots",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "vertex",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "zeros",
+    "page": 400,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "general form",
+    "page": 401,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "vertex form of a quadratic function",
+    "page": 402,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "axis of symmetry",
+    "page": 403,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "general form of a quadratic function",
+    "page": 403,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "quadratic function",
+    "page": 403,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "standard form of a quadratic function",
+    "page": 403,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "quadratic function",
+    "page": 406,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "parabola",
+    "page": 407,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Quadratic Functions",
+    "section_page_start": 400
+  },
+  {
+    "item": "area of a circle",
+    "page": 419,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "power function",
+    "page": 419,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "volume of a sphere",
+    "page": 419,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "coefficient",
+    "page": 420,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "cube root",
+    "page": 420,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "reciprocal",
+    "page": 420,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "end behavior",
+    "page": 421,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "polynomial function",
+    "page": 424,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "term of a polynomial function",
+    "page": 424,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "degree",
+    "page": 425,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "leading coefficient",
+    "page": 425,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "leading term",
+    "page": 425,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "turning point",
+    "page": 429,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "continuous function",
+    "page": 431,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "smooth curve",
+    "page": 431,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Power Functions and Polynomial Functions",
+    "section_page_start": 419
+  },
+  {
+    "item": "polynomial function",
+    "page": 438,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "continuous",
+    "page": 440,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "zeros",
+    "page": 440,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "multiplicity",
+    "page": 444,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "zeros",
+    "page": 444,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "multiplicity",
+    "page": 445,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "polynomial function",
+    "page": 446,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "turning point",
+    "page": 448,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "Intermediate Value Theorem",
+    "page": 451,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "polynomial function",
+    "page": 452,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "global maximum",
+    "page": 454,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "global minimum",
+    "page": 454,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "local maximum",
+    "page": 454,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "local minimum",
+    "page": 454,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Graphs of Polynomial Functions",
+    "section_page_start": 438
+  },
+  {
+    "item": "long division",
+    "page": 461,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "dividend",
+    "page": 462,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "Division Algorithm",
+    "page": 462,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "divisor",
+    "page": 462,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "quotient",
+    "page": 462,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "remainder",
+    "page": 462,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "binomial",
+    "page": 463,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "synthetic division",
+    "page": 465,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Dividing Polynomials",
+    "section_page_start": 460
+  },
+  {
+    "item": "Division Algorithm",
+    "page": 471,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Remainder Theorem",
+    "page": 471,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Factor Theorem",
+    "page": 472,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "polynomial",
+    "page": 472,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "coefficient",
+    "page": 473,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Rational Zero Theorem",
+    "page": 473,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "synthetic division",
+    "page": 475,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "zeros",
+    "page": 475,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Fundamental Theorem of Algebra",
+    "page": 476,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Complex Conjugate Theorem",
+    "page": 477,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Fundamental Theorem of Algebra",
+    "page": 477,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Linear Factorization Theorem",
+    "page": 477,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Linear Factorization Theorem",
+    "page": 478,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "Descartes’ Rule of Signs",
+    "page": 479,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Zeros of Polynomial Functions",
+    "section_page_start": 471
+  },
+  {
+    "item": "arrow notation",
+    "page": 485,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "reciprocal function",
+    "page": 485,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "vertical asymptote",
+    "page": 487,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "horizontal asymptote",
+    "page": 488,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "rational function",
+    "page": 490,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "vertical asymptote",
+    "page": 490,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "removable discontinuity",
+    "page": 492,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "removable discontinuity",
+    "page": 493,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "horizontal asymptote",
+    "page": 494,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "end behavior",
+    "page": 496,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "horizontal asymptote",
+    "page": 496,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "vertical asymptote",
+    "page": 496,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "rational function",
+    "page": 498,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "rational function",
+    "page": 502,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Rational Functions",
+    "section_page_start": 484
+  },
+  {
+    "item": "surface area",
+    "page": 510,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "invertible functions",
+    "page": 511,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "radical functions",
+    "page": 511,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "cubic functions",
+    "page": 512,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "inverse function",
+    "page": 512,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "inverse of a radical function",
+    "page": 515,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "inverse of a rational function",
+    "page": 518,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Inverses and Radical Functions",
+    "section_page_start": 508
+  },
+  {
+    "item": "constant of variation",
+    "page": 522,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "direct variation",
+    "page": 522,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "varies directly",
+    "page": 522,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "inverse variation",
+    "page": 524,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "inverse variations",
+    "page": 524,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "inversely proportional",
+    "page": 524,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "varies inversely",
+    "page": 524,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "joint variation",
+    "page": 526,
+    "chapter": 5,
+    "chapter_title": "Polynomial and Rational Functions",
+    "section": "Modeling Using Variation",
+    "section_page_start": 521
+  },
+  {
+    "item": "Exponential decay",
+    "page": 542,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "exponential growth",
+    "page": 542,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "linear growth",
+    "page": 542,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "exponential function",
+    "page": 543,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "exponential growth",
+    "page": 545,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "Exponential decay",
+    "page": 549,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "annual percentage rate (APR)",
+    "page": 551,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "compound interest",
+    "page": 551,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "nominal rate",
+    "page": 551,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential Functions",
+    "section_page_start": 542
+  },
+  {
+    "item": "Exponential decay",
+    "page": 562,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "exponential growth",
+    "page": 563,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "one-to-one",
+    "page": 563,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "horizontal shift",
+    "page": 565,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "vertical shift",
+    "page": 565,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "compression",
+    "page": 567,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "stretch",
+    "page": 567,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "reflection",
+    "page": 568,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Exponential Functions",
+    "section_page_start": 561
+  },
+  {
+    "item": "one-to-one",
+    "page": 576,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Functions",
+    "section_page_start": 575
+  },
+  {
+    "item": "Richter Scale",
+    "page": 576,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Functions",
+    "section_page_start": 575
+  },
+  {
+    "item": "logarithm",
+    "page": 577,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Functions",
+    "section_page_start": 575
+  },
+  {
+    "item": "common logarithm",
+    "page": 579,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Functions",
+    "section_page_start": 575
+  },
+  {
+    "item": "natural logarithm",
+    "page": 581,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Functions",
+    "section_page_start": 575
+  },
+  {
+    "item": "horizontal shift",
+    "page": 589,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Logarithmic Functions",
+    "section_page_start": 584
+  },
+  {
+    "item": "parent function",
+    "page": 589,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Logarithmic Functions",
+    "section_page_start": 584
+  },
+  {
+    "item": "vertical shift",
+    "page": 591,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Logarithmic Functions",
+    "section_page_start": 584
+  },
+  {
+    "item": "compression",
+    "page": 593,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Logarithmic Functions",
+    "section_page_start": 584
+  },
+  {
+    "item": "vertical stretch",
+    "page": 593,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Logarithmic Functions",
+    "section_page_start": 584
+  },
+  {
+    "item": "reflection",
+    "page": 596,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Graphs of Logarithmic Functions",
+    "section_page_start": 584
+  },
+  {
+    "item": "pH",
+    "page": 606,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "one-to-one",
+    "page": 607,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "product rule for logarithms",
+    "page": 607,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "product rule for logarithms",
+    "page": 609,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "quotient rule for logarithms",
+    "page": 609,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "power rule for logarithms",
+    "page": 610,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "change-of-base formula",
+    "page": 614,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "one-to-one",
+    "page": 614,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "power rule for logarithms",
+    "page": 614,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "change-of-base formula",
+    "page": 615,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Logarithmic Properties",
+    "section_page_start": 606
+  },
+  {
+    "item": "exponential equation",
+    "page": 618,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Equations",
+    "section_page_start": 618
+  },
+  {
+    "item": "common base",
+    "page": 619,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Equations",
+    "section_page_start": 618
+  },
+  {
+    "item": "natural logarithm",
+    "page": 622,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Equations",
+    "section_page_start": 618
+  },
+  {
+    "item": "extraneous solution",
+    "page": 623,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Equations",
+    "section_page_start": 618
+  },
+  {
+    "item": "logarithmic equation",
+    "page": 623,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Equations",
+    "section_page_start": 618
+  },
+  {
+    "item": "half-life",
+    "page": 626,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Equations",
+    "section_page_start": 618
+  },
+  {
+    "item": "Exponential decay",
+    "page": 631,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "exponential growth",
+    "page": 631,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "half-life",
+    "page": 631,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "order of magnitude",
+    "page": 632,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "Proxima Centauri",
+    "page": 632,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "Exponential decay",
+    "page": 634,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "radiocarbon dating",
+    "page": 635,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "doubling time",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "exponential growth",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "Exponential decay",
+    "page": 637,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "Newton’s Law of Cooling",
+    "page": 637,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "vertical shift",
+    "page": 637,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "carrying capacity",
+    "page": 638,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "exponential growth",
+    "page": 638,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "logistic growth model",
+    "page": 638,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Exponential and Logarithmic Models",
+    "section_page_start": 631
+  },
+  {
+    "item": "Exponential decay",
+    "page": 650,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Fitting Exponential Models to Data",
+    "section_page_start": 650
+  },
+  {
+    "item": "regression analysis",
+    "page": 650,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Fitting Exponential Models to Data",
+    "section_page_start": 650
+  },
+  {
+    "item": "logarithmic model",
+    "page": 653,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Fitting Exponential Models to Data",
+    "section_page_start": 650
+  },
+  {
+    "item": "regression analysis",
+    "page": 653,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Fitting Exponential Models to Data",
+    "section_page_start": 650
+  },
+  {
+    "item": "regression analysis",
+    "page": 656,
+    "chapter": 6,
+    "chapter_title": "Exponential and Logarithmic Functions",
+    "section": "Fitting Exponential Models to Data",
+    "section_page_start": 650
+  },
+  {
+    "item": "system of linear equations",
+    "page": 682,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "consistent system",
+    "page": 683,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "dependent system",
+    "page": 683,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "inconsistent system",
+    "page": 683,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "independent system",
+    "page": 683,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "system of linear equations",
+    "page": 684,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "substitution method",
+    "page": 685,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "system of linear equations",
+    "page": 685,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "addition method",
+    "page": 686,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "solving systems of linear equations",
+    "page": 686,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "addition method",
+    "page": 688,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "inconsistent system",
+    "page": 691,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "addition method",
+    "page": 692,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "dependent system",
+    "page": 692,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "cost function",
+    "page": 693,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "revenue function",
+    "page": 693,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "break-even point",
+    "page": 694,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "profit function",
+    "page": 694,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Two Variables",
+    "section_page_start": 682
+  },
+  {
+    "item": "Gauss",
+    "page": 701,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "Gaussian elimination",
+    "page": 701,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "ordered triple",
+    "page": 701,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "upper triangular form",
+    "page": 701,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "solution set",
+    "page": 702,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "inconsistent system",
+    "page": 705,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "dependent system",
+    "page": 706,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Linear Equations: Three Variables",
+    "section_page_start": 701
+  },
+  {
+    "item": "parabola",
+    "page": 713,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "system of nonlinear equations",
+    "page": 713,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "circle",
+    "page": 716,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "circle",
+    "page": 717,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "elimination",
+    "page": 717,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "ellipse",
+    "page": 717,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "inequality",
+    "page": 719,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "nonlinear inequality",
+    "page": 719,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "feasible region",
+    "page": 720,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "system of nonlinear inequalities",
+    "page": 720,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+    "section_page_start": 713
+  },
+  {
+    "item": "decomposition",
+    "page": 725,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "partial fraction",
+    "page": 725,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "partial fraction decomposition",
+    "page": 725,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "rational expression",
+    "page": 725,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "rational expression",
+    "page": 726,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "Heaviside method",
+    "page": 727,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "quadratic",
+    "page": 729,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "quadratic",
+    "page": 731,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "rational expression",
+    "page": 731,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Partial Fractions",
+    "section_page_start": 725
+  },
+  {
+    "item": "column",
+    "page": 735,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "entry",
+    "page": 735,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "matrix",
+    "page": 735,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "row",
+    "page": 735,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "column matrix",
+    "page": 736,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "matrix",
+    "page": 736,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "matrix operations",
+    "page": 736,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "row matrix",
+    "page": 736,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "square matrix",
+    "page": 736,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "scalar",
+    "page": 738,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "scalar multiple",
+    "page": 738,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "scalar multiplication",
+    "page": 738,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "matrix multiplication",
+    "page": 741,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "product of two matrices",
+    "page": 741,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Matrices and Matrix Operations",
+    "section_page_start": 735
+  },
+  {
+    "item": "augmented matrix",
+    "page": 748,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "coefficient matrix",
+    "page": 748,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "Gauss",
+    "page": 748,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "matrix",
+    "page": 748,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "system of equations",
+    "page": 748,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "system of equations",
+    "page": 749,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "coefficient matrix",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "Gaussian elimination",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "main diagonal",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row operations",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row-echelon form",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row-equivalent",
+    "page": 750,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "augmented matrix",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "Gaussian elimination",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row operations",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row-echelon form",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "system of equations",
+    "page": 752,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "augmented matrix",
+    "page": 753,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row-echelon form",
+    "page": 753,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "system of equations",
+    "page": 753,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "row operations",
+    "page": 755,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Gaussian Elimination",
+    "section_page_start": 748
+  },
+  {
+    "item": "identity matrix",
+    "page": 762,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "invertible matrix",
+    "page": 762,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "multiplicative inverse of a matrix",
+    "page": 762,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "matrix multiplication",
+    "page": 764,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "multiplicative inverse",
+    "page": 764,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "multiplicative inverse",
+    "page": 765,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "row operations",
+    "page": 765,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "row operations",
+    "page": 766,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "augmented matrix",
+    "page": 767,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "identity matrix",
+    "page": 767,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "inverse matrix",
+    "page": 767,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "row operations",
+    "page": 767,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "matrix multiplication",
+    "page": 768,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "coefficient matrix",
+    "page": 769,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "inverse matrix",
+    "page": 769,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "system of equations",
+    "page": 769,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "coefficient matrix",
+    "page": 772,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Inverses",
+    "section_page_start": 762
+  },
+  {
+    "item": "determinant",
+    "page": 777,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "invertible matrix",
+    "page": 777,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "square matrix",
+    "page": 777,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "Cramer’s Rule",
+    "page": 778,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "Cramer’s Rule",
+    "page": 779,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "determinant",
+    "page": 780,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "Cramer’s Rule",
+    "page": 781,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "determinant",
+    "page": 781,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "system of three equations in three variables",
+    "page": 781,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "properties of determinants",
+    "page": 783,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "Cramer’s Rule",
+    "page": 785,
+    "chapter": 7,
+    "chapter_title": "Systems of Equations and Inequalities",
+    "section": "Solving Systems with Cramer's Rule",
+    "section_page_start": 777
+  },
+  {
+    "item": "Kovalevskaya",
+    "page": 801,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Introduction to Analytic Geometry",
+    "section_page_start": 801
+  },
+  {
+    "item": "Maxwell",
+    "page": 801,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Introduction to Analytic Geometry",
+    "section_page_start": 801
+  },
+  {
+    "item": "conic",
+    "page": 802,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "ellipse",
+    "page": 802,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "foci",
+    "page": 802,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "focus",
+    "page": 802,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "center of an ellipse",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "co-vertex",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "ellipse",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "major axis",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "minor axis",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "vertex",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "vertices",
+    "page": 803,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "foci",
+    "page": 804,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "vertex",
+    "page": 804,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "co-vertices",
+    "page": 805,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "ellipse",
+    "page": 805,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "foci",
+    "page": 805,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "major and minor axes",
+    "page": 805,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "vertices",
+    "page": 805,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "ellipse",
+    "page": 806,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "translation",
+    "page": 806,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "major axis",
+    "page": 807,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "ellipse",
+    "page": 811,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Ellipse",
+    "section_page_start": 802
+  },
+  {
+    "item": "conic",
+    "page": 818,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "asymptotes",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "axes of symmetry",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "center of a hyperbola",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "central rectangle",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "conjugate axis",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "transverse axis",
+    "page": 819,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "distance formula",
+    "page": 820,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "foci",
+    "page": 820,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 822,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 823,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 824,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "point-slope formula",
+    "page": 824,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 826,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 827,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 829,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "hyperbola",
+    "page": 831,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Hyperbola",
+    "section_page_start": 818
+  },
+  {
+    "item": "ellipse",
+    "page": 836,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "Johnson",
+    "page": 836,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "parabola",
+    "page": 836,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "coordinate plane",
+    "page": 837,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "directrix",
+    "page": 837,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "focus",
+    "page": 837,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "hyperbola",
+    "page": 837,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "latus rectum",
+    "page": 837,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "vertex",
+    "page": 837,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "distance formula",
+    "page": 838,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "directrix",
+    "page": 840,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "focus",
+    "page": 840,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "latus rectum",
+    "page": 840,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "directrix",
+    "page": 841,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "focus",
+    "page": 841,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "latus rectum",
+    "page": 841,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "parabola",
+    "page": 841,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "directrix",
+    "page": 842,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "focus",
+    "page": 842,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "parabola",
+    "page": 842,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "axis of symmetry",
+    "page": 845,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "directrix",
+    "page": 845,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "focus",
+    "page": 845,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "latus rectum",
+    "page": 845,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "vertex",
+    "page": 845,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "axis of symmetry",
+    "page": 846,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "parabola",
+    "page": 846,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "The Parabola",
+    "section_page_start": 835
+  },
+  {
+    "item": "degenerate conic sections",
+    "page": 852,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Rotation of Axes",
+    "section_page_start": 851
+  },
+  {
+    "item": "nondegenerate conic sections",
+    "page": 852,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Rotation of Axes",
+    "section_page_start": 851
+  },
+  {
+    "item": "conic section",
+    "page": 854,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Rotation of Axes",
+    "section_page_start": 851
+  },
+  {
+    "item": "angle of rotation",
+    "page": 856,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Rotation of Axes",
+    "section_page_start": 851
+  },
+  {
+    "item": "apoapsis",
+    "page": 866,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "directrix",
+    "page": 866,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "focus",
+    "page": 866,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "periapsis",
+    "page": 866,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "eccentricity",
+    "page": 867,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "parabola",
+    "page": 867,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "polar equation",
+    "page": 867,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "directrix",
+    "page": 868,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "eccentricity",
+    "page": 868,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "ellipse",
+    "page": 868,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "hyperbola",
+    "page": 868,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "parabola",
+    "page": 869,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "hyperbola",
+    "page": 871,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "directrix",
+    "page": 872,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "ellipse",
+    "page": 872,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "focus",
+    "page": 872,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "conic",
+    "page": 873,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "directrix",
+    "page": 873,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "focus",
+    "page": 873,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "directrix",
+    "page": 874,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "focus",
+    "page": 874,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "polar form of a conic",
+    "page": 874,
+    "chapter": 8,
+    "chapter_title": "Analytic Geometry",
+    "section": "Conic Sections in Polar Coordinates",
+    "section_page_start": 866
+  },
+  {
+    "item": "ellipsis",
+    "page": 886,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "explicit formula",
+    "page": 886,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "nth term of the sequence",
+    "page": 886,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "sequence",
+    "page": 886,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "term",
+    "page": 886,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "explicit formula",
+    "page": 887,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "finite sequence",
+    "page": 887,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "infinite sequence",
+    "page": 887,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "nth term of the sequence",
+    "page": 887,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "sequence",
+    "page": 887,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "explicit formula",
+    "page": 888,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "piecewise functions",
+    "page": 890,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "recursive formula",
+    "page": 893,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "factorial",
+    "page": 895,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "n factorial",
+    "page": 895,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Introduction to Sequences, Probability and Counting Theory and Sequences and Their Notations",
+    "section_page_start": 885
+  },
+  {
+    "item": "arithmetic sequence",
+    "page": 901,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "common difference",
+    "page": 901,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "sequence",
+    "page": 901,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "term",
+    "page": 901,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "arithmetic sequence",
+    "page": 902,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "arithmetic sequence",
+    "page": 904,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "recursive formula",
+    "page": 904,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "arithmetic sequence",
+    "page": 905,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "explicit formula",
+    "page": 905,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "finite arithmetic sequence",
+    "page": 907,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Arithmetic Sequences",
+    "section_page_start": 900
+  },
+  {
+    "item": "common ratio",
+    "page": 913,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Geometric Sequences",
+    "section_page_start": 912
+  },
+  {
+    "item": "geometric sequence",
+    "page": 913,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Geometric Sequences",
+    "section_page_start": 912
+  },
+  {
+    "item": "recursive formula",
+    "page": 915,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Geometric Sequences",
+    "section_page_start": 912
+  },
+  {
+    "item": "explicit formula",
+    "page": 916,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Geometric Sequences",
+    "section_page_start": 912
+  },
+  {
+    "item": "nth partial sum",
+    "page": 921,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "series",
+    "page": 921,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "sigma",
+    "page": 921,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "index of summation",
+    "page": 922,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "lower limit of summation",
+    "page": 922,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "summation notation",
+    "page": 922,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "upper limit of summation",
+    "page": 922,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "arithmetic sequence",
+    "page": 923,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "arithmetic series",
+    "page": 923,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "common difference",
+    "page": 923,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "common ratio",
+    "page": 925,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "geometric sequence",
+    "page": 925,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "geometric series",
+    "page": 925,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "diverges",
+    "page": 927,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "infinite geometric sequence",
+    "page": 927,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "infinite series",
+    "page": 927,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "annual interest",
+    "page": 930,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "annuity",
+    "page": 930,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Series and Their Notations",
+    "section_page_start": 921
+  },
+  {
+    "item": "Addition Principle",
+    "page": 936,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Counting Principles",
+    "section_page_start": 935
+  },
+  {
+    "item": "Fundamental Counting Principle",
+    "page": 937,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Counting Principles",
+    "section_page_start": 935
+  },
+  {
+    "item": "Multiplication Principle",
+    "page": 937,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Counting Principles",
+    "section_page_start": 935
+  },
+  {
+    "item": "permutation",
+    "page": 938,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Counting Principles",
+    "section_page_start": 935
+  },
+  {
+    "item": "combinations",
+    "page": 941,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Counting Principles",
+    "section_page_start": 935
+  },
+  {
+    "item": "binomial coefficient",
+    "page": 947,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Binomial Theorem",
+    "section_page_start": 946
+  },
+  {
+    "item": "binomial expansion",
+    "page": 947,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Binomial Theorem",
+    "section_page_start": 946
+  },
+  {
+    "item": "combinations",
+    "page": 947,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Binomial Theorem",
+    "section_page_start": 946
+  },
+  {
+    "item": "Binomial Theorem",
+    "page": 949,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Binomial Theorem",
+    "section_page_start": 946
+  },
+  {
+    "item": "Pascal's Triangle",
+    "page": 949,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Binomial Theorem",
+    "section_page_start": 946
+  },
+  {
+    "item": "binomial expansion",
+    "page": 950,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Binomial Theorem",
+    "section_page_start": 946
+  },
+  {
+    "item": "event",
+    "page": 954,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "experiment",
+    "page": 954,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "outcomes",
+    "page": 954,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "probability",
+    "page": 954,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "probability model",
+    "page": 954,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "sample space",
+    "page": 954,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "union of two events",
+    "page": 955,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "intersection",
+    "page": 956,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "mutually exclusive events",
+    "page": 956,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  },
+  {
+    "item": "complement of an event",
+    "page": 958,
+    "chapter": 9,
+    "chapter_title": "Sequences, Probability, and Counting Theory",
+    "section": "Probability",
+    "section_page_start": 953
+  }
+]

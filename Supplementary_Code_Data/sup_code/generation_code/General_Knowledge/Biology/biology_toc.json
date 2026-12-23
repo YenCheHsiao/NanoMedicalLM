@@ -1,0 +1,633 @@
+{
+  "Unit I": {
+    "title": "The Chemistry of Life",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "The Study of Life",
+        "page": 9,
+        "sections": [
+          { "title": "Introduction", "page": 9 },
+          { "title": "The Science of Biology", "page": 9 },
+          { "title": "Themes and Concepts of Biology", "page": 19 }
+        ]
+      },
+      {
+        "chapter": 2,
+        "title": "The Chemical Foundation of Life",
+        "page": 33,
+        "sections": [
+          { "title": "Introduction", "page": 33 },
+          { "title": "Atoms, Isotopes, Ions, and Molecules: The Building Blocks", "page": 34 },
+          { "title": "Water", "page": 47 },
+          { "title": "Carbon", "page": 53 }
+        ]
+      },
+      {
+        "chapter": 3,
+        "title": "Biological Macromolecules",
+        "page": 63,
+        "sections": [
+          { "title": "Introduction", "page": 63 },
+          { "title": "Synthesis of Biological Macromolecules", "page": 63 },
+          { "title": "Carbohydrates", "page": 65 },
+          { "title": "Lipids", "page": 73 },
+          { "title": "Proteins", "page": 80 },
+          { "title": "Nucleic Acids", "page": 88 }
+        ]
+      }
+    ]
+  },
+
+  "Unit II": {
+    "title": "The Cell",
+    "chapters": [
+      {
+        "chapter": 4,
+        "title": "Cell Structure",
+        "page": 99,
+        "sections": [
+          { "title": "Introduction", "page": 99 },
+          { "title": "Studying Cells", "page": 99 },
+          { "title": "Prokaryotic Cells", "page": 102 },
+          { "title": "Eukaryotic Cells", "page": 105 },
+          { "title": "The Endomembrane System and Proteins", "page": 113 },
+          { "title": "The Cytoskeleton", "page": 117 },
+          { "title": "Connections between Cells and Cellular Activities", "page": 122 }
+        ]
+      },
+      {
+        "chapter": 5,
+        "title": "Structure and Function of Plasma Membranes",
+        "page": 133,
+        "sections": [
+          { "title": "Introduction", "page": 133 },
+          { "title": "Components and Structure", "page": 133 },
+          { "title": "Passive Transport", "page": 141 },
+          { "title": "Active Transport", "page": 149 },
+          { "title": "Bulk Transport", "page": 154 }
+        ]
+      },
+      {
+        "chapter": 6,
+        "title": "Metabolism",
+        "page": 165,
+        "sections": [
+          { "title": "Introduction", "page": 165 },
+          { "title": "Energy and Metabolism", "page": 166 },
+          { "title": "Potential, Kinetic, Free, and Activation Energy", "page": 169 },
+          { "title": "The Laws of Thermodynamics", "page": 174 },
+          { "title": "ATP: Adenosine Triphosphate", "page": 176 },
+          { "title": "Enzymes", "page": 178 }
+        ]
+      },
+      {
+        "chapter": 7,
+        "title": "Cellular Respiration",
+        "page": 191,
+        "sections": [
+          { "title": "Introduction", "page": 191 },
+          { "title": "Energy in Living Systems", "page": 191 },
+          { "title": "Glycolysis", "page": 196 },
+          { "title": "Oxidation of Pyruvate and the Citric Acid Cycle", "page": 199 },
+          { "title": "Oxidative Phosphorylation", "page": 202 },
+          { "title": "Metabolism without Oxygen", "page": 206 },
+          { "title": "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways", "page": 209 },
+          { "title": "Regulation of Cellular Respiration", "page": 211 }
+        ]
+      },
+      {
+        "chapter": 8,
+        "title": "Photosynthesis",
+        "page": 219,
+        "sections": [
+          { "title": "Introduction", "page": 219 },
+          { "title": "Overview of Photosynthesis", "page": 219 },
+          { "title": "The Light-Dependent Reactions of Photosynthesis", "page": 224 },
+          { "title": "Using Light Energy to Make Organic Molecules", "page": 231 }
+        ]
+      },
+      {
+        "chapter": 9,
+        "title": "Cell Communication",
+        "page": 241,
+        "sections": [
+          { "title": "Introduction", "page": 241 },
+          { "title": "Signaling Molecules and Cellular Receptors", "page": 242 },
+          { "title": "Propagation of the Signal", "page": 250 },
+          { "title": "Response to the Signal", "page": 254 },
+          { "title": "Signaling in Single-Celled Organisms", "page": 257 }
+        ]
+      },
+      {
+        "chapter": 10,
+        "title": "Cell Reproduction",
+        "page": 267,
+        "sections": [
+          { "title": "Introduction", "page": 267 },
+          { "title": "Cell Division", "page": 267 },
+          { "title": "The Cell Cycle", "page": 271 },
+          { "title": "Control of the Cell Cycle", "page": 278 },
+          { "title": "Cancer and the Cell Cycle", "page": 283 },
+          { "title": "Prokaryotic Cell Division", "page": 286 }
+        ]
+      }
+    ]
+  },
+
+  "Unit III": {
+    "title": "Genetics",
+    "chapters": [
+      {
+        "chapter": 11,
+        "title": "Meiosis and Sexual Reproduction",
+        "page": 295,
+        "sections": [
+          { "title": "Introduction", "page": 295 },
+          { "title": "The Process of Meiosis", "page": 296 },
+          { "title": "Sexual Reproduction", "page": 305 }
+        ]
+      },
+      {
+        "chapter": 12,
+        "title": "Mendel's Experiments and Heredity",
+        "page": 313,
+        "sections": [
+          { "title": "Introduction", "page": 313 },
+          { "title": "Mendel’s Experiments and the Laws of Probability", "page": 313 },
+          { "title": "Characteristics and Traits", "page": 320 },
+          { "title": "Laws of Inheritance", "page": 331 }
+        ]
+      },
+      {
+        "chapter": 13,
+        "title": "Modern Understandings of Inheritance",
+        "page": 345,
+        "sections": [
+          { "title": "Introduction", "page": 345 },
+          { "title": "Chromosomal Theory and Genetic Linkage", "page": 345 },
+          { "title": "Chromosomal Basis of Inherited Disorders", "page": 350 }
+        ]
+      },
+      {
+        "chapter": 14,
+        "title": "DNA Structure and Function",
+        "page": 363,
+        "sections": [
+          { "title": "Introduction", "page": 363 },
+          { "title": "Historical Basis of Modern Understanding", "page": 364 },
+          { "title": "DNA Structure and Sequencing", "page": 367 },
+          { "title": "Basics of DNA Replication", "page": 373 },
+          { "title": "DNA Replication in Prokaryotes", "page": 375 },
+          { "title": "DNA Replication in Eukaryotes", "page": 378 },
+          { "title": "DNA Repair", "page": 381 }
+        ]
+      },
+      {
+        "chapter": 15,
+        "title": "Genes and Proteins",
+        "page": 391,
+        "sections": [
+          { "title": "Introduction", "page": 391 },
+          { "title": "The Genetic Code", "page": 391 },
+          { "title": "Prokaryotic Transcription", "page": 396 },
+          { "title": "Eukaryotic Transcription", "page": 399 },
+          { "title": "RNA Processing in Eukaryotes", "page": 403 },
+          { "title": "Ribosomes and Protein Synthesis", "page": 406 }
+        ]
+      },
+      {
+        "chapter": 16,
+        "title": "Gene Expression",
+        "page": 419,
+        "sections": [
+          { "title": "Introduction", "page": 419 },
+          { "title": "Regulation of Gene Expression", "page": 420 },
+          { "title": "Prokaryotic Gene Regulation", "page": 422 },
+          { "title": "Eukaryotic Epigenetic Gene Regulation", "page": 426 },
+          { "title": "Eukaryotic Transcription Gene Regulation", "page": 428 },
+          { "title": "Eukaryotic Post-transcriptional Gene Regulation", "page": 430 },
+          { "title": "Eukaryotic Translational and Post-translational Gene Regulation", "page": 433 },
+          { "title": "Cancer and Gene Regulation", "page": 434 }
+        ]
+      },
+      {
+        "chapter": 17,
+        "title": "Biotechnology and Genomics",
+        "page": 443,
+        "sections": [
+          { "title": "Introduction", "page": 443 },
+          { "title": "Biotechnology", "page": 443 },
+          { "title": "Mapping Genomes", "page": 454 },
+          { "title": "Whole-Genome Sequencing", "page": 458 },
+          { "title": "Applying Genomics", "page": 461 },
+          { "title": "Genomics and Proteomics", "page": 464 }
+        ]
+      }
+    ]
+  },
+
+  "Unit IV": {
+    "title": "Evolutionary Processes",
+    "chapters": [
+      {
+        "chapter": 18,
+        "title": "Evolution and the Origin of Species",
+        "page": 471,
+        "sections": [
+          { "title": "Introduction", "page": 471 },
+          { "title": "Understanding Evolution", "page": 471 },
+          { "title": "Formation of New Species", "page": 480 },
+          { "title": "Reconnection and Speciation Rates", "page": 488 }
+        ]
+      },
+      {
+        "chapter": 19,
+        "title": "The Evolution of Populations",
+        "page": 495,
+        "sections": [
+          { "title": "Introduction", "page": 495 },
+          { "title": "Population Evolution", "page": 495 },
+          { "title": "Population Genetics", "page": 499 },
+          { "title": "Adaptive Evolution", "page": 504 }
+        ]
+      },
+      {
+        "chapter": 20,
+        "title": "Phylogenies and the History of Life",
+        "page": 515,
+        "sections": [
+          { "title": "Introduction", "page": 515 },
+          { "title": "Organizing Life on Earth", "page": 515 },
+          { "title": "Determining Evolutionary Relationships", "page": 520 },
+          { "title": "Perspectives on the Phylogenetic Tree", "page": 525 }
+        ]
+      }
+    ]
+  },
+
+  "Unit V": {
+    "title": "Biological Diversity",
+    "chapters": [
+      {
+        "chapter": 21,
+        "title": "Viruses",
+        "page": 535,
+        "sections": [
+          { "title": "Introduction", "page": 535 },
+          { "title": "Viral Evolution, Morphology, and Classification", "page": 535 },
+          { "title": "Virus Infections and Hosts", "page": 544 },
+          { "title": "Prevention and Treatment of Viral Infections", "page": 551 },
+          { "title": "Other Acellular Entities: Prions and Viroids", "page": 556 }
+        ]
+      },
+      {
+        "chapter": 22,
+        "title": "Prokaryotes: Bacteria and Archaea",
+        "page": 565,
+        "sections": [
+          { "title": "Introduction", "page": 565 },
+          { "title": "Prokaryotic Diversity", "page": 566 },
+          { "title": "Structure of Prokaryotes: Bacteria and Archaea", "page": 572 },
+          { "title": "Prokaryotic Metabolism", "page": 580 },
+          { "title": "Bacterial Diseases in Humans", "page": 584 },
+          { "title": "Beneficial Prokaryotes", "page": 591 }
+        ]
+      },
+      {
+        "chapter": 23,
+        "title": "Protists",
+        "page": 603,
+        "sections": [
+          { "title": "Introduction", "page": 603 },
+          { "title": "Eukaryotic Origins", "page": 604 },
+          { "title": "Characteristics of Protists", "page": 610 },
+          { "title": "Groups of Protists", "page": 612 },
+          { "title": "Ecology of Protists", "page": 630 }
+        ]
+      },
+      {
+        "chapter": 24,
+        "title": "Fungi",
+        "page": 641,
+        "sections": [
+          { "title": "Introduction", "page": 641 },
+          { "title": "Characteristics of Fungi", "page": 641 },
+          { "title": "Classifications of Fungi", "page": 648 },
+          { "title": "Ecology of Fungi", "page": 657 },
+          { "title": "Fungal Parasites and Pathogens", "page": 663 },
+          { "title": "Importance of Fungi in Human Life", "page": 666 }
+        ]
+      },
+      {
+        "chapter": 25,
+        "title": "Seedless Plants",
+        "page": 675,
+        "sections": [
+          { "title": "Introduction", "page": 675 },
+          { "title": "Early Plant Life", "page": 675 },
+          { "title": "Green Algae: Precursors of Land Plants", "page": 682 },
+          { "title": "Bryophytes", "page": 684 },
+          { "title": "Seedless Vascular Plants", "page": 690 }
+        ]
+      },
+      {
+        "chapter": 26,
+        "title": "Seed Plants",
+        "page": 703,
+        "sections": [
+          { "title": "Introduction", "page": 703 },
+          { "title": "Evolution of Seed Plants", "page": 704 },
+          { "title": "Gymnosperms", "page": 710 },
+          { "title": "Angiosperms", "page": 715 },
+          { "title": "The Role of Seed Plants", "page": 722 }
+        ]
+      },
+      {
+        "chapter": 27,
+        "title": "Introduction to Animal Diversity",
+        "page": 733,
+        "sections": [
+          { "title": "Introduction", "page": 733 },
+          { "title": "Features of the Animal Kingdom", "page": 734 },
+          { "title": "Features Used to Classify Animals", "page": 738 },
+          { "title": "Animal Phylogeny", "page": 745 },
+          { "title": "The Evolutionary History of the Animal Kingdom", "page": 748 }
+        ]
+      },
+      {
+        "chapter": 28,
+        "title": "Invertebrates",
+        "page": 759,
+        "sections": [
+          { "title": "Introduction", "page": 759 },
+          { "title": "Phylum Porifera", "page": 760 },
+          { "title": "Phylum Cnidaria", "page": 764 },
+          { "title": "Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans", "page": 772 },
+          { "title": "Superphylum Lophotrochozoa: Mollusks and Annelids", "page": 782 },
+          { "title": "Superphylum Ecdysozoa: Nematodes and Tardigrades", "page": 791 },
+          { "title": "Superphylum Ecdysozoa: Arthropods", "page": 796 },
+          { "title": "Superphylum Deuterostomia", "page": 804 }
+        ]
+      },
+      {
+        "chapter": 29,
+        "title": "Vertebrates",
+        "page": 815,
+        "sections": [
+          { "title": "Introduction", "page": 815 },
+          { "title": "Chordates", "page": 815 },
+          { "title": "Fishes", "page": 821 },
+          { "title": "Amphibians", "page": 826 },
+          { "title": "Reptiles", "page": 831 },
+          { "title": "Birds", "page": 841 },
+          { "title": "Mammals", "page": 847 },
+          { "title": "The Evolution of Primates", "page": 851 }
+        ]
+      }
+    ]
+  },
+
+  "Unit VI": {
+    "title": "Plant Structure and Function",
+    "chapters": [
+      {
+        "chapter": 30,
+        "title": "Plant Form and Physiology",
+        "page": 867,
+        "sections": [
+          { "title": "Introduction", "page": 867 },
+          { "title": "The Plant Body", "page": 868 },
+          { "title": "Stems", "page": 870 },
+          { "title": "Roots", "page": 877 },
+          { "title": "Leaves", "page": 880 },
+          { "title": "Transport of Water and Solutes in Plants", "page": 887 },
+          { "title": "Plant Sensory Systems and Responses", "page": 895 }
+        ]
+      },
+      {
+        "chapter": 31,
+        "title": "Soil and Plant Nutrition",
+        "page": 909,
+        "sections": [
+          { "title": "Introduction", "page": 909 },
+          { "title": "Nutritional Requirements of Plants", "page": 909 },
+          { "title": "The Soil", "page": 913 },
+          { "title": "Nutritional Adaptations of Plants", "page": 917 }
+        ]
+      },
+      {
+        "chapter": 32,
+        "title": "Plant Reproduction",
+        "page": 927,
+        "sections": [
+          { "title": "Introduction", "page": 927 },
+          { "title": "Reproductive Development and Structure", "page": 927 },
+          { "title": "Pollination and Fertilization", "page": 937 },
+          { "title": "Asexual Reproduction", "page": 948 }
+        ]
+      }
+    ]
+  },
+
+  "Unit VII": {
+    "title": "Animal Structure and Function",
+    "chapters": [
+      {
+        "chapter": 33,
+        "title": "The Animal Body: Basic Form and Function",
+        "page": 959,
+        "sections": [
+          { "title": "Introduction", "page": 959 },
+          { "title": "Animal Form and Function", "page": 959 },
+          { "title": "Animal Primary Tissues", "page": 966 },
+          { "title": "Homeostasis", "page": 975 }
+        ]
+      },
+      {
+        "chapter": 34,
+        "title": "Animal Nutrition and the Digestive System",
+        "page": 985,
+        "sections": [
+          { "title": "Introduction", "page": 985 },
+          { "title": "Digestive Systems", "page": 986 },
+          { "title": "Nutrition and Energy Production", "page": 996 },
+          { "title": "Digestive System Processes", "page": 1003 },
+          { "title": "Digestive System Regulation", "page": 1009 }
+        ]
+      },
+      {
+        "chapter": 35,
+        "title": "The Nervous System",
+        "page": 1015,
+        "sections": [
+          { "title": "Introduction", "page": 1015 },
+          { "title": "Neurons and Glial Cells", "page": 1016 },
+          { "title": "How Neurons Communicate", "page": 1022 },
+          { "title": "The Central Nervous System", "page": 1033 },
+          { "title": "The Peripheral Nervous System", "page": 1039 },
+          { "title": "Nervous System Disorders", "page": 1043 }
+        ]
+      },
+      {
+        "chapter": 36,
+        "title": "Sensory Systems",
+        "page": 1055,
+        "sections": [
+          { "title": "Introduction", "page": 1055 },
+          { "title": "Sensory Processes", "page": 1056 },
+          { "title": "Somatosensation", "page": 1060 },
+          { "title": "Taste and Smell", "page": 1064 },
+          { "title": "Hearing and Vestibular Sensation", "page": 1068 },
+          { "title": "Vision", "page": 1074 }
+        ]
+      },
+      {
+        "chapter": 37,
+        "title": "The Endocrine System",
+        "page": 1087,
+        "sections": [
+          { "title": "Introduction", "page": 1087 },
+          { "title": "Types of Hormones", "page": 1087 },
+          { "title": "How Hormones Work", "page": 1090 },
+          { "title": "Regulation of Body Processes", "page": 1093 },
+          { "title": "Regulation of Hormone Production", "page": 1103 },
+          { "title": "Endocrine Glands", "page": 1105 }
+        ]
+      },
+      {
+        "chapter": 38,
+        "title": "The Musculoskeletal System",
+        "page": 1119,
+        "sections": [
+          { "title": "Introduction", "page": 1119 },
+          { "title": "Types of Skeletal Systems", "page": 1120 },
+          { "title": "Bone", "page": 1131 },
+          { "title": "Joints and Skeletal Movement", "page": 1138 },
+          { "title": "Muscle Contraction and Locomotion", "page": 1146 }
+        ]
+      },
+      {
+        "chapter": 39,
+        "title": "The Respiratory System",
+        "page": 1161,
+        "sections": [
+          { "title": "Introduction", "page": 1161 },
+          { "title": "Systems of Gas Exchange", "page": 1162 },
+          { "title": "Gas Exchange across Respiratory Surfaces", "page": 1168 },
+          { "title": "Breathing", "page": 1173 },
+          { "title": "Transport of Gases in Human Bodily Fluids", "page": 1178 }
+        ]
+      },
+      {
+        "chapter": 40,
+        "title": "The Circulatory System",
+        "page": 1187,
+        "sections": [
+          { "title": "Introduction", "page": 1187 },
+          { "title": "Overview of the Circulatory System", "page": 1188 },
+          { "title": "Components of the Blood", "page": 1191 },
+          { "title": "Mammalian Heart and Blood Vessels", "page": 1196 },
+          { "title": "Blood Flow and Blood Pressure Regulation", "page": 1203 }
+        ]
+      },
+      {
+        "chapter": 41,
+        "title": "Osmotic Regulation and Excretion",
+        "page": 1211,
+        "sections": [
+          { "title": "Introduction", "page": 1211 },
+          { "title": "Osmoregulation and Osmotic Balance", "page": 1211 },
+          { "title": "The Kidneys and Osmoregulatory Organs", "page": 1215 },
+          { "title": "Excretion Systems", "page": 1220 },
+          { "title": "Nitrogenous Wastes", "page": 1222 },
+          { "title": "Hormonal Control of Osmoregulatory Functions", "page": 1224 }
+        ]
+      },
+      {
+        "chapter": 42,
+        "title": "The Immune System",
+        "page": 1231,
+        "sections": [
+          { "title": "Introduction", "page": 1231 },
+          { "title": "Innate Immune Response", "page": 1232 },
+          { "title": "Adaptive Immune Response", "page": 1238 },
+          { "title": "Antibodies", "page": 1251 },
+          { "title": "Disruptions in the Immune System", "page": 1256 }
+        ]
+      },
+      {
+        "chapter": 43,
+        "title": "Animal Reproduction and Development",
+        "page": 1265,
+        "sections": [
+          { "title": "Introduction", "page": 1265 },
+          { "title": "Reproduction Methods", "page": 1265 },
+          { "title": "Fertilization", "page": 1269 },
+          { "title": "Human Reproductive Anatomy and Gametogenesis", "page": 1271 },
+          { "title": "Hormonal Control of Human Reproduction", "page": 1278 },
+          { "title": "Human Pregnancy and Birth", "page": 1283 },
+          { "title": "Fertilization and Early Embryonic Development", "page": 1288 },
+          { "title": "Organogenesis and Vertebrate Axis Formation", "page": 1292 }
+        ]
+      }
+    ]
+  },
+
+  "Unit VIII": {
+    "title": "Ecology",
+    "chapters": [
+      {
+        "chapter": 44,
+        "title": "Ecology and the Biosphere",
+        "page": 1301,
+        "sections": [
+          { "title": "Introduction", "page": 1301 },
+          { "title": "The Scope of Ecology", "page": 1302 },
+          { "title": "Biogeography", "page": 1306 },
+          { "title": "Terrestrial Biomes", "page": 1312 },
+          { "title": "Aquatic Biomes", "page": 1319 },
+          { "title": "Climate and the Effects of Global Climate Change", "page": 1325 }
+        ]
+      },
+      {
+        "chapter": 45,
+        "title": "Population and Community Ecology",
+        "page": 1337,
+        "sections": [
+          { "title": "Introduction", "page": 1337 },
+          { "title": "Population Demography", "page": 1337 },
+          { "title": "Life Histories and Natural Selection", "page": 1343 },
+          { "title": "Environmental Limits to Population Growth", "page": 1346 },
+          { "title": "Population Dynamics and Regulation", "page": 1350 },
+          { "title": "Human Population Growth", "page": 1354 },
+          { "title": "Community Ecology", "page": 1357 },
+          { "title": "Behavioral Biology: Proximate and Ultimate Causes of Behavior", "page": 1368 }
+        ]
+      },
+      {
+        "chapter": 46,
+        "title": "Ecosystems",
+        "page": 1385,
+        "sections": [
+          { "title": "Introduction", "page": 1385 },
+          { "title": "Ecology of Ecosystems", "page": 1386 },
+          { "title": "Energy Flow through Ecosystems", "page": 1394 },
+          { "title": "Biogeochemical Cycles", "page": 1398 }
+        ]
+      },
+      {
+        "chapter": 47,
+        "title": "Conservation Biology and Biodiversity",
+        "page": 1415,
+        "sections": [
+          { "title": "Introduction", "page": 1415 },
+          { "title": "The Biodiversity Crisis", "page": 1415 },
+          { "title": "The Importance of Biodiversity to Human Life", "page": 1425 },
+          { "title": "Threats to Biodiversity", "page": 1428 },
+          { "title": "Preserving Biodiversity", "page": 1436 }
+        ]
+      }
+    ]
+  }
+}

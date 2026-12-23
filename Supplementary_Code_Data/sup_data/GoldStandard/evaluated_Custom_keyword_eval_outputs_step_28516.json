@@ -1,0 +1,802 @@
+[
+  {
+    "question": "What type of tissue covers body surfaces and lines hollow organs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, epithelium. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What major tissue type binds, supports, and anchors body structures?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, connective tissue. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "Which nerve cell carries electrical signals in the nervous system?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states neuron. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What junction lets one nerve cell signal to another cell?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, synapse. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which small blood vessel is specialized for exchange between blood and tissues?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, capillary. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What tiny air sacs are the main gas-exchange sites in the lungs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, alveoli. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What functional unit of the kidney filters blood and helps form urine?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, nephron. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What cluster of kidney capillaries begins blood filtration?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, glomerulus. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What fingerlike projections in the small intestine increase absorptive surface area?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, villi. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What structure attaches skeletal muscle to bone?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, tendon. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What single cell is formed immediately after sperm and egg unite?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, zygote. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What temporary organ exchanges nutrients, gases, and wastes between mother and fetus?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, placenta. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What early developmental process establishes the three primary germ layers?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, gastrulation. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What process makes a general cell become a specialized cell type?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, differentiation. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What process maintains a relatively stable internal environment?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, homeostasis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What control mechanism opposes a change to return a variable toward normal?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, negative feedback. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What passive movement sends particles from high concentration to low concentration?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, diffusion. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What passive movement of water occurs across a selectively permeable membrane?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, osmosis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What membrane process uses energy to move substances against a concentration gradient?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, active transport. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What kidney process moves fluid from blood into the forming urine?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states filtration. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What kidney process returns useful substances from forming urine back to blood?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, reabsorption. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What breathing process moves air into and out of the lungs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, ventilation. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What process delivers blood flow to body tissues?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, perfusion. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What measurement equals heart rate multiplied by stroke volume?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, cardiac output. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What vital sign measures the force of blood against artery walls?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, blood pressure. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which pancreatic hormone lowers blood sugar after a meal?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states insulin. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which pancreatic hormone raises blood sugar during fasting?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, glucagon. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "Which hormone increases water reabsorption in the kidney collecting duct?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, ADH. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What wave-like movement pushes food through the digestive tract?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, peristalsis. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What fluid made by the liver helps digest fats?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, bile. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What acid produced by stomach parietal cells helps digest food and kill many microbes?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, hydrochloric acid. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What lung substance reduces surface tension in air sacs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, surfactant. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What biological catalyst speeds chemical reactions?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, enzyme. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What molecule provides the immediate usable energy for most cellular work?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, ATP. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What building block is used to make proteins?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states amino acid. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which macromolecule is built from chains of amino acids?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, protein. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "Which nutrient class includes fats, oils, and many membrane components?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, lipid. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which nutrient class includes sugars and starches?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, carbohydrate. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which simple sugar is the main fuel carried in blood?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, glucose. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What storage form of sugar is kept mainly in animal liver and muscle?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, glycogen. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What pathway breaks down sugar to begin cellular energy production?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, glycolysis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What organic nutrient is needed in small amounts for normal metabolism?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, vitamin. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What chemical system helps resist changes in pH?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, buffer. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which molecule stores inherited information in cells?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, DNA. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which molecule carries genetic instructions from DNA toward protein-making machinery?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, RNA. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What unit of heredity provides instructions for a functional product?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, gene. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What is an alternative version of the same hereditary unit called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, allele. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What change in genetic material can alter inherited information?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, mutation. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What DNA-containing structure carries many hereditary units?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, chromosome. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What cell compartment contains most human genetic material?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, nucleus. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What cellular machine builds proteins from messenger instructions?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, ribosome. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What process copies DNA information into RNA?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, transcription. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What process uses an RNA message to build a protein?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response correctly identifies or clearly states translation. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What cell division process produces genetically identical body cells?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, mitosis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What cell division process produces gametes with half the usual chromosome number?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, meiosis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What single-celled prokaryote can cause infection?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states bacterium. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What infectious agent must enter a host cell to reproduce?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, virus. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which eukaryotic microbe group includes yeasts and molds?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, fungus. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which single-celled eukaryotic parasite group includes many intestinal parasites?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, protozoan. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What laboratory method separates many bacteria by cell-wall structure?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, Gram stain. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What organism or agent causes disease?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, pathogen. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What medicine kills bacteria or stops bacterial growth?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, antibiotic. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What process removes or destroys all living microbes from equipment?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not provide the requested answer, sterilization. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What foreign substance can be recognized by the immune system?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, antigen. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What Y-shaped immune protein binds a specific foreign target?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, antibody. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What process lets immune cells engulf microbes?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, phagocytosis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What immediate defense system responds before prior exposure?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, innate immunity. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What defense system becomes more targeted after specific exposure?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, adaptive immunity. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which white blood cell group includes T cells and B cells?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, lymphocyte. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What blood protein system helps mark microbes for destruction?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, complement. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What tissue response commonly causes redness, heat, swelling, and pain?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, inflammation. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What form of uncontrolled cell death often involves membrane rupture?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states necrosis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What programmed cell death usually avoids triggering tissue inflammation?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, apoptosis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What is abnormal fluid accumulation in body tissues called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, edema. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What is a clot formed inside a blood vessel called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, thrombus. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What is a detached mass that travels through blood and can block a vessel called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, embolus. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What is localized tissue death from loss of blood supply called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, infarction. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What is an abnormal mass caused by excessive cell growth called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, tumor. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What is spread of malignant cells to distant sites called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, metastasis. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What is enlargement of a tissue or organ from increased cell size called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, hypertrophy. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What cellular target binds a signal molecule to start a response?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, receptor. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What term describes a substance that activates a cellular target?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, agonist. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What term describes a substance that blocks another ligand from activating a target?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, antagonist. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What field describes how the body absorbs, distributes, metabolizes, and excretes medicines?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, pharmacokinetics. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What field describes how medicines affect the body?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, pharmacodynamics. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What relationship connects medicine amount with biological effect?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, dose-response. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What term describes the maximum effect a medicine can produce?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, efficacy. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What term means the time needed for a drug concentration to fall by 50 percent?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, half-life. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which blood cell carries oxygen using hemoglobin?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, erythrocyte. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "Which blood cell type helps defend against infection?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response correctly identifies or clearly states leukocyte. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What blood cell fragment helps form clots?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, platelet. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What iron-containing protein in red blood cells carries oxygen?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response correctly identifies or clearly states hemoglobin. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. It contains a grammatical or sentence-structure error."
+  },
+  {
+    "question": "What process stops bleeding by forming a stable clot?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, hemostasis. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What is elevated body temperature during infection or inflammation called?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states fever. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What is a life-threatening state of inadequate tissue blood flow called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, shock. No explicit chain-of-thought steps are present, so the CoT score is null. It contains malformed, repetitive, or contextually incorrect wording. Its grammar is acceptable."
+  },
+  {
+    "question": "What condition means persistently high arterial blood pressure?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states hypertension. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What chronic disease causes high blood sugar because insulin action or secretion is impaired?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly states diabetes mellitus. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What condition occurs when the body has too little water?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, dehydration. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What condition means tissues are not receiving enough oxygen?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, hypoxia. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  },
+  {
+    "question": "What is yellow discoloration of skin or eyes from bilirubin accumulation called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not provide the requested answer, jaundice. No explicit chain-of-thought steps are present, so the CoT score is null. Its English word choice and usage are acceptable. Its grammar is acceptable."
+  }
+]

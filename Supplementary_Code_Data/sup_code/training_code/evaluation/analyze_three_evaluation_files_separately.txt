@@ -1,0 +1,24 @@
+Separate per-file results
+Score-1 average = count_score_1 / valid_count; null values are excluded from the average.
+File                                                           | Metric               | Score 0 | Score 1 | Null | Valid | Score-1 average (%) | 95% bootstrap CI (%)
+---------------------------------------------------------------+----------------------+---------+---------+------+-------+---------------------+---------------------
+evaluated_Custom_keyword_eval_outputs_step_28516.json          | Answer correctness   | 88      | 12      | 0    | 100   | 12.00               | 6.00-19.00          
+evaluated_Custom_keyword_eval_outputs_step_28516.json          | CoT-step correctness | 0       | 0       | 100  | 0     | N/A                 | N/A                 
+evaluated_Custom_keyword_eval_outputs_step_28516.json          | English usage        | 41      | 59      | 0    | 100   | 59.00               | 49.00-68.00         
+evaluated_Custom_keyword_eval_outputs_step_28516.json          | Grammar              | 14      | 86      | 0    | 100   | 86.00               | 79.00-92.00         
+evaluated_Biogpt_outputs_10_Goldstandard.json                  | Answer correctness   | 87      | 13      | 0    | 100   | 13.00               | 7.00-20.00          
+evaluated_Biogpt_outputs_10_Goldstandard.json                  | CoT-step correctness | 0       | 0       | 100  | 0     | N/A                 | N/A                 
+evaluated_Biogpt_outputs_10_Goldstandard.json                  | English usage        | 7       | 93      | 0    | 100   | 93.00               | 88.00-97.00         
+evaluated_Biogpt_outputs_10_Goldstandard.json                  | Grammar              | 1       | 99      | 0    | 100   | 99.00               | 97.00-100.00        
+evaluated_Alldata_custom_keyword_eval_outputs_step_149040.json | Answer correctness   | 62      | 38      | 0    | 100   | 38.00               | 29.00-48.00         
+evaluated_Alldata_custom_keyword_eval_outputs_step_149040.json | CoT-step correctness | 6       | 2       | 92   | 8     | 25.00               | 0.00-62.50          
+evaluated_Alldata_custom_keyword_eval_outputs_step_149040.json | English usage        | 35      | 65      | 0    | 100   | 65.00               | 56.00-74.00         
+evaluated_Alldata_custom_keyword_eval_outputs_step_149040.json | Grammar              | 9       | 91      | 0    | 100   | 91.00               | 85.00-96.00         
+
+Exact four-field pattern
+{"answer_correctness": 0, "cot_steps_correctness": null, "english_usage": 1, "grammar": 1}
+evaluated_Custom_keyword_eval_outputs_step_28516.json: 46 of 100 (46.00%)
+evaluated_Biogpt_outputs_10_Goldstandard.json: 79 of 100 (79.00%)
+evaluated_Alldata_custom_keyword_eval_outputs_step_149040.json: 31 of 100 (31.00%)
+
+Saved: D:\PhD thesis\AI physician\Instruction tuning\code\dynbatch_ITqamix_conversation\Model_scripts\ablation\evaluation\three_evaluation_files_separate_metric_summary.json

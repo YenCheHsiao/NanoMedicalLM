@@ -1,0 +1,124 @@
+[
+  {
+    "chapter": 1,
+    "title": "Sampling and Data",
+    "page": 5,
+    "sections": [
+      { "title": "Introduction", "page": 5 },
+      { "title": "Definitions of Statistics, Probability, and Key Terms", "page": 5 },
+      { "title": "Data, Sampling, and Variation in Data and Sampling", "page": 10 },
+      { "title": "Frequency, Frequency Tables, and Levels of Measurement", "page": 26 },
+      { "title": "Experimental Design and Ethics", "page": 34 },
+      { "title": "Data Collection Experiment", "page": 38 },
+      { "title": "Sampling Experiment", "page": 40 },
+      { "title": "Key Terms", "page": 43 },
+      { "title": "Chapter Review", "page": 44 },
+      { "title": "Practice", "page": 45 },
+      { "title": "Homework", "page": 50 },
+      { "title": "Bringing It Together: Homework", "page": 57 },
+      { "title": "References", "page": 58 },
+      { "title": "Solutions", "page": 59 }
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Descriptive Statistics",
+    "page": 65,
+    "sections": [
+      { "title": "Introduction", "page": 65 },
+      { "title": "Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs", "page": 66 },
+      { "title": "Histograms, Frequency Polygons, and Time Series Graphs", "page": 75 },
+      { "title": "Measures of the Location of the Data", "page": 86 },
+      { "title": "Box Plots", "page": 94 },
+      { "title": "Measures of the Center of the Data", "page": 98 },
+      { "title": "Skewness and the Mean, Median, and Mode", "page": 104 },
+      { "title": "Measures of the Spread of the Data", "page": 107 },
+      { "title": "Descriptive Statistics", "page": 118 },
+      { "title": "Key Terms", "page": 120 },
+      { "title": "Chapter Review", "page": 120 },
+      { "title": "Formula Review", "page": 121 },
+      { "title": "Practice", "page": 122 },
+      { "title": "Homework", "page": 135 },
+      { "title": "Bringing It Together: Homework", "page": 148 },
+      { "title": "References", "page": 154 },
+      { "title": "Solutions", "page": 155 }
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Probability Topics",
+    "page": 167,
+    "sections": [
+      { "title": "Introduction", "page": 167 },
+      { "title": "Terminology", "page": 168 },
+      { "title": "Independent and Mutually Exclusive Events", "page": 172 },
+      { "title": "Two Basic Rules of Probability", "page": 179 },
+      { "title": "Contingency Tables", "page": 183 },
+      { "title": "Tree and Venn Diagrams", "page": 189 },
+      { "title": "Probability Topics", "page": 196 },
+      { "title": "Key Terms", "page": 200 },
+      { "title": "Chapter Review", "page": 200 },
+      { "title": "Formula Review", "page": 201 },
+      { "title": "Practice", "page": 201 },
+      { "title": "Bringing It Together: Practice", "page": 205 },
+      { "title": "Homework", "page": 206 },
+      { "title": "Bringing It Together: Homework", "page": 215 },
+      { "title": "References", "page": 218 },
+      { "title": "Solutions", "page": 219 }
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Discrete Random Variables",
+    "page": 227,
+    "sections": [
+      { "title": "Introduction", "page": 227 },
+      { "title": "Probability Distribution Function (PDF) for a Discrete Random Variable", "page": 228 },
+      { "title": "Mean or Expected Value and Standard Deviation", "page": 230 },
+      { "title": "Binomial Distribution", "page": 237 },
+      { "title": "Geometric Distribution", "page": 242 },
+      { "title": "Hypergeometric Distribution", "page": 247 },
+      { "title": "Poisson Distribution", "page": 250 },
+      { "title": "Discrete Distribution (Playing Card Experiment)", "page": 255 },
+      { "title": "Discrete Distribution (Dice Experiment Using Three Regular Dice)", "page": 258 },
+      { "title": "Key Terms", "page": 261 },
+      { "title": "Chapter Review", "page": 262 },
+      { "title": "Formula Review", "page": 263 },
+      { "title": "Practice", "page": 264 },
+      { "title": "Homework", "page": 270 },
+      { "title": "References", "page": 281 },
+      { "title": "Solutions", "page": 283 }
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Continuous Random Variables",
+    "page": 291,
+    "sections": [
+      { "title": "Introduction", "page": 291 },
+      { "title": "Continuous Probability Functions", "page": 292 },
+      { "title": "The Uniform Distribution", "page": 295 },
+      { "title": "The Exponential Distribution", "page": 302 },
+      { "title": "Continuous Distribution", "page": 313 },
+      { "title": "Key Terms", "page": 315 },
+      { "title": "Chapter Review", "page": 315 },
+      { "title": "Formula Review", "page": 316 },
+      { "title": "Practice", "page": 316 },
+      { "title": "Homework", "page": 324 },
+      { "title": "References", "page": 329 },
+      { "title": "Solutions", "page": 329 }
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "The Normal Distribution",
+    "page": 335,
+    "sections": [
+      { "title": "Introduction", "page": 335 },
+      { "title": "The Standard Normal Distribution", "page": 336 },
+      { "title": "Using the Normal Distribution", "page": 340 },
+      { "title": "Normal Distribution (Lap Times)", "page": 347 },
+      { "title": "Normal Distribution (Pinkie Length)", "page": 348 }
+    ]
+  }
+]

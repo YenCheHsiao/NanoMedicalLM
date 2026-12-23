@@ -1,0 +1,244 @@
+[
+  {
+    "chapter": 1,
+    "title": "An Introduction to Sociology",
+    "page": 7,
+    "sections": [
+      { "title": "Introduction", "page": 7 },
+      { "title": "What Is Sociology?", "page": 8 },
+      { "title": "The History of Sociology", "page": 10 },
+      { "title": "Theoretical Perspectives in Sociology", "page": 17 },
+      { "title": "Why Study Sociology?", "page": 23 }
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Sociological Research",
+    "page": 35,
+    "sections": [
+      { "title": "Introduction", "page": 35 },
+      { "title": "Approaches to Sociological Research", "page": 36 },
+      { "title": "Research Methods", "page": 40 },
+      { "title": "Ethical Concerns", "page": 53 }
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Culture",
+    "page": 65,
+    "sections": [
+      { "title": "Introduction", "page": 65 },
+      { "title": "What Is Culture?", "page": 66 },
+      { "title": "Elements of Culture", "page": 73 },
+      { "title": "High, Low, Pop, Sub, Counter-culture and Cultural Change", "page": 80 },
+      { "title": "Theoretical Perspectives on Culture", "page": 84 }
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Society and Social Interaction",
+    "page": 97,
+    "sections": [
+      { "title": "Introduction", "page": 97 },
+      { "title": "Types of Societies", "page": 98 },
+      { "title": "Theoretical Perspectives on Society", "page": 103 },
+      { "title": "Social Constructions of Reality", "page": 109 }
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Socialization",
+    "page": 119,
+    "sections": [
+      { "title": "Introduction", "page": 119 },
+      { "title": "Theories of Self-Development", "page": 121 },
+      { "title": "Why Socialization Matters", "page": 124 },
+      { "title": "Agents of Socialization", "page": 127 },
+      { "title": "Socialization Across the Life Course", "page": 133 }
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Groups and Organization",
+    "page": 147,
+    "sections": [
+      { "title": "Introduction", "page": 147 },
+      { "title": "Types of Groups", "page": 148 },
+      { "title": "Group Size and Structure", "page": 153 },
+      { "title": "Formal Organizations", "page": 159 }
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Deviance, Crime, and Social Control",
+    "page": 173,
+    "sections": [
+      { "title": "Introduction", "page": 173 },
+      { "title": "Deviance and Control", "page": 174 },
+      { "title": "Theoretical Perspectives on Deviance and Crime", "page": 178 },
+      { "title": "Crime and the Law", "page": 186 }
+    ]
+  },
+  {
+    "chapter": 8,
+    "title": "Media and Technology",
+    "page": 201,
+    "sections": [
+      { "title": "Introduction", "page": 201 },
+      { "title": "Technology Today", "page": 202 },
+      { "title": "Media and Technology in Society", "page": 207 },
+      { "title": "Global Implications of Media and Technology", "page": 214 },
+      { "title": "Theoretical Perspectives on Media and Technology", "page": 219 }
+    ]
+  },
+  {
+    "chapter": 9,
+    "title": "Social Stratification in the United States",
+    "page": 235,
+    "sections": [
+      { "title": "Introduction", "page": 235 },
+      { "title": "What Is Social Stratification?", "page": 236 },
+      { "title": "Social Stratification and Mobility in the United States", "page": 242 },
+      { "title": "Global Stratification and Inequality", "page": 249 },
+      { "title": "Theoretical Perspectives on Social Stratification", "page": 251 }
+    ]
+  },
+  {
+    "chapter": 10,
+    "title": "Global Inequality",
+    "page": 263,
+    "sections": [
+      { "title": "Introduction", "page": 263 },
+      { "title": "Global Stratification and Classification", "page": 264 },
+      { "title": "Global Wealth and Poverty", "page": 271 },
+      { "title": "Theoretical Perspectives on Global Stratification", "page": 278 }
+    ]
+  },
+  {
+    "chapter": 11,
+    "title": "Race and Ethnicity",
+    "page": 289,
+    "sections": [
+      { "title": "Introduction", "page": 289 },
+      { "title": "Racial, Ethnic, and Minority Groups", "page": 290 },
+      { "title": "Theoretical Perspectives on Race and Ethnicity", "page": 294 },
+      { "title": "Prejudice, Discrimination, and Racism", "page": 296 },
+      { "title": "Intergroup Relationships", "page": 301 },
+      { "title": "Race and Ethnicity in the United States", "page": 305 }
+    ]
+  },
+  {
+    "chapter": 12,
+    "title": "Gender, Sex, and Sexuality",
+    "page": 329,
+    "sections": [
+      { "title": "Introduction", "page": 329 },
+      { "title": "Sex, Gender, Identity, and Expression", "page": 330 },
+      { "title": "Gender and Gender Inequality", "page": 341 },
+      { "title": "Sexuality", "page": 351 }
+    ]
+  },
+  {
+    "chapter": 13,
+    "title": "Aging and the Elderly",
+    "page": 367,
+    "sections": [
+      { "title": "Introduction", "page": 367 },
+      { "title": "Who Are the Elderly? Aging in Society", "page": 368 },
+      { "title": "The Process of Aging", "page": 377 },
+      { "title": "Challenges Facing the Elderly", "page": 385 },
+      { "title": "Theoretical Perspectives on Aging", "page": 390 }
+    ]
+  },
+  {
+    "chapter": 14,
+    "title": "Relationships, Marriage, and Family",
+    "page": 409,
+    "sections": [
+      { "title": "Introduction", "page": 409 },
+      { "title": "What Is Marriage? What Is a Family?", "page": 410 },
+      { "title": "Variations in Family Life", "page": 416 },
+      { "title": "Challenges Families Face", "page": 422 }
+    ]
+  },
+  {
+    "chapter": 15,
+    "title": "Religion",
+    "page": 441,
+    "sections": [
+      { "title": "Introduction", "page": 441 },
+      { "title": "The Sociological Approach to Religion", "page": 442 },
+      { "title": "World Religions", "page": 448 },
+      { "title": "Religion in the United States", "page": 455 }
+    ]
+  },
+  {
+    "chapter": 16,
+    "title": "Education",
+    "page": 467,
+    "sections": [
+      { "title": "Introduction", "page": 467 },
+      { "title": "Education around the World", "page": 469 },
+      { "title": "Theoretical Perspectives on Education", "page": 475 },
+      { "title": "Issues in Education", "page": 482 }
+    ]
+  },
+  {
+    "chapter": 17,
+    "title": "Government and Politics",
+    "page": 495,
+    "sections": [
+      { "title": "Introduction", "page": 495 },
+      { "title": "Power and Authority", "page": 496 },
+      { "title": "Forms of Government", "page": 501 },
+      { "title": "Politics in the United States", "page": 507 },
+      { "title": "Theoretical Perspectives on Government and Power", "page": 509 }
+    ]
+  },
+  {
+    "chapter": 18,
+    "title": "Work and the Economy",
+    "page": 521,
+    "sections": [
+      { "title": "Introduction to Work and the Economy", "page": 521 },
+      { "title": "Economic Systems", "page": 523 },
+      { "title": "Globalization and the Economy", "page": 537 },
+      { "title": "Work in the United States", "page": 540 }
+    ]
+  },
+  {
+    "chapter": 19,
+    "title": "Health and Medicine",
+    "page": 559,
+    "sections": [
+      { "title": "Introduction", "page": 559 },
+      { "title": "The Social Construction of Health", "page": 560 },
+      { "title": "Global Health", "page": 563 },
+      { "title": "Health in the United States", "page": 565 },
+      { "title": "Comparative Health and Medicine", "page": 571 },
+      { "title": "Theoretical Perspectives on Health and Medicine", "page": 575 }
+    ]
+  },
+  {
+    "chapter": 20,
+    "title": "Population, Urbanization, and the Environment",
+    "page": 589,
+    "sections": [
+      { "title": "Introduction", "page": 589 },
+      { "title": "Demography and Population", "page": 591 },
+      { "title": "Urbanization", "page": 599 },
+      { "title": "The Environment and Society", "page": 604 }
+    ]
+  },
+  {
+    "chapter": 21,
+    "title": "Social Movements and Social Change",
+    "page": 625,
+    "sections": [
+      { "title": "Introduction to Social Movements and Social Change", "page": 625 },
+      { "title": "Collective Behavior", "page": 627 },
+      { "title": "Social Movements", "page": 631 },
+      { "title": "Social Change", "page": 638 }
+    ]
+  }
+]

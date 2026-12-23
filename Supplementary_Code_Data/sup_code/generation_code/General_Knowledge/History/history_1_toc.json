@@ -1,0 +1,221 @@
+{
+  "Unit I": {
+    "title": "Early Human Societies",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Understanding the Past",
+        "page": 9,
+        "sections": [
+          {"title": "Introduction", "page": 9},
+          {"title": "Developing a Global Perspective", "page": 10},
+          {"title": "Primary Sources", "page": 14},
+          {"title": "Causation and Interpretation in History", "page": 25}
+        ]
+      },
+      {
+        "chapter": 2,
+        "title": "Early Humans",
+        "page": 35,
+        "sections": [
+          {"title": "Introduction", "page": 35},
+          {"title": "Early Human Evolution and Migration", "page": 36},
+          {"title": "People in the Paleolithic Age", "page": 48},
+          {"title": "The Neolithic Revolution", "page": 55}
+        ]
+      },
+      {
+        "chapter": 3,
+        "title": "Early Civilizations and Urban Societies",
+        "page": 69,
+        "sections": [
+          {"title": "Introduction", "page": 69},
+          {"title": "Early Civilizations", "page": 71},
+          {"title": "Ancient Mesopotamia", "page": 76},
+          {"title": "Ancient Egypt", "page": 88},
+          {"title": "The Indus Valley Civilization", "page": 99}
+        ]
+      },
+      {
+        "chapter": 4,
+        "title": "The Near East",
+        "page": 113,
+        "sections": [
+          {"title": "Introduction", "page": 113},
+          {"title": "From Old Babylon to the Medes", "page": 115},
+          {"title": "Egypt’s New Kingdom", "page": 130},
+          {"title": "The Persian Empire", "page": 142},
+          {"title": "The Hebrews", "page": 151}
+        ]
+      },
+      {
+        "chapter": 5,
+        "title": "Asia in Ancient Times",
+        "page": 165,
+        "sections": [
+          {"title": "Introduction", "page": 165},
+          {"title": "Ancient China", "page": 167},
+          {"title": "The Steppes", "page": 180},
+          {"title": "Korea, Japan, and Southeast Asia", "page": 185},
+          {"title": "Vedic India to the Fall of the Maurya Empire", "page": 201}
+        ]
+      }
+    ]
+  },
+  "Unit II": {
+    "title": "States and Empires, 1000 BCE–500 CE",
+    "chapters": [
+      {
+        "chapter": 6,
+        "title": "Mediterranean Peoples",
+        "page": 217,
+        "sections": [
+          {"title": "Introduction", "page": 217},
+          {"title": "Early Mediterranean Peoples", "page": 219},
+          {"title": "Ancient Greece", "page": 225},
+          {"title": "The Hellenistic Era", "page": 242},
+          {"title": "The Roman Republic", "page": 249},
+          {"title": "The Age of Augustus", "page": 260}
+        ]
+      },
+      {
+        "chapter": 7,
+        "title": "Experiencing the Roman Empire",
+        "page": 273,
+        "sections": [
+          {"title": "Introduction", "page": 273},
+          {"title": "The Daily Life of a Roman Family", "page": 274},
+          {"title": "Slavery in the Roman Empire", "page": 280},
+          {"title": "The Roman Economy: Trade, Taxes, and Conquest", "page": 286},
+          {"title": "Religion in the Roman Empire", "page": 289},
+          {"title": "The Regions of Rome", "page": 296}
+        ]
+      },
+      {
+        "chapter": 8,
+        "title": "The Americas in Ancient Times",
+        "page": 309,
+        "sections": [
+          {"title": "Introduction", "page": 309},
+          {"title": "Populating and Settling the Americas", "page": 311},
+          {"title": "Early Cultures and Civilizations in the Americas", "page": 323},
+          {"title": "The Age of Empires in the Americas", "page": 342}
+        ]
+      },
+      {
+        "chapter": 9,
+        "title": "Africa in Ancient Times",
+        "page": 367,
+        "sections": [
+          {"title": "Introduction", "page": 367},
+          {"title": "Africa’s Geography and Climate", "page": 369},
+          {"title": "The Emergence of Farming and the Bantu Migrations", "page": 379},
+          {"title": "The Kingdom of Kush", "page": 385},
+          {"title": "North Africa’s Mediterranean and Trans-Saharan Connections", "page": 394}
+        ]
+      }
+    ]
+  },
+  "Unit III": {
+    "title": "An Age of Religion, 500–1200 CE",
+    "chapters": [
+      {
+        "chapter": 10,
+        "title": "Empires of Faith",
+        "page": 411,
+        "sections": [
+          {"title": "Introduction", "page": 411},
+          {"title": "The Eastward Shift", "page": 413},
+          {"title": "The Byzantine Empire and Persia", "page": 424},
+          {"title": "The Kingdoms of Aksum and Himyar", "page": 431},
+          {"title": "The Margins of Empire", "page": 437}
+        ]
+      },
+      {
+        "chapter": 11,
+        "title": "The Rise of Islam and the Caliphates",
+        "page": 449,
+        "sections": [
+          {"title": "Introduction", "page": 449},
+          {"title": "The Rise and Message of Islam", "page": 451},
+          {"title": "The Arab-Islamic Conquests and the First Islamic States", "page": 465},
+          {"title": "Islamization and Religious Rule under Islam", "page": 474}
+        ]
+      },
+      {
+        "chapter": 12,
+        "title": "India, the Indian Ocean Basin, and East Asia",
+        "page": 487,
+        "sections": [
+          {"title": "Introduction", "page": 487},
+          {"title": "The Indian Ocean World in the Early Middle Ages", "page": 488},
+          {"title": "East-West Interactions in the Early Middle Ages", "page": 502},
+          {"title": "Border States: Sogdiana, Korea, and Japan", "page": 516}
+        ]
+      },
+      {
+        "chapter": 13,
+        "title": "The Post-Roman West and the Crusading Movement",
+        "page": 533,
+        "sections": [
+          {"title": "Introduction", "page": 533},
+          {"title": "The Post-Roman West in the Early Middle Ages", "page": 535},
+          {"title": "The Seljuk Migration and the Call from the East", "page": 549},
+          {"title": "Patriarch and Papacy: The Church and the Call to Crusade", "page": 558},
+          {"title": "The Crusading Movement", "page": 563}
+        ]
+      }
+    ]
+  },
+  "Unit IV": {
+    "title": "A Global Middle Ages, 1200–1500 CE",
+    "chapters": [
+      {
+        "chapter": 14,
+        "title": "Pax Mongolica: The Steppe Empire of the Mongols",
+        "page": 579,
+        "sections": [
+          {"title": "Introduction", "page": 579},
+          {"title": "Song China and the Steppe Peoples", "page": 581},
+          {"title": "Chinggis Khan and the Early Mongol Empire", "page": 590},
+          {"title": "The Mongol Empire Fragments", "page": 598},
+          {"title": "Christianity and Islam outside Central Asia", "page": 605}
+        ]
+      },
+      {
+        "chapter": 15,
+        "title": "States and Societies in Sub-Saharan Africa",
+        "page": 621,
+        "sections": [
+          {"title": "Introduction", "page": 621},
+          {"title": "Culture and Society in Medieval Africa", "page": 623},
+          {"title": "Medieval Sub-Saharan Africa", "page": 634},
+          {"title": "The People of the Sahel", "page": 647}
+        ]
+      },
+      {
+        "chapter": 16,
+        "title": "Climate Change and Plague in the Fourteenth Century",
+        "page": 661,
+        "sections": [
+          {"title": "Introduction", "page": 661},
+          {"title": "Asia, North Africa, and Europe in the Early Fourteenth Century", "page": 662},
+          {"title": "Famine, Climate Change, and Migration", "page": 672},
+          {"title": "The Black Death from East to West", "page": 679},
+          {"title": "The Long-Term Effects of Global Transformation", "page": 687}
+        ]
+      },
+      {
+        "chapter": 17,
+        "title": "The Ottomans, the Mamluks, and the Ming",
+        "page": 697,
+        "sections": [
+          {"title": "Introduction", "page": 697},
+          {"title": "The Ottomans and the Mongols", "page": 699},
+          {"title": "From the Mamluks to Ming China", "page": 720},
+          {"title": "Gunpowder and Nomads in a Transitional Age", "page": 733}
+        ]
+      }
+    ]
+  }
+}

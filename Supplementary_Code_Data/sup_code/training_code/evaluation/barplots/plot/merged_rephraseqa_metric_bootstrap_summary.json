@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "input_file": "evaluated_outputs_rephraseQA_merged.json",
+    "metrics": [
+      "answer_correctness",
+      "cot_steps_correctness",
+      "english_usage",
+      "grammar"
+    ],
+    "score_definition": "For every metric, 0 indicates failure and 1 indicates success. score_1_rate equals count_score_1 / valid_count.",
+    "null_handling": "Null and missing values are counted but excluded from score_1_rate and bootstrap calculations.",
+    "bootstrap_method": "Binary-score resampling with replacement using the equivalent conditional binomial distribution; percentile confidence interval.",
+    "bootstrap_samples": 10000,
+    "confidence_level": 0.95,
+    "seed": 42
+  },
+  "dataset": {
+    "dataset": "evaluated_outputs_rephraseQA_merged.json",
+    "source_file": "D:\\PhD thesis\\AI physician\\Instruction tuning\\code\\dynbatch_ITqamix_conversation\\Model_scripts\\ablation\\evaluation\\rephrase\\model_response_outs\\evaluated_outputs_rephraseQA_merged.json",
+    "total_records": 37829,
+    "exact_specified_pattern": {
+      "pattern": {
+        "answer_correctness": 0,
+        "cot_steps_correctness": null,
+        "english_usage": 1,
+        "grammar": 1
+      },
+      "count": 18941,
+      "proportion": 0.5007005207644929,
+      "percentage": 50.07005207644929
+    },
+    "metrics": [
+      {
+        "metric": "answer_correctness",
+        "metric_label": "Answer correctness",
+        "total_records": 37829,
+        "valid_count": 37829,
+        "count_score_0": 32209,
+        "count_score_1": 5620,
+        "count_null": 0,
+        "count_missing": 0,
+        "count_other": 0,
+        "score_1_rate": 0.14856327156414392,
+        "score_1_percentage": 14.856327156414393,
+        "bootstrap": {
+          "samples": 10000,
+          "standard_error": 0.0018513912334515692,
+          "ci_lower": 0.14496814613127496,
+          "ci_upper": 0.15218483174284278
+        }
+      },
+      {
+        "metric": "cot_steps_correctness",
+        "metric_label": "CoT-step correctness",
+        "total_records": 37829,
+        "valid_count": 12315,
+        "count_score_0": 11999,
+        "count_score_1": 316,
+        "count_null": 25514,
+        "count_missing": 0,
+        "count_other": 0,
+        "score_1_rate": 0.025659764514819328,
+        "score_1_percentage": 2.5659764514819328,
+        "bootstrap": {
+          "samples": 10000,
+          "standard_error": 0.0014234102575335769,
+          "ci_lower": 0.022898903775883068,
+          "ci_upper": 0.028501827040194883
+        }
+      },
+      {
+        "metric": "english_usage",
+        "metric_label": "English usage",
+        "total_records": 37829,
+        "valid_count": 37829,
+        "count_score_0": 2584,
+        "count_score_1": 35245,
+        "count_null": 0,
+        "count_missing": 0,
+        "count_other": 0,
+        "score_1_rate": 0.9316926167754898,
+        "score_1_percentage": 93.16926167754897,
+        "bootstrap": {
+          "samples": 10000,
+          "standard_error": 0.0012927252188858155,
+          "ci_lower": 0.9291284464299876,
+          "ci_upper": 0.9341774828835021
+        }
+      },
+      {
+        "metric": "grammar",
+        "metric_label": "Grammar",
+        "total_records": 37829,
+        "valid_count": 37829,
+        "count_score_0": 1727,
+        "count_score_1": 36102,
+        "count_null": 0,
+        "count_missing": 0,
+        "count_other": 0,
+        "score_1_rate": 0.9543471939517302,
+        "score_1_percentage": 95.43471939517302,
+        "bootstrap": {
+          "samples": 10000,
+          "standard_error": 0.0010661981702186655,
+          "ci_lower": 0.9522588490311665,
+          "ci_upper": 0.9564884083639535
+        }
+      }
+    ]
+  },
+  "plotting_records": [
+    {
+      "dataset": "evaluated_outputs_rephraseQA_merged.json",
+      "metric": "answer_correctness",
+      "metric_label": "Answer correctness",
+      "total_records": 37829,
+      "valid_count": 37829,
+      "count_score_0": 32209,
+      "count_score_1": 5620,
+      "count_null": 0,
+      "count_missing": 0,
+      "score_1_rate": 0.14856327156414392,
+      "score_1_percentage": 14.856327156414393,
+      "bootstrap_standard_error": 0.0018513912334515692,
+      "ci_lower": 0.14496814613127496,
+      "ci_upper": 0.15218483174284278,
+      "ci_lower_percentage": 14.496814613127496,
+      "ci_upper_percentage": 15.218483174284279
+    },
+    {
+      "dataset": "evaluated_outputs_rephraseQA_merged.json",
+      "metric": "cot_steps_correctness",
+      "metric_label": "CoT-step correctness",
+      "total_records": 37829,
+      "valid_count": 12315,
+      "count_score_0": 11999,
+      "count_score_1": 316,
+      "count_null": 25514,
+      "count_missing": 0,
+      "score_1_rate": 0.025659764514819328,
+      "score_1_percentage": 2.5659764514819328,
+      "bootstrap_standard_error": 0.0014234102575335769,
+      "ci_lower": 0.022898903775883068,
+      "ci_upper": 0.028501827040194883,
+      "ci_lower_percentage": 2.2898903775883066,
+      "ci_upper_percentage": 2.8501827040194883
+    },
+    {
+      "dataset": "evaluated_outputs_rephraseQA_merged.json",
+      "metric": "english_usage",
+      "metric_label": "English usage",
+      "total_records": 37829,
+      "valid_count": 37829,
+      "count_score_0": 2584,
+      "count_score_1": 35245,
+      "count_null": 0,
+      "count_missing": 0,
+      "score_1_rate": 0.9316926167754898,
+      "score_1_percentage": 93.16926167754897,
+      "bootstrap_standard_error": 0.0012927252188858155,
+      "ci_lower": 0.9291284464299876,
+      "ci_upper": 0.9341774828835021,
+      "ci_lower_percentage": 92.91284464299876,
+      "ci_upper_percentage": 93.41774828835021
+    },
+    {
+      "dataset": "evaluated_outputs_rephraseQA_merged.json",
+      "metric": "grammar",
+      "metric_label": "Grammar",
+      "total_records": 37829,
+      "valid_count": 37829,
+      "count_score_0": 1727,
+      "count_score_1": 36102,
+      "count_null": 0,
+      "count_missing": 0,
+      "score_1_rate": 0.9543471939517302,
+      "score_1_percentage": 95.43471939517302,
+      "bootstrap_standard_error": 0.0010661981702186655,
+      "ci_lower": 0.9522588490311665,
+      "ci_upper": 0.9564884083639535,
+      "ci_lower_percentage": 95.22588490311665,
+      "ci_upper_percentage": 95.64884083639535
+    }
+  ],
+  "specified_pattern_records": [
+    {
+      "dataset": "evaluated_outputs_rephraseQA_merged.json",
+      "total_records": 37829,
+      "pattern": {
+        "answer_correctness": 0,
+        "cot_steps_correctness": null,
+        "english_usage": 1,
+        "grammar": 1
+      },
+      "count": 18941,
+      "proportion": 0.5007005207644929,
+      "percentage": 50.07005207644929
+    }
+  ]
+}

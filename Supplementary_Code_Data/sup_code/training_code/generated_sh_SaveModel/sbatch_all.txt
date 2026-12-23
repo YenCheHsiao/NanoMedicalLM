@@ -1,0 +1,15 @@
+sbatch run_save_M1.sh; sbatch run_save_M10.sh; sbatch run_save_M11.sh; sbatch run_save_M12.sh; sbatch run_save_M13.sh; sbatch run_save_M14.sh; sbatch run_save_M15.sh; sbatch run_save_M16.sh; sbatch run_save_M17.sh; sbatch run_save_M18.sh;
+
+sbatch run_save_M19.sh; sbatch run_save_M2.sh; sbatch run_save_M20.sh; sbatch run_save_M21.sh; sbatch run_save_M22.sh; sbatch run_save_M23.sh; sbatch run_save_M24.sh; sbatch run_save_M25.sh; sbatch run_save_M26.sh; sbatch run_save_M27.sh;
+
+sbatch run_save_M28.sh; sbatch run_save_M29.sh; sbatch run_save_M3.sh; sbatch run_save_M30.sh; sbatch run_save_M31.sh; sbatch run_save_M32.sh; sbatch run_save_M33.sh; sbatch run_save_M34.sh; sbatch run_save_M35.sh; sbatch run_save_M36.sh;
+
+sbatch run_save_M37.sh; sbatch run_save_M38.sh; sbatch run_save_M39.sh; sbatch run_save_M4.sh; sbatch run_save_M40.sh; sbatch run_save_M41.sh; sbatch run_save_M42.sh; sbatch run_save_M43.sh; sbatch run_save_M44.sh; sbatch run_save_M45.sh;
+
+sbatch run_save_M46.sh; sbatch run_save_M47.sh; sbatch run_save_M48.sh; sbatch run_save_M49.sh; sbatch run_save_M5.sh; sbatch run_save_M50.sh; sbatch run_save_M51.sh; sbatch run_save_M52.sh; sbatch run_save_M53.sh; sbatch run_save_M54.sh;
+
+sbatch run_save_M55.sh; sbatch run_save_M56.sh; sbatch run_save_M57.sh; sbatch run_save_M58.sh; sbatch run_save_M59.sh; sbatch run_save_M6.sh; sbatch run_save_M60.sh; sbatch run_save_M61.sh; sbatch run_save_M62.sh; sbatch run_save_M63.sh;
+
+sbatch run_save_M64.sh; sbatch run_save_M65.sh; sbatch run_save_M66.sh; sbatch run_save_M67.sh; sbatch run_save_M68.sh; sbatch run_save_M69.sh; sbatch run_save_M7.sh; sbatch run_save_M70.sh; sbatch run_save_M71.sh; sbatch run_save_M72.sh;
+
+sbatch run_save_M8.sh; sbatch run_save_M9.sh;

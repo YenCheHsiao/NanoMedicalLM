@@ -1,0 +1,101 @@
+[
+  {
+    "chapter": 1,
+    "title": "Parametric Equations and Polar Coordinates",
+    "page": 7,
+    "sections": [
+      {"title": "Introduction", "page": 7},
+      {"title": "Parametric Equations", "page": 8},
+      {"title": "Calculus of Parametric Curves", "page": 22},
+      {"title": "Polar Coordinates", "page": 38},
+      {"title": "Area and Arc Length in Polar Coordinates", "page": 55},
+      {"title": "Conic Sections", "page": 63}
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Vectors in Space",
+    "page": 89,
+    "sections": [
+      {"title": "Introduction", "page": 89},
+      {"title": "Vectors in the Plane", "page": 90},
+      {"title": "Vectors in Three Dimensions", "page": 109},
+      {"title": "The Dot Product", "page": 132},
+      {"title": "The Cross Product", "page": 149},
+      {"title": "Equations of Lines and Planes in Space", "page": 169},
+      {"title": "Quadric Surfaces", "page": 192},
+      {"title": "Cylindrical and Spherical Coordinates", "page": 209}
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Vector-Valued Functions",
+    "page": 235,
+    "sections": [
+      {"title": "Introduction", "page": 235},
+      {"title": "Vector-Valued Functions and Space Curves", "page": 235},
+      {"title": "Calculus of Vector-Valued Functions", "page": 243},
+      {"title": "Arc Length and Curvature", "page": 256},
+      {"title": "Motion in Space", "page": 274}
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Differentiation of Functions of Several Variables",
+    "page": 301,
+    "sections": [
+      {"title": "Introduction", "page": 301},
+      {"title": "Functions of Several Variables", "page": 302},
+      {"title": "Limits and Continuity", "page": 316},
+      {"title": "Partial Derivatives", "page": 330},
+      {"title": "Tangent Planes and Linear Approximations", "page": 347},
+      {"title": "The Chain Rule", "page": 361},
+      {"title": "Directional Derivatives and the Gradient", "page": 374},
+      {"title": "Maxima/Minima Problems", "page": 386},
+      {"title": "Lagrange Multipliers", "page": 402}
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Multiple Integration",
+    "page": 419,
+    "sections": [
+      {"title": "Introduction", "page": 419},
+      {"title": "Double Integrals over Rectangular Regions", "page": 420},
+      {"title": "Double Integrals over General Regions", "page": 440},
+      {"title": "Double Integrals in Polar Coordinates", "page": 464},
+      {"title": "Triple Integrals", "page": 484},
+      {"title": "Triple Integrals in Cylindrical and Spherical Coordinates", "page": 503},
+      {"title": "Calculating Centers of Mass and Moments of Inertia", "page": 528},
+      {"title": "Change of Variables in Multiple Integrals", "page": 545}
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Vector Calculus",
+    "page": 575,
+    "sections": [
+      {"title": "Introduction", "page": 575},
+      {"title": "Vector Fields", "page": 576},
+      {"title": "Line Integrals", "page": 593},
+      {"title": "Conservative Vector Fields", "page": 616},
+      {"title": "Green’s Theorem", "page": 636},
+      {"title": "Divergence and Curl", "page": 660},
+      {"title": "Surface Integrals", "page": 675},
+      {"title": "Stokes’ Theorem", "page": 706},
+      {"title": "The Divergence Theorem", "page": 722}
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Second-Order Differential Equations",
+    "page": 745,
+    "sections": [
+      {"title": "Introduction", "page": 745},
+      {"title": "Second-Order Linear Equations", "page": 746},
+      {"title": "Nonhomogeneous Linear Equations", "page": 758},
+      {"title": "Applications", "page": 769},
+      {"title": "Series Solutions of Differential Equations", "page": 786}
+    ]
+  }
+]

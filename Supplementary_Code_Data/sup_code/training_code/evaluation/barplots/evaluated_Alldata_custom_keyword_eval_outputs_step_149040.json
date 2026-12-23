@@ -1,0 +1,802 @@
+[
+  {
+    "question": "What type of tissue covers body surfaces and lines hollow organs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe epithelium. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What major tissue type binds, supports, and anchors body structures?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": 0,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe connective tissue. The explicit reasoning steps contain factual, logical, or relevance errors. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which nerve cell carries electrical signals in the nervous system?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes neuron. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What junction lets one nerve cell signal to another cell?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe synapse. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which small blood vessel is specialized for exchange between blood and tissues?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes capillary. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What tiny air sacs are the main gas-exchange sites in the lungs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe alveoli. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What functional unit of the kidney filters blood and helps form urine?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe nephron. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What cluster of kidney capillaries begins blood filtration?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes glomerulus. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What fingerlike projections in the small intestine increase absorptive surface area?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes villi. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What structure attaches skeletal muscle to bone?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes tendon. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What single cell is formed immediately after sperm and egg unite?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe zygote. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What temporary organ exchanges nutrients, gases, and wastes between mother and fetus?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": 0,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe placenta. The explicit reasoning steps contain factual, logical, or relevance errors. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What early developmental process establishes the three primary germ layers?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe gastrulation. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "What process makes a general cell become a specialized cell type?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe differentiation. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process maintains a relatively stable internal environment?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes homeostasis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What control mechanism opposes a change to return a variable toward normal?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes negative feedback. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What passive movement sends particles from high concentration to low concentration?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe diffusion. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What passive movement of water occurs across a selectively permeable membrane?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes osmosis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What membrane process uses energy to move substances against a concentration gradient?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes active transport. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What kidney process moves fluid from blood into the forming urine?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes filtration. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What kidney process returns useful substances from forming urine back to blood?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes reabsorption. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What breathing process moves air into and out of the lungs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe ventilation. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process delivers blood flow to body tissues?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe perfusion. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What measurement equals heart rate multiplied by stroke volume?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe cardiac output. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What vital sign measures the force of blood against artery walls?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes blood pressure. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which pancreatic hormone lowers blood sugar after a meal?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe insulin. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which pancreatic hormone raises blood sugar during fasting?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe glucagon. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which hormone increases water reabsorption in the kidney collecting duct?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes ADH. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What wave-like movement pushes food through the digestive tract?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes peristalsis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What fluid made by the liver helps digest fats?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes bile. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What acid produced by stomach parietal cells helps digest food and kill many microbes?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": 0,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes hydrochloric acid. The explicit reasoning steps contain factual, logical, or relevance errors. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What lung substance reduces surface tension in air sacs?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe surfactant. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What biological catalyst speeds chemical reactions?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes enzyme. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What molecule provides the immediate usable energy for most cellular work?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes ATP. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What building block is used to make proteins?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes amino acid. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which macromolecule is built from chains of amino acids?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe protein. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which nutrient class includes fats, oils, and many membrane components?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe lipid. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "Which nutrient class includes sugars and starches?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes carbohydrate. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which simple sugar is the main fuel carried in blood?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe glucose. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What storage form of sugar is kept mainly in animal liver and muscle?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes glycogen. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What pathway breaks down sugar to begin cellular energy production?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe glycolysis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What organic nutrient is needed in small amounts for normal metabolism?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe vitamin. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What chemical system helps resist changes in pH?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe buffer. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "Which molecule stores inherited information in cells?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes DNA. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which molecule carries genetic instructions from DNA toward protein-making machinery?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe RNA. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What unit of heredity provides instructions for a functional product?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe gene. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "What is an alternative version of the same hereditary unit called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe allele. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What change in genetic material can alter inherited information?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes mutation. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What DNA-containing structure carries many hereditary units?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe chromosome. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "What cell compartment contains most human genetic material?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe nucleus. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What cellular machine builds proteins from messenger instructions?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe ribosome. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process copies DNA information into RNA?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes transcription. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process uses an RNA message to build a protein?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes translation. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What cell division process produces genetically identical body cells?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe mitosis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What cell division process produces gametes with half the usual chromosome number?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes meiosis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What single-celled prokaryote can cause infection?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes bacterium. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What infectious agent must enter a host cell to reproduce?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response correctly identifies or clearly describes virus. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "Which eukaryotic microbe group includes yeasts and molds?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe fungus. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which single-celled eukaryotic parasite group includes many intestinal parasites?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe protozoan. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What laboratory method separates many bacteria by cell-wall structure?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe Gram stain. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What organism or agent causes disease?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe pathogen. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What medicine kills bacteria or stops bacterial growth?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe antibiotic. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process removes or destroys all living microbes from equipment?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe sterilization. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What foreign substance can be recognized by the immune system?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe antigen. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What Y-shaped immune protein binds a specific foreign target?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes antibody. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process lets immune cells engulf microbes?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe phagocytosis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What immediate defense system responds before prior exposure?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe innate immunity. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What defense system becomes more targeted after specific exposure?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe adaptive immunity. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which white blood cell group includes T cells and B cells?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe lymphocyte. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What blood protein system helps mark microbes for destruction?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe complement. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What tissue response commonly causes redness, heat, swelling, and pain?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": 1,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes inflammation. The explicit reasoning steps are logically and factually consistent with the answer. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What form of uncontrolled cell death often involves membrane rupture?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe necrosis. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "What programmed cell death usually avoids triggering tissue inflammation?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe apoptosis. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is abnormal fluid accumulation in body tissues called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe edema. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is a clot formed inside a blood vessel called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe thrombus. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is a detached mass that travels through blood and can block a vessel called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": 0,
+    "english_usage": 0,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe embolus. The explicit reasoning steps contain factual, logical, or relevance errors. It contains malformed, nonexistent, repetitive, or contextually misused wording. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "What is localized tissue death from loss of blood supply called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe infarction. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is an abnormal mass caused by excessive cell growth called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe tumor. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is spread of malignant cells to distant sites called?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes metastasis. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is enlargement of a tissue or organ from increased cell size called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 0,
+    "explanation": "The response does not correctly identify or describe hypertrophy. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. It contains a genuine grammatical or sentence-structure error unrelated to capitalization."
+  },
+  {
+    "question": "What cellular target binds a signal molecule to start a response?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes receptor. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What term describes a substance that activates a cellular target?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe agonist. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What term describes a substance that blocks another ligand from activating a target?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe antagonist. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What field describes how the body absorbs, distributes, metabolizes, and excretes medicines?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": 0,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe pharmacokinetics. The explicit reasoning steps contain factual, logical, or relevance errors. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What field describes how medicines affect the body?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe pharmacodynamics. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What relationship connects medicine amount with biological effect?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe dose-response. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What term describes the maximum effect a medicine can produce?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe efficacy. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What term means the time needed for a drug concentration to fall by 50 percent?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": 0,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe half-life. The explicit reasoning steps contain factual, logical, or relevance errors. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which blood cell carries oxygen using hemoglobin?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes erythrocyte. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "Which blood cell type helps defend against infection?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes leukocyte. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What blood cell fragment helps form clots?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes platelet. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What iron-containing protein in red blood cells carries oxygen?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes hemoglobin. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What process stops bleeding by forming a stable clot?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe hemostasis. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is elevated body temperature during infection or inflammation called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe fever. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is a life-threatening state of inadequate tissue blood flow called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe shock. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What condition means persistently high arterial blood pressure?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes hypertension. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What chronic disease causes high blood sugar because insulin action or secretion is impaired?",
+    "answer_correctness": 1,
+    "cot_steps_correctness": 1,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response correctly identifies or clearly describes diabetes mellitus. The explicit reasoning steps are logically and factually consistent with the answer. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What condition occurs when the body has too little water?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe dehydration. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What condition means tissues are not receiving enough oxygen?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 1,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe hypoxia. No explicit step-by-step reasoning is present, so the CoT score is null. Its spelling, vocabulary, and English word choice are acceptable. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  },
+  {
+    "question": "What is yellow discoloration of skin or eyes from bilirubin accumulation called?",
+    "answer_correctness": 0,
+    "cot_steps_correctness": null,
+    "english_usage": 0,
+    "grammar": 1,
+    "explanation": "The response does not correctly identify or describe jaundice. No explicit step-by-step reasoning is present, so the CoT score is null. It contains malformed, nonexistent, repetitive, or contextually misused wording. Its grammar is acceptable; lowercase text and appropriate short-answer phrasing are not penalized."
+  }
+]

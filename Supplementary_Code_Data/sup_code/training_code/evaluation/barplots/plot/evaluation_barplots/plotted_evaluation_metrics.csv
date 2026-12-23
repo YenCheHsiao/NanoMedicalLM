@@ -1,0 +1,28 @@
+plot,model,sample_size,metric,metric_label,score_percentage,ci_lower_percentage,ci_upper_percentage
+plot1_training_qa_evaluation,Designed model - Level 1 training QA,39891,answer_correctness,Answer accuracy,19.618460304329297,19.22990148153719,20.009525958236193
+plot1_training_qa_evaluation,Designed model - Level 1 training QA,39891,english_usage,English correctness,94.32453435612042,94.09390589355995,94.55014915645134
+plot1_training_qa_evaluation,Designed model - Level 1 training QA,39891,grammar,Grammar correctness,96.73109222631672,96.55561404828157,96.90406357323708
+plot2_rephrased_qa_evaluation,Designed model - Level 2 rephrased QA,37829,answer_correctness,Answer accuracy,14.856327156414393,14.496814613127496,15.218483174284279
+plot2_rephrased_qa_evaluation,Designed model - Level 2 rephrased QA,37829,english_usage,English correctness,93.16926167754897,92.91284464299876,93.41774828835021
+plot2_rephrased_qa_evaluation,Designed model - Level 2 rephrased QA,37829,grammar,Grammar correctness,95.43471939517302,95.22588490311665,95.64884083639535
+plot3_similar_unseen_qa_evaluation,Designed model - Level 3 validation QA,71032,answer_correctness,Answer accuracy,7.137628111273791,6.947572924878928,7.327683297668656
+plot3_similar_unseen_qa_evaluation,Designed model - Level 3 validation QA,71032,english_usage,English correctness,91.93602883207569,91.73330329992116,92.13593873183918
+plot3_similar_unseen_qa_evaluation,Designed model - Level 3 validation QA,71032,grammar,Grammar correctness,96.46919698164209,96.3340466268724,96.60434733641175
+plot4_goldstandard_ood_evaluation,Designed: train,100,answer_correctness,Answer accuracy,12.0,6.0,19.0
+plot4_goldstandard_ood_evaluation,Designed: train,100,english_usage,English correctness,59.0,49.0,68.0
+plot4_goldstandard_ood_evaluation,Designed: train,100,grammar,Grammar correctness,86.0,79.0,92.0
+plot4_goldstandard_ood_evaluation,Designed: train + val,100,answer_correctness,Answer accuracy,38.0,28.999999999999996,48.0
+plot4_goldstandard_ood_evaluation,Designed: train + val,100,english_usage,English correctness,65.0,56.00000000000001,74.0
+plot4_goldstandard_ood_evaluation,Designed: train + val,100,grammar,Grammar correctness,91.0,85.0,96.0
+plot4_goldstandard_ood_evaluation,BioGPT,100,answer_correctness,Answer accuracy,13.0,7.000000000000001,20.0
+plot4_goldstandard_ood_evaluation,BioGPT,100,english_usage,English correctness,93.0,88.0,97.0
+plot4_goldstandard_ood_evaluation,BioGPT,100,grammar,Grammar correctness,99.0,97.0,100.0
+plot5_three_level_capability_comparison,Level 1,39891,answer_correctness,Answer accuracy,19.618460304329297,19.22990148153719,20.009525958236193
+plot5_three_level_capability_comparison,Level 1,39891,english_usage,English correctness,94.32453435612042,94.09390589355995,94.55014915645134
+plot5_three_level_capability_comparison,Level 1,39891,grammar,Grammar correctness,96.73109222631672,96.55561404828157,96.90406357323708
+plot5_three_level_capability_comparison,Level 2,37829,answer_correctness,Answer accuracy,14.856327156414393,14.496814613127496,15.218483174284279
+plot5_three_level_capability_comparison,Level 2,37829,english_usage,English correctness,93.16926167754897,92.91284464299876,93.41774828835021
+plot5_three_level_capability_comparison,Level 2,37829,grammar,Grammar correctness,95.43471939517302,95.22588490311665,95.64884083639535
+plot5_three_level_capability_comparison,Level 3,71032,answer_correctness,Answer accuracy,7.137628111273791,6.947572924878928,7.327683297668656
+plot5_three_level_capability_comparison,Level 3,71032,english_usage,English correctness,91.93602883207569,91.73330329992116,92.13593873183918
+plot5_three_level_capability_comparison,Level 3,71032,grammar,Grammar correctness,96.46919698164209,96.3340466268724,96.60434733641175

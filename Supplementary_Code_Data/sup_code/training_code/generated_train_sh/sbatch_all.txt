@@ -1,0 +1,26 @@
+sbatch run_train_M72_lr1e4_sd1.sh; sbatch run_train_M23_lr1e4_sd1.sh; 
+
+sbatch run_train_M10_lr1e4_sd1.sh; sbatch run_train_M11_lr1e4_sd1.sh; sbatch run_train_M12_lr1e4_sd1.sh; sbatch run_train_M13_lr1e4_sd1.sh; sbatch run_train_M14_lr1e4_sd1.sh; sbatch run_train_M15_lr1e4_sd1.sh; sbatch run_train_M16_lr1e4_sd1.sh; sbatch run_train_M17_lr1e4_sd1.sh; sbatch run_train_M18_lr1e4_sd1.sh; sbatch run_train_M19_lr1e4_sd1.sh;
+
+sbatch run_train_M1_lr1e4_sd1.sh; sbatch run_train_M20_lr1e4_sd1.sh; sbatch run_train_M21_lr1e4_sd1.sh; sbatch run_train_M22_lr1e4_sd1.sh; sbatch run_train_M24_lr1e4_sd1.sh; sbatch run_train_M25_lr1e4_sd1.sh; sbatch run_train_M26_lr1e4_sd1.sh; sbatch run_train_M27_lr1e4_sd1.sh; sbatch run_train_M28_lr1e4_sd1.sh;
+
+sbatch run_train_M29_lr1e4_sd1.sh; sbatch run_train_M2_lr1e4_sd1.sh; sbatch run_train_M30_lr1e4_sd1.sh; sbatch run_train_M31_lr1e4_sd1.sh; sbatch run_train_M32_lr1e4_sd1.sh; sbatch run_train_M33_lr1e4_sd1.sh; sbatch run_train_M34_lr1e4_sd1.sh; sbatch run_train_M35_lr1e4_sd1.sh; sbatch run_train_M36_lr1e4_sd1.sh; sbatch run_train_M37_lr1e4_sd1.sh;
+
+sbatch run_train_M38_lr1e4_sd1.sh; sbatch run_train_M39_lr1e4_sd1.sh; sbatch run_train_M3_lr1e4_sd1.sh; sbatch run_train_M40_lr1e4_sd1.sh; sbatch run_train_M41_lr1e4_sd1.sh; sbatch run_train_M42_lr1e4_sd1.sh; sbatch run_train_M43_lr1e4_sd1.sh; sbatch run_train_M44_lr1e4_sd1.sh; sbatch run_train_M45_lr1e4_sd1.sh; sbatch run_train_M46_lr1e4_sd1.sh;
+
+sbatch run_train_M47_lr1e4_sd1.sh; sbatch run_train_M48_lr1e4_sd1.sh; sbatch run_train_M49_lr1e4_sd1.sh; sbatch run_train_M4_lr1e4_sd1.sh; sbatch run_train_M50_lr1e4_sd1.sh; sbatch run_train_M51_lr1e4_sd1.sh; sbatch run_train_M52_lr1e4_sd1.sh; sbatch run_train_M53_lr1e4_sd1.sh; sbatch run_train_M54_lr1e4_sd1.sh; sbatch run_train_M55_lr1e4_sd1.sh;
+
+sbatch run_train_M56_lr1e4_sd1.sh; sbatch run_train_M57_lr1e4_sd1.sh; sbatch run_train_M58_lr1e4_sd1.sh; sbatch run_train_M59_lr1e4_sd1.sh; sbatch run_train_M5_lr1e4_sd1.sh; sbatch run_train_M60_lr1e4_sd1.sh; sbatch run_train_M61_lr1e4_sd1.sh; sbatch run_train_M62_lr1e4_sd1.sh; sbatch run_train_M63_lr1e4_sd1.sh; sbatch run_train_M64_lr1e4_sd1.sh;
+
+
+
+
+
+
+
+
+
+
+sbatch run_train_M65_lr1e4_sd1.sh; sbatch run_train_M66_lr1e4_sd1.sh; sbatch run_train_M67_lr1e4_sd1.sh; sbatch run_train_M68_lr1e4_sd1.sh; sbatch run_train_M69_lr1e4_sd1.sh; sbatch run_train_M6_lr1e4_sd1.sh; sbatch run_train_M70_lr1e4_sd1.sh; sbatch run_train_M71_lr1e4_sd1.sh; sbatch run_train_M7_lr1e4_sd1.sh;
+
+sbatch run_train_M8_lr1e4_sd1.sh; sbatch run_train_M9_lr1e4_sd1.sh;

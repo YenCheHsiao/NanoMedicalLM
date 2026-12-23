@@ -1,0 +1,4 @@
+torch.Size([1, 128, 4096])
+37785600
+[2026-07-10 22:06:09,101] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.83it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.82it/s]

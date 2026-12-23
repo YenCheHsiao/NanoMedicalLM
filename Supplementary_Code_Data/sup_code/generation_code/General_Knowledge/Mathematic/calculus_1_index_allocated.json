@@ -1,0 +1,3786 @@
+[
+  {
+    "item": "dependent variable",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "domain",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "function",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "independent variable",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "input",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "output",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "range",
+    "page": 8,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "graph of a function",
+    "page": 9,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "endpoints",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "interval notation",
+    "page": 10,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "piecewise-defined functions",
+    "page": 11,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "table of values",
+    "page": 13,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "vertical line test",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "zeros of a function",
+    "page": 16,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "increasing on the interval I",
+    "page": 19,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "decreasing on the interval I",
+    "page": 20,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "composite function",
+    "page": 22,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "symmetry about the origin",
+    "page": 25,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "symmetry about the y-axis",
+    "page": 25,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "even function",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "odd function",
+    "page": 26,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "absolute value function",
+    "page": 27,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Review of Functions",
+    "section_page_start": 8
+  },
+  {
+    "item": "linear function",
+    "page": 36,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "slope",
+    "page": 36,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "slope-intercept form",
+    "page": 37,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "point-slope equation",
+    "page": 38,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "standard form of a line",
+    "page": 38,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "constant function",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "cubic function",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "degree",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "leading coefficient",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "polynomial function",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "power function",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "quadratic function",
+    "page": 40,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "end behavior",
+    "page": 41,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "mathematical models",
+    "page": 44,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "algebraic function",
+    "page": 47,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "rational function",
+    "page": 47,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "root function",
+    "page": 47,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "logarithmic function",
+    "page": 50,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "piecewise-defined function",
+    "page": 50,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "transcendental functions",
+    "page": 50,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "transformation of a function",
+    "page": 53,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Basic Classes of Functions",
+    "section_page_start": 36
+  },
+  {
+    "item": "radians",
+    "page": 62,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Trigonometric Functions",
+    "section_page_start": 62
+  },
+  {
+    "item": "trigonometric functions",
+    "page": 64,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Trigonometric Functions",
+    "section_page_start": 62
+  },
+  {
+    "item": "trigonometric identity",
+    "page": 68,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Trigonometric Functions",
+    "section_page_start": 62
+  },
+  {
+    "item": "periodic functions",
+    "page": 70,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Trigonometric Functions",
+    "section_page_start": 62
+  },
+  {
+    "item": "inverse function",
+    "page": 78,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Inverse Functions",
+    "section_page_start": 78
+  },
+  {
+    "item": "horizontal line test",
+    "page": 79,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Inverse Functions",
+    "section_page_start": 78
+  },
+  {
+    "item": "one-to-one function",
+    "page": 79,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Inverse Functions",
+    "section_page_start": 78
+  },
+  {
+    "item": "restricted domain",
+    "page": 84,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Inverse Functions",
+    "section_page_start": 78
+  },
+  {
+    "item": "inverse trigonometric functions",
+    "page": 86,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Inverse Functions",
+    "section_page_start": 78
+  },
+  {
+    "item": "base",
+    "page": 96,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "exponent",
+    "page": 96,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "population growth",
+    "page": 96,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "compounding interest",
+    "page": 99,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "natural exponential function",
+    "page": 100,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "number e",
+    "page": 100,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "natural logarithm",
+    "page": 102,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "common logarithm",
+    "page": 105,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "earthquake",
+    "page": 106,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "Richter scale",
+    "page": 106,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "hyperbolic functions",
+    "page": 107,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "inverse hyperbolic functions",
+    "page": 111,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "absolute value function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "algebraic function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "base",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "composite function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "cubic function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "decreasing on the interval I",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "degree",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "dependent variable",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "domain",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "even function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "exponent",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "graph of a function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "horizontal line test",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "hyperbolic functions",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "increasing on the interval I",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "independent variable",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "inverse function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "inverse hyperbolic functions",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "inverse trigonometric functions",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "linear function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "logarithmic function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "mathematical model",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "natural exponential function",
+    "page": 117,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "natural logarithm",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "number e",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "odd function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "one-to-one function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "periodic function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "piecewise-defined function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "point-slope equation",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "polynomial function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "power function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "quadratic function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "radians",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "range",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "rational function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "restricted domain",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "root function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "slope",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "slope-intercept form",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "symmetry about the origin",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "symmetry about the y-axis",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "table of values",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "transcendental function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "transformation of a function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "trigonometric functions",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "trigonometric identity",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "vertical line test",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "zeros of a function",
+    "page": 118,
+    "chapter": 1,
+    "chapter_title": "Functions and Graphs",
+    "section": "Exponential and Logarithmic Functions",
+    "section_page_start": 96
+  },
+  {
+    "item": "rate of change",
+    "page": 124,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "secant",
+    "page": 125,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "Differential calculus",
+    "page": 126,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "tangent",
+    "page": 126,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "Tangent Problem",
+    "page": 126,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "average velocity",
+    "page": 128,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "instantaneous velocity",
+    "page": 128,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "limit",
+    "page": 128,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "Area Problem",
+    "page": 129,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "Integral calculus",
+    "page": 129,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "multivariable calculus",
+    "page": 131,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "A Preview of Calculus",
+    "section_page_start": 124
+  },
+  {
+    "item": "intuitive definition of the limit",
+    "page": 136,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit of a Function",
+    "section_page_start": 135
+  },
+  {
+    "item": "one-sided limit",
+    "page": 143,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit of a Function",
+    "section_page_start": 135
+  },
+  {
+    "item": "infinite limits",
+    "page": 146,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit of a Function",
+    "section_page_start": 135
+  },
+  {
+    "item": "vertical asymptote",
+    "page": 149,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit of a Function",
+    "section_page_start": 135
+  },
+  {
+    "item": "limit laws",
+    "page": 160,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Constant multiple law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Difference law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Power law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Product law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Quotient law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Root law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Sum law for limits",
+    "page": 161,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "squeeze theorem",
+    "page": 170,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "Archimedes",
+    "page": 175,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Limit Laws",
+    "section_page_start": 160
+  },
+  {
+    "item": "continuous at a point",
+    "page": 180,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "discontinuous at a point",
+    "page": 180,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "infinite discontinuity",
+    "page": 184,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "jump discontinuity",
+    "page": 184,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "removable discontinuity",
+    "page": 184,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "continuity over an interval",
+    "page": 186,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "continuous from the left",
+    "page": 186,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "continuous from the right",
+    "page": 186,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "Intermediate Value Theorem",
+    "page": 188,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "Continuity",
+    "section_page_start": 179
+  },
+  {
+    "item": "conditional statement",
+    "page": 194,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "epsilon-delta definition of the limit",
+    "page": 194,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "existential quantifier",
+    "page": 194,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "universal quantifier",
+    "page": 194,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "triangle inequality",
+    "page": 201,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "average velocity",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "constant multiple law for limits",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "continuity at a point",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "continuity from the left",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "continuity from the right",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "continuity over an interval",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "difference law for limits",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "differential calculus",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "discontinuity at a point",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "epsilon-delta definition of the limit",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "infinite discontinuity",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "infinite limit",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "instantaneous velocity",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "integral calculus",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "Intermediate Value Theorem",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "intuitive definition of the limit",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "jump discontinuity",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "limit",
+    "page": 208,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "limit laws",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "multivariable calculus",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "one-sided limit",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "power law for limits",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "product law for limits",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "quotient law for limits",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "removable discontinuity",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "root law for limits",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "secant",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "squeeze theorem",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "sum law for limits",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "tangent",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "triangle inequality",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "vertical asymptote",
+    "page": 209,
+    "chapter": 2,
+    "chapter_title": "Limits",
+    "section": "The Precise Definition of a Limit",
+    "section_page_start": 194
+  },
+  {
+    "item": "Leibniz",
+    "page": 214,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "Newton",
+    "page": 214,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "difference quotient",
+    "page": 215,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "derivative",
+    "page": 220,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "differentiation",
+    "page": 220,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "average velocity",
+    "page": 222,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "instantaneous velocity",
+    "page": 222,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "instantaneous rate of change",
+    "page": 224,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "acceleration",
+    "page": 225,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Defining the Derivative",
+    "section_page_start": 214
+  },
+  {
+    "item": "derivative function",
+    "page": 232,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Derivative as a Function",
+    "section_page_start": 232
+  },
+  {
+    "item": "differentiable at a",
+    "page": 232,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Derivative as a Function",
+    "section_page_start": 232
+  },
+  {
+    "item": "differentiable function",
+    "page": 232,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Derivative as a Function",
+    "section_page_start": 232
+  },
+  {
+    "item": "differentiable on S",
+    "page": 232,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Derivative as a Function",
+    "section_page_start": 232
+  },
+  {
+    "item": "higher-order derivatives",
+    "page": 241,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Derivative as a Function",
+    "section_page_start": 232
+  },
+  {
+    "item": "interior points",
+    "page": 246,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Derivative as a Function",
+    "section_page_start": 232
+  },
+  {
+    "item": "constant rule",
+    "page": 247,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "power rule",
+    "page": 249,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "Difference Rule",
+    "page": 250,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "Sum Rule",
+    "page": 250,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "Constant Multiple Rule",
+    "page": 251,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "product rule",
+    "page": 253,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "quotient rule",
+    "page": 255,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Differentiation Rules",
+    "section_page_start": 247
+  },
+  {
+    "item": "acceleration",
+    "page": 266,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "amount of change",
+    "page": 266,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "average rate of change",
+    "page": 266,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "population growth rates",
+    "page": 266,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "speed",
+    "page": 267,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "marginal cost",
+    "page": 271,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "marginal profit",
+    "page": 271,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "Holling type I equation",
+    "page": 275,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives as Rates of Change",
+    "section_page_start": 266
+  },
+  {
+    "item": "chain rule",
+    "page": 287,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "The Chain Rule",
+    "section_page_start": 287
+  },
+  {
+    "item": "implicit differentiation",
+    "page": 310,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Implicit Differentiation",
+    "section_page_start": 309
+  },
+  {
+    "item": "folium of Descartes",
+    "page": 314,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Implicit Differentiation",
+    "section_page_start": 309
+  },
+  {
+    "item": "natural exponential function",
+    "page": 320,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "natural logarithmic function",
+    "page": 320,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "logarithmic differentiation",
+    "page": 328,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "acceleration",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "amount of change",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "average rate of change",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "chain rule",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "constant multiple rule",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "constant rule",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "derivative",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "derivative function",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "difference quotient",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "difference rule",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "differentiable at a",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "differentiable function",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "differentiable on S",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "differentiation",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "higher-order derivative",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "implicit differentiation",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "instantaneous rate of change",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "logarithmic differentiation",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "marginal cost",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "marginal profit",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "marginal revenue",
+    "page": 334,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "population growth rate",
+    "page": 335,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "power rule",
+    "page": 335,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "product rule",
+    "page": 335,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "quotient rule",
+    "page": 335,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "speed",
+    "page": 335,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "sum rule",
+    "page": 335,
+    "chapter": 3,
+    "chapter_title": "Derivatives",
+    "section": "Derivatives of Exponential and Logarithmic Functions",
+    "section_page_start": 319
+  },
+  {
+    "item": "related rates",
+    "page": 342,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Related Rates",
+    "section_page_start": 342
+  },
+  {
+    "item": "Pythagorean theorem",
+    "page": 344,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Related Rates",
+    "section_page_start": 342
+  },
+  {
+    "item": "linear approximation",
+    "page": 355,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "linearization",
+    "page": 355,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "tangent line approximation",
+    "page": 355,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "differentials",
+    "page": 358,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "differential form",
+    "page": 359,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "propagated error",
+    "page": 361,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "percentage error",
+    "page": 362,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "relative error",
+    "page": 362,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Linear Approximations and Differentials",
+    "section_page_start": 354
+  },
+  {
+    "item": "absolute extremum",
+    "page": 366,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "absolute maximum",
+    "page": 366,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "absolute minimum",
+    "page": 366,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "Extreme Value Theorem",
+    "page": 367,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "local extremum",
+    "page": 368,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "local maximum",
+    "page": 368,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "local minimum",
+    "page": 368,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "critical point",
+    "page": 369,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "Fermat’s theorem",
+    "page": 369,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Maxima and Minima",
+    "section_page_start": 366
+  },
+  {
+    "item": "Mean Value Theorem",
+    "page": 379,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "The Mean Value Theorem",
+    "section_page_start": 379
+  },
+  {
+    "item": "Rolle’s theorem",
+    "page": 379,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "The Mean Value Theorem",
+    "section_page_start": 379
+  },
+  {
+    "item": "first derivative test",
+    "page": 391,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "concave down",
+    "page": 395,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "concave up",
+    "page": 395,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "concavity",
+    "page": 395,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "concavity test",
+    "page": 396,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "inflection point",
+    "page": 397,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "second derivative test",
+    "page": 399,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Derivatives and the Shape of a Graph",
+    "section_page_start": 390
+  },
+  {
+    "item": "horizontal asymptote",
+    "page": 408,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Limits at Infinity and Asymptotes",
+    "section_page_start": 407
+  },
+  {
+    "item": "limit at infinity",
+    "page": 408,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Limits at Infinity and Asymptotes",
+    "section_page_start": 407
+  },
+  {
+    "item": "limit at infinity",
+    "page": 413,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Limits at Infinity and Asymptotes",
+    "section_page_start": 407
+  },
+  {
+    "item": "infinite limit at infinity",
+    "page": 414,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Limits at Infinity and Asymptotes",
+    "section_page_start": 407
+  },
+  {
+    "item": "end behavior",
+    "page": 415,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Limits at Infinity and Asymptotes",
+    "section_page_start": 407
+  },
+  {
+    "item": "oblique asymptote",
+    "page": 421,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Limits at Infinity and Asymptotes",
+    "section_page_start": 407
+  },
+  {
+    "item": "optimization problems",
+    "page": 439,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Applied Optimization Problems",
+    "section_page_start": 439
+  },
+  {
+    "item": "maximizing revenue",
+    "page": 445,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Applied Optimization Problems",
+    "section_page_start": 439
+  },
+  {
+    "item": "indeterminate forms",
+    "page": 454,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "L’Hôpital’s Rule",
+    "section_page_start": 454
+  },
+  {
+    "item": "L’Hôpital’s rule",
+    "page": 454,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "L’Hôpital’s Rule",
+    "section_page_start": 454
+  },
+  {
+    "item": "Newton’s method",
+    "page": 472,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Newton’s Method",
+    "section_page_start": 472
+  },
+  {
+    "item": "zeroes of functions",
+    "page": 472,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Newton’s Method",
+    "section_page_start": 472
+  },
+  {
+    "item": "iterative process",
+    "page": 476,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Newton’s Method",
+    "section_page_start": 472
+  },
+  {
+    "item": "chaos",
+    "page": 481,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Newton’s Method",
+    "section_page_start": 472
+  },
+  {
+    "item": "Mandelbrot set",
+    "page": 481,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Newton’s Method",
+    "section_page_start": 472
+  },
+  {
+    "item": "secant method",
+    "page": 484,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Newton’s Method",
+    "section_page_start": 472
+  },
+  {
+    "item": "antiderivative",
+    "page": 485,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "indefinite integral",
+    "page": 487,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "initial-value problem",
+    "page": 493,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "absolute extremum",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "absolute maximum",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "absolute minimum",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "antiderivative",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "concave down",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "concave up",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "concavity",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "concavity test",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "critical point",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "differential",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "differential form",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "end behavior",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "extreme value theorem",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "Fermat’s theorem",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "first derivative test",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "horizontal asymptote",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "indefinite integral",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "indeterminate forms",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "infinite limit at infinity",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "inflection point",
+    "page": 499,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "initial value problem",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "iterative process",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "limit at infinity",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "linear approximation",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "local extremum",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "local maximum",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "local minimum",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "L’Hôpital’s rule",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "mean value theorem",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "Newton’s method",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "oblique asymptote",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "optimization problems",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "percentage error",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "propagated error",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "related rates",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "relative error",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "rolle’s theorem",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "second derivative test",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "tangent line approximation (linearization)",
+    "page": 500,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "Regiomontanus’ problem",
+    "page": 505,
+    "chapter": 4,
+    "chapter_title": "Applications of Derivatives",
+    "section": "Antiderivatives",
+    "section_page_start": 485
+  },
+  {
+    "item": "Archimedes",
+    "page": 508,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "index",
+    "page": 508,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "method of exhaustion",
+    "page": 508,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "sigma notation",
+    "page": 508,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "summation notation",
+    "page": 508,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "dummy variable",
+    "page": 509,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "sums and powers of integers",
+    "page": 510,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "partition",
+    "page": 512,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "regular partition",
+    "page": 512,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "left-endpoint approximation",
+    "page": 513,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "right-endpoint approximation",
+    "page": 513,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "area under the curve",
+    "page": 519,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "Riemann sum",
+    "page": 519,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "lower sum",
+    "page": 520,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "upper sum",
+    "page": 520,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Approximating Areas",
+    "section_page_start": 508
+  },
+  {
+    "item": "definite integral",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "dummy variable",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "integrable function",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "integrand",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "Leibniz",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "limits of integration",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "variable of integration",
+    "page": 529,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "net signed area",
+    "page": 533,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "displacement",
+    "page": 534,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "total area",
+    "page": 536,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "average value of the function",
+    "page": 542,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "fave",
+    "page": 542,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Definite Integral",
+    "section_page_start": 529
+  },
+  {
+    "item": "Fundamental Theorem of Calculus",
+    "page": 549,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "Mean Value Theorem for Integrals",
+    "page": 549,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "Newton",
+    "page": 549,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "Fundamental Theorem of Calculus, Part 1",
+    "page": 552,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "evaluation theorem",
+    "page": 555,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "Fundamental Theorem of Calculus, Part 2",
+    "page": 555,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "skydiver",
+    "page": 560,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "wingsuits",
+    "page": 561,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "aphelion",
+    "page": 565,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "perihelion",
+    "page": 565,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "The Fundamental Theorem of Calculus",
+    "section_page_start": 549
+  },
+  {
+    "item": "displacement",
+    "page": 567,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "net change theorem",
+    "page": 567,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "rate of change",
+    "page": 567,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "velocity",
+    "page": 567,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "iceboat",
+    "page": 571,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "even function",
+    "page": 572,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "odd function",
+    "page": 572,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "Tour de France",
+    "page": 577,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "deceleration",
+    "page": 579,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "bald eagle",
+    "page": 580,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "federal income tax",
+    "page": 580,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integration Formulas and the Net Change Theorem",
+    "section_page_start": 566
+  },
+  {
+    "item": "change of variables",
+    "page": 584,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Substitution",
+    "section_page_start": 584
+  },
+  {
+    "item": "integration by substitution",
+    "page": 584,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Substitution",
+    "section_page_start": 584
+  },
+  {
+    "item": "price–demand function",
+    "page": 597,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Involving Exponential and Logarithmic Functions",
+    "section_page_start": 595
+  },
+  {
+    "item": "growth of bacteria",
+    "page": 599,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Involving Exponential and Logarithmic Functions",
+    "section_page_start": 595
+  },
+  {
+    "item": "fruit flies",
+    "page": 600,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Involving Exponential and Logarithmic Functions",
+    "section_page_start": 595
+  },
+  {
+    "item": "average value of a function",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "change of variables",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "definite integral",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "fundamental theorem of calculus",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "fundamental theorem of calculus, part 1",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "fundamental theorem of calculus, part 2",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "integrable function",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "integrand",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "integration by substitution",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "left-endpoint approximation",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "limits of integration",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "lower sum",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "mean value theorem for integrals",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "net change theorem",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "net signed area",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "partition",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "regular partition",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "riemann sum",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "right-endpoint approximation",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "sigma notation",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "total area",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "upper sum",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "variable of integration",
+    "page": 616,
+    "chapter": 5,
+    "chapter_title": "Integration",
+    "section": "Integrals Resulting in Inverse Trigonometric Functions",
+    "section_page_start": 608
+  },
+  {
+    "item": "cross-section",
+    "page": 636,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 636
+  },
+  {
+    "item": "slicing method",
+    "page": 638,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 636
+  },
+  {
+    "item": "solid of revolution",
+    "page": 639,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 636
+  },
+  {
+    "item": "disk method",
+    "page": 642,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 636
+  },
+  {
+    "item": "washer method",
+    "page": 648,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Determining Volumes by Slicing",
+    "section_page_start": 636
+  },
+  {
+    "item": "method of cylindrical shells",
+    "page": 658,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Volumes of Revolution: Cylindrical Shells",
+    "section_page_start": 656
+  },
+  {
+    "item": "arc length",
+    "page": 671,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 671
+  },
+  {
+    "item": "smooth",
+    "page": 671,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 671
+  },
+  {
+    "item": "Surface area",
+    "page": 675,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 671
+  },
+  {
+    "item": "frustum",
+    "page": 676,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Arc Length of a Curve and Surface Area",
+    "section_page_start": 671
+  },
+  {
+    "item": "density function",
+    "page": 685,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "area density",
+    "page": 686,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "radial density",
+    "page": 686,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "joule",
+    "page": 688,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "Hooke’s law",
+    "page": 689,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "spring constant",
+    "page": 689,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "work",
+    "page": 689,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "hydrostatic pressure",
+    "page": 695,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "pascals",
+    "page": 695,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "Pascal’s principle",
+    "page": 695,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "Hoover Dam",
+    "page": 698,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Physical Applications",
+    "section_page_start": 685
+  },
+  {
+    "item": "center of mass",
+    "page": 704,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 703
+  },
+  {
+    "item": "moment",
+    "page": 704,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 703
+  },
+  {
+    "item": "centroid",
+    "page": 707,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 703
+  },
+  {
+    "item": "lamina",
+    "page": 707,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 703
+  },
+  {
+    "item": "symmetry principle",
+    "page": 707,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 703
+  },
+  {
+    "item": "theorem of Pappus for volume",
+    "page": 716,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Moments and Centers of Mass",
+    "section_page_start": 703
+  },
+  {
+    "item": "exponential growth",
+    "page": 734,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "Population growth",
+    "page": 734,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "compound interest",
+    "page": 736,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "simple interest",
+    "page": 736,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "doubling time",
+    "page": 738,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "exponential decay",
+    "page": 739,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "Newton’s law of cooling",
+    "page": 739,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "carbon dating",
+    "page": 741,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "half-life",
+    "page": 741,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Exponential Growth and Decay",
+    "section_page_start": 734
+  },
+  {
+    "item": "catenary",
+    "page": 752,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "hanging cables",
+    "page": 752,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "arc length",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "catenary",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "center of mass",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "centroid",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "cross-section",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "density function",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "disk method",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "doubling time",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "exponential decay",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "exponential growth",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "frustum",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "half-life",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "Hooke’s law",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "hydrostatic pressure",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "lamina",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "method of cylindrical shells",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "moment",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "slicing method",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "solid of revolution",
+    "page": 756,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "surface area",
+    "page": 757,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "symmetry principle",
+    "page": 757,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "theorem of Pappus for volume",
+    "page": 757,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "washer method",
+    "page": 757,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  },
+  {
+    "item": "work",
+    "page": 757,
+    "chapter": 6,
+    "chapter_title": "Applications of Integration",
+    "section": "Calculus of the Hyperbolic Functions",
+    "section_page_start": 745
+  }
+]

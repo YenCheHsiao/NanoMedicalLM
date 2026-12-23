@@ -1,0 +1,197 @@
+{
+  "Unit I": {
+    "title": "Connections Across Continents, 1500–1800",
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "Understanding the Past",
+        "page": 9,
+        "sections": [
+          {"title": "Introduction", "page": 9},
+          {"title": "Developing a Global Perspective", "page": 10},
+          {"title": "Primary Sources", "page": 14},
+          {"title": "Causation and Interpretation in History", "page": 24}
+        ]
+      },
+      {
+        "chapter": 2,
+        "title": "Exchange in East Asia and the Indian Ocean",
+        "page": 33,
+        "sections": [
+          {"title": "Introduction", "page": 33},
+          {"title": "India and International Connections", "page": 35},
+          {"title": "The Malacca Sultanate", "page": 50},
+          {"title": "Exchange in East Asia", "page": 56}
+        ]
+      },
+      {
+        "chapter": 3,
+        "title": "Early Modern Africa and the Wider World",
+        "page": 75,
+        "sections": [
+          {"title": "Introduction", "page": 75},
+          {"title": "The Roots of African Trade", "page": 77},
+          {"title": "The Songhai Empire", "page": 84},
+          {"title": "The Swahili Coast", "page": 91},
+          {"title": "The Trans-Saharan Slave Trade", "page": 98}
+        ]
+      },
+      {
+        "chapter": 4,
+        "title": "The Islamic World",
+        "page": 111,
+        "sections": [
+          {"title": "Introduction", "page": 111},
+          {"title": "A Connected Islamic World", "page": 113},
+          {"title": "The Ottoman Empire", "page": 123},
+          {"title": "The Safavid Empire", "page": 138}
+        ]
+      },
+      {
+        "chapter": 5,
+        "title": "Foundations of the Atlantic World",
+        "page": 155,
+        "sections": [
+          {"title": "Introduction", "page": 155},
+          {"title": "The Protestant Reformation", "page": 157},
+          {"title": "Crossing the Atlantic", "page": 164},
+          {"title": "The Mercantilist Economy", "page": 180},
+          {"title": "The Atlantic Slave Trade", "page": 187}
+        ]
+      }
+    ]
+  },
+  "Unit II": {
+    "title": "An Age of Revolution, 1750–1914",
+    "chapters": [
+      {
+        "chapter": 6,
+        "title": "Colonization and Economic Expansion",
+        "page": 205,
+        "sections": [
+          {"title": "Introduction", "page": 205},
+          {"title": "European Colonization in the Americas", "page": 206},
+          {"title": "The Rise of a Global Economy", "page": 218},
+          {"title": "Capitalism and the First Industrial Revolution", "page": 233}
+        ]
+      },
+      {
+        "chapter": 7,
+        "title": "Revolutions in Europe and North America",
+        "page": 247,
+        "sections": [
+          {"title": "Introduction", "page": 247},
+          {"title": "The Enlightenment", "page": 249},
+          {"title": "The Exchange of Ideas in the Public Sphere", "page": 256},
+          {"title": "Revolutions: America, France, and Haiti", "page": 262},
+          {"title": "Nationalism, Liberalism, Conservatism, and the Political Order", "page": 273}
+        ]
+      },
+      {
+        "chapter": 8,
+        "title": "Revolutions in Latin America",
+        "page": 287,
+        "sections": [
+          {"title": "Introduction", "page": 287},
+          {"title": "Revolution for Whom?", "page": 289},
+          {"title": "Spanish North America", "page": 299},
+          {"title": "Spanish South America", "page": 306},
+          {"title": "Portuguese South America", "page": 314}
+        ]
+      },
+      {
+        "chapter": 9,
+        "title": "Expansion in the Industrial Age",
+        "page": 327,
+        "sections": [
+          {"title": "Introduction", "page": 327},
+          {"title": "The Second Industrial Revolution", "page": 329},
+          {"title": "Motives and Means of Imperialism", "page": 345},
+          {"title": "Colonial Empires", "page": 351},
+          {"title": "Exploitation and Resistance", "page": 368}
+        ]
+      },
+      {
+        "chapter": 10,
+        "title": "Life and Labor in the Industrial World",
+        "page": 381,
+        "sections": [
+          {"title": "Introduction", "page": 381},
+          {"title": "Inventions, Innovations, and Mechanization", "page": 382},
+          {"title": "Life in the Industrial City", "page": 392},
+          {"title": "Coerced and Semicoerced Labor", "page": 402},
+          {"title": "Communities in Diaspora", "page": 405},
+          {"title": "Regulation, Reform, and Revolutionary Ideologies", "page": 410}
+        ]
+      }
+    ]
+  },
+  "Unit III": {
+    "title": "The Modern World, 1914–Present",
+    "chapters": [
+      {
+        "chapter": 11,
+        "title": "The War to End All Wars",
+        "page": 425,
+        "sections": [
+          {"title": "Introduction", "page": 425},
+          {"title": "Alliances, Expansion, and Conflict", "page": 427},
+          {"title": "The Collapse of the Ottomans and the Coming of War", "page": 432},
+          {"title": "Total War", "page": 442},
+          {"title": "War on the Homefront", "page": 453},
+          {"title": "The War Ends", "page": 460}
+        ]
+      },
+      {
+        "chapter": 12,
+        "title": "The Interwar Period",
+        "page": 473,
+        "sections": [
+          {"title": "Introduction", "page": 473},
+          {"title": "Recovering from World War I", "page": 474},
+          {"title": "The Formation of the Soviet Union", "page": 485},
+          {"title": "The Great Depression", "page": 491},
+          {"title": "Old Empires and New Colonies", "page": 498},
+          {"title": "Resistance, Civil Rights, and Democracy", "page": 505}
+        ]
+      },
+      {
+        "chapter": 13,
+        "title": "The Causes and Consequences of World War II",
+        "page": 523,
+        "sections": [
+          {"title": "Introduction", "page": 523},
+          {"title": "An Unstable Peace", "page": 525},
+          {"title": "Theaters of War", "page": 537},
+          {"title": "Keeping the Home Fires Burning", "page": 546},
+          {"title": "Out of the Ashes", "page": 554}
+        ]
+      },
+      {
+        "chapter": 14,
+        "title": "Cold War Conflicts",
+        "page": 571,
+        "sections": [
+          {"title": "Introduction", "page": 571},
+          {"title": "The Cold War Begins", "page": 573},
+          {"title": "The Spread of Communism", "page": 581},
+          {"title": "The Non-Aligned Movement", "page": 590},
+          {"title": "Global Tensions and Decolonization", "page": 598},
+          {"title": "A New World Order", "page": 610}
+        ]
+      },
+      {
+        "chapter": 15,
+        "title": "The Contemporary World and Ongoing Challenges",
+        "page": 621,
+        "sections": [
+          {"title": "Introduction", "page": 621},
+          {"title": "A Global Economy", "page": 622},
+          {"title": "Debates about the Environment", "page": 635},
+          {"title": "Science and Technology for Today’s World", "page": 642},
+          {"title": "Ongoing Problems and Solutions", "page": 653}
+        ]
+      }
+    ]
+  }
+}

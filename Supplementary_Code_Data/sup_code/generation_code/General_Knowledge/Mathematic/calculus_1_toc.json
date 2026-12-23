@@ -1,0 +1,89 @@
+[
+  {
+    "chapter": 1,
+    "title": "Functions and Graphs",
+    "page": 7,
+    "sections": [
+      {"title": "Review of Functions", "page": 8},
+      {"title": "Basic Classes of Functions", "page": 36},
+      {"title": "Trigonometric Functions", "page": 62},
+      {"title": "Inverse Functions", "page": 78},
+      {"title": "Exponential and Logarithmic Functions", "page": 96}
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Limits",
+    "page": 123,
+    "sections": [
+      {"title": "A Preview of Calculus", "page": 124},
+      {"title": "The Limit of a Function", "page": 135},
+      {"title": "The Limit Laws", "page": 160},
+      {"title": "Continuity", "page": 179},
+      {"title": "The Precise Definition of a Limit", "page": 194}
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Derivatives",
+    "page": 213,
+    "sections": [
+      {"title": "Defining the Derivative", "page": 214},
+      {"title": "The Derivative as a Function", "page": 232},
+      {"title": "Differentiation Rules", "page": 247},
+      {"title": "Derivatives as Rates of Change", "page": 266},
+      {"title": "Derivatives of Trigonometric Functions", "page": 277},
+      {"title": "The Chain Rule", "page": 287},
+      {"title": "Derivatives of Inverse Functions", "page": 299},
+      {"title": "Implicit Differentiation", "page": 309},
+      {"title": "Derivatives of Exponential and Logarithmic Functions", "page": 319}
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Applications of Derivatives",
+    "page": 341,
+    "sections": [
+      {"title": "Related Rates", "page": 342},
+      {"title": "Linear Approximations and Differentials", "page": 354},
+      {"title": "Maxima and Minima", "page": 366},
+      {"title": "The Mean Value Theorem", "page": 379},
+      {"title": "Derivatives and the Shape of a Graph", "page": 390},
+      {"title": "Limits at Infinity and Asymptotes", "page": 407},
+      {"title": "Applied Optimization Problems", "page": 439},
+      {"title": "L’Hôpital’s Rule", "page": 454},
+      {"title": "Newton’s Method", "page": 472},
+      {"title": "Antiderivatives", "page": 485}
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Integration",
+    "page": 507,
+    "sections": [
+      {"title": "Approximating Areas", "page": 508},
+      {"title": "The Definite Integral", "page": 529},
+      {"title": "The Fundamental Theorem of Calculus", "page": 549},
+      {"title": "Integration Formulas and the Net Change Theorem", "page": 566},
+      {"title": "Substitution", "page": 584},
+      {"title": "Integrals Involving Exponential and Logarithmic Functions", "page": 595},
+      {"title": "Integrals Resulting in Inverse Trigonometric Functions", "page": 608}
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Applications of Integration",
+    "page": 623,
+    "sections": [
+      {"title": "Areas between Curves", "page": 624},
+      {"title": "Determining Volumes by Slicing", "page": 636},
+      {"title": "Volumes of Revolution: Cylindrical Shells", "page": 656},
+      {"title": "Arc Length of a Curve and Surface Area", "page": 671},
+      {"title": "Physical Applications", "page": 685},
+      {"title": "Moments and Centers of Mass", "page": 703},
+      {"title": "Integrals, Exponential Functions, and Logarithms", "page": 721},
+      {"title": "Exponential Growth and Decay", "page": 734},
+      {"title": "Calculus of the Hyperbolic Functions", "page": 745}
+    ]
+  }
+]

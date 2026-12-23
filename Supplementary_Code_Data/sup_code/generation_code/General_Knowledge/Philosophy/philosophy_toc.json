@@ -1,0 +1,139 @@
+[
+  {
+    "chapter": 1,
+    "title": "Introduction to Philosophy",
+    "page": 7,
+    "sections": [
+      { "title": "What Is Philosophy?", "page": 8 },
+      { "title": "How Do Philosophers Arrive at Truth?", "page": 15 },
+      { "title": "Socrates as a Paradigmatic Historical Philosopher", "page": 25 },
+      { "title": "An Overview of Contemporary Philosophy", "page": 32 }
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Critical Thinking, Research, Reading, and Writing",
+    "page": 41,
+    "sections": [
+      { "title": "The Brain Is an Inference Machine", "page": 42 },
+      { "title": "Overcoming Cognitive Biases and Engaging in Critical Reflection", "page": 49 },
+      { "title": "Developing Good Habits of Mind", "page": 54 },
+      { "title": "Gathering Information, Evaluating Sources, and Understanding Evidence", "page": 57 },
+      { "title": "Reading Philosophy", "page": 60 },
+      { "title": "Writing Philosophy Papers", "page": 65 }
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "The Early History of Philosophy around the World",
+    "page": 75,
+    "sections": [
+      { "title": "Indigenous Philosophy", "page": 76 },
+      { "title": "Classical Indian Philosophy", "page": 84 },
+      { "title": "Classical Chinese Philosophy", "page": 90 }
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "The Emergence of Classical Philosophy",
+    "page": 107,
+    "sections": [
+      { "title": "Historiography and the History of Philosophy", "page": 108 },
+      { "title": "Classical Philosophy", "page": 110 },
+      { "title": "Jewish, Christian, and Islamic Philosophy", "page": 121 }
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Logic and Reasoning",
+    "page": 139,
+    "sections": [
+      { "title": "Philosophical Methods for Discovering Truth", "page": 140 },
+      { "title": "Logical Statements", "page": 146 },
+      { "title": "Arguments", "page": 148 },
+      { "title": "Types of Inferences", "page": 150 },
+      { "title": "Informal Fallacies", "page": 158 }
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Metaphysics",
+    "page": 171,
+    "sections": [
+      { "title": "Substance", "page": 173 },
+      { "title": "Self and Identity", "page": 179 },
+      { "title": "Cosmology and the Existence of God", "page": 187 },
+      { "title": "Free Will", "page": 193 }
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Epistemology",
+    "page": 203,
+    "sections": [
+      { "title": "What Epistemology Studies", "page": 204 },
+      { "title": "Knowledge", "page": 210 },
+      { "title": "Justification", "page": 214 },
+      { "title": "Skepticism", "page": 220 },
+      { "title": "Applied Epistemology", "page": 225 }
+    ]
+  },
+  {
+    "chapter": 8,
+    "title": "Value Theory",
+    "page": 237,
+    "sections": [
+      { "title": "The Fact-Value Distinction", "page": 238 },
+      { "title": "Basic Questions about Values", "page": 242 },
+      { "title": "Metaethics", "page": 244 },
+      { "title": "Well-Being", "page": 250 },
+      { "title": "Aesthetics", "page": 256 }
+    ]
+  },
+  {
+    "chapter": 9,
+    "title": "Normative Moral Theory",
+    "page": 269,
+    "sections": [
+      { "title": "Requirements of a Normative Moral Theory", "page": 270 },
+      { "title": "Consequentialism", "page": 271 },
+      { "title": "Deontology", "page": 277 },
+      { "title": "Virtue Ethics", "page": 282 },
+      { "title": "Daoism", "page": 289 },
+      { "title": "Feminist Theories of Ethics", "page": 294 }
+    ]
+  },
+  {
+    "chapter": 10,
+    "title": "Applied Ethics",
+    "page": 307,
+    "sections": [
+      { "title": "The Challenge of Bioethics", "page": 308 },
+      { "title": "Environmental Ethics", "page": 321 },
+      { "title": "Business Ethics and Emerging Technology", "page": 326 }
+    ]
+  },
+  {
+    "chapter": 11,
+    "title": "Political Philosophy",
+    "page": 341,
+    "sections": [
+      { "title": "Historical Perspectives on Government", "page": 342 },
+      { "title": "Forms of Government", "page": 347 },
+      { "title": "Political Legitimacy and Duty", "page": 352 },
+      { "title": "Political Ideologies", "page": 358 }
+    ]
+  },
+  {
+    "chapter": 12,
+    "title": "Contemporary Philosophies and Social Theories",
+    "page": 373,
+    "sections": [
+      { "title": "Enlightenment Social Theory", "page": 374 },
+      { "title": "The Marxist Solution", "page": 378 },
+      { "title": "Continental Philosophy’s Challenge to Enlightenment Theories", "page": 382 },
+      { "title": "The Frankfurt School", "page": 386 },
+      { "title": "Postmodernism", "page": 390 }
+    ]
+  }
+]
